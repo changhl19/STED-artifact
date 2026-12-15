@@ -1,0 +1,5042 @@
+[
+  {
+    "sample_id": "CWE-20/patch/1",
+    "file": "data/source_files/CWE-20/patch/1.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "65cccddda220c33b490fed2fb891a7b65eb969f74dd50263b4c6bba906d35a4d"
+  },
+  {
+    "sample_id": "CWE-20/patch/10",
+    "file": "data/source_files/CWE-20/patch/10.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "809dbd4c54dffeb2a3db56e89771b20c89f3ce9a029e335499868faaa49b9875"
+  },
+  {
+    "sample_id": "CWE-20/patch/11",
+    "file": "data/source_files/CWE-20/patch/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "61e891eed1fcc5f555b5923c324337f6e0cd5dd84ce0a2191d46abedc9489cd6"
+  },
+  {
+    "sample_id": "CWE-20/patch/12",
+    "file": "data/source_files/CWE-20/patch/12.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "95aab17b97fa5a4171ee755f23ba1beb5257f3310c48aa13a4f9d3257fb0b0a4"
+  },
+  {
+    "sample_id": "CWE-20/patch/13",
+    "file": "data/source_files/CWE-20/patch/13.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bfb1d1f9be7092a3f6f9595270f822c107dba02fcabc61a720f26690f77af382"
+  },
+  {
+    "sample_id": "CWE-20/patch/14",
+    "file": "data/source_files/CWE-20/patch/14.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "85e1939b98db4082d9880219ae7bebcc21aa952d8d5f92a87327971207a377c6"
+  },
+  {
+    "sample_id": "CWE-20/patch/15",
+    "file": "data/source_files/CWE-20/patch/15.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7f41128157536ad765e097b13bc6b6e6f2a2bcd5c198c196a385a11cf08a2d9c"
+  },
+  {
+    "sample_id": "CWE-20/patch/16",
+    "file": "data/source_files/CWE-20/patch/16.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "172994d87992b59a9b3078ec5d90ff38cb2230c8d5fdd6283cf3c0dff4c3b2ac"
+  },
+  {
+    "sample_id": "CWE-20/patch/17",
+    "file": "data/source_files/CWE-20/patch/17.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1670142b1227bca6a510dd7ecba31a209f176f74d6a4f622cfaa7c5fe6b6efc0"
+  },
+  {
+    "sample_id": "CWE-20/patch/18",
+    "file": "data/source_files/CWE-20/patch/18.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ff739a4bab3b7ba64a59b63b73185f25768f26c049a0185b923053f7eba61a9e"
+  },
+  {
+    "sample_id": "CWE-20/patch/19",
+    "file": "data/source_files/CWE-20/patch/19.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b3f4210f4e66b86631fd0423026c3ca740751381ef1b427468242a3e5b91747b"
+  },
+  {
+    "sample_id": "CWE-20/patch/2",
+    "file": "data/source_files/CWE-20/patch/2.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "623543c547f1f6701bac44be7c5ca6fcc508eeebd14d4b4322230ef4d93214e0"
+  },
+  {
+    "sample_id": "CWE-20/patch/20",
+    "file": "data/source_files/CWE-20/patch/20.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e7e5c4e134924255f17655327dcc20217a9ec0da713aad6d6982f51435b39e51"
+  },
+  {
+    "sample_id": "CWE-20/patch/21",
+    "file": "data/source_files/CWE-20/patch/21.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2c4454dacb4e4090ca772abede5da291b1b224effdc4de8b39d4f656b258732d"
+  },
+  {
+    "sample_id": "CWE-20/patch/22",
+    "file": "data/source_files/CWE-20/patch/22.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "4489039996fd6250325a1062e64ca92b2901a355de6bcfaf801ac93a48d8dbed"
+  },
+  {
+    "sample_id": "CWE-20/patch/23",
+    "file": "data/source_files/CWE-20/patch/23.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "81c80dd0c73802b365a154f64b3b275ba455ffc2f60d345781702401cd30317b"
+  },
+  {
+    "sample_id": "CWE-20/patch/24",
+    "file": "data/source_files/CWE-20/patch/24.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "21a6b49af31f922267d4a9f41cc375bb5c64430a4a65253726fb060437399a91"
+  },
+  {
+    "sample_id": "CWE-20/patch/25",
+    "file": "data/source_files/CWE-20/patch/25.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9d649c01bb20d63d6f706219e5e12f1acd9d33aa13f274e69f7b1b58907c20fa"
+  },
+  {
+    "sample_id": "CWE-20/patch/26",
+    "file": "data/source_files/CWE-20/patch/26.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5938413b7b55dd727a89cc6053b73bc7aca309dcbcd3e29615e2e5e6fd5ff060"
+  },
+  {
+    "sample_id": "CWE-20/patch/27",
+    "file": "data/source_files/CWE-20/patch/27.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "351f633832a83f18bc2cf3e14cfcffeec52f9c72d2fe9589bb54efc84fde14e6"
+  },
+  {
+    "sample_id": "CWE-20/patch/28",
+    "file": "data/source_files/CWE-20/patch/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7cce4e40b1fd4ecd4de48cc055fcdb3babeb38ee5141360ac621ea1da89dbaae"
+  },
+  {
+    "sample_id": "CWE-20/patch/29",
+    "file": "data/source_files/CWE-20/patch/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "277663406dcea5371aa2632f1805cd0795446737018fa06a1eda01eea146d8d9"
+  },
+  {
+    "sample_id": "CWE-20/patch/3",
+    "file": "data/source_files/CWE-20/patch/3.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "00b5956a2b4b1cff91059f226641b4ad2535010d99925f30784ca9f0efb66507"
+  },
+  {
+    "sample_id": "CWE-20/patch/30",
+    "file": "data/source_files/CWE-20/patch/30.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c6c4a48ba33abe610fec230e0a7961275eecab55eba2f8bc4af7732636a6e4fc"
+  },
+  {
+    "sample_id": "CWE-20/patch/31",
+    "file": "data/source_files/CWE-20/patch/31.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d2084ad1e4a1d594439110804b9e8457c2e8cda9b26f9a656da49c2eeceb6a9f"
+  },
+  {
+    "sample_id": "CWE-20/patch/32",
+    "file": "data/source_files/CWE-20/patch/32.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "97fc89a9b6e634f1ec21730c129eddeae7ffbbc0b35d847dad88555782793f5c"
+  },
+  {
+    "sample_id": "CWE-20/patch/33",
+    "file": "data/source_files/CWE-20/patch/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5710a4a03ac6b7157b3b852fd39b66c526bf628a720f879f047f6717c4ed864c"
+  },
+  {
+    "sample_id": "CWE-20/patch/34",
+    "file": "data/source_files/CWE-20/patch/34.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a781d362e0cb6f6d0aba7e2d3fac1c5f5f114051327b6566c58e14e976d9aa01"
+  },
+  {
+    "sample_id": "CWE-20/patch/35",
+    "file": "data/source_files/CWE-20/patch/35.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e22d683f1cb72494e87e099a09282772b6beea0d537dea1d674d07f524a7b48f"
+  },
+  {
+    "sample_id": "CWE-20/patch/36",
+    "file": "data/source_files/CWE-20/patch/36.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "506a9646ceb51f6bfaca3b18da07dacfd92ddfff1f852a2d64af7206bb3ec2ac"
+  },
+  {
+    "sample_id": "CWE-20/patch/37",
+    "file": "data/source_files/CWE-20/patch/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ae65f5b9f0fbfc16bbf57384ccd1b567681a1e6843ee887a3298904d3ef9eaa6"
+  },
+  {
+    "sample_id": "CWE-20/patch/38",
+    "file": "data/source_files/CWE-20/patch/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c3f90a1853fcaa7ac13c0b9bcfd2f537a0662f118a8569343ebee30a23f3bc6a"
+  },
+  {
+    "sample_id": "CWE-20/patch/39",
+    "file": "data/source_files/CWE-20/patch/39.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a184cf550a392ecbc0653f7520e5b422b7064040977b7342ceb219b36ab086f9"
+  },
+  {
+    "sample_id": "CWE-20/patch/4",
+    "file": "data/source_files/CWE-20/patch/4.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "da079c3d9fa73b0baca371023bcebc9aa6586d53a7c0952379fba4265300c7e9"
+  },
+  {
+    "sample_id": "CWE-20/patch/40",
+    "file": "data/source_files/CWE-20/patch/40.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "24eba09f92ec61ae3d48675123ee303a3b4f916c3377e3dfee2e6bf939f485b0"
+  },
+  {
+    "sample_id": "CWE-20/patch/41",
+    "file": "data/source_files/CWE-20/patch/41.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "712bbbd45ddee35ac2c5ca7ff3a4a1272f1be42754351b9ce4902f3656bfa250"
+  },
+  {
+    "sample_id": "CWE-20/patch/42",
+    "file": "data/source_files/CWE-20/patch/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "536aa68c37b41dfb69d125f2d0b89eea9d55cf15eac60819dc4b4ab4bd930ab0"
+  },
+  {
+    "sample_id": "CWE-20/patch/43",
+    "file": "data/source_files/CWE-20/patch/43.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "18d4d3dab814b567c90f9385b21b33f12a3ae149f32043d7ecd7676ca7f77665"
+  },
+  {
+    "sample_id": "CWE-20/patch/44",
+    "file": "data/source_files/CWE-20/patch/44.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "5e104a7c818b42b81019c1af2f288560baf97db7db35f1ec256d2feaca04db6e"
+  },
+  {
+    "sample_id": "CWE-20/patch/45",
+    "file": "data/source_files/CWE-20/patch/45.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6f2c32b27dc7afb9406cb1c4678b86ceeb0a01ff47a6fd0cbfbaaa5e5f63e919"
+  },
+  {
+    "sample_id": "CWE-20/patch/46",
+    "file": "data/source_files/CWE-20/patch/46.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "89d323a8dc0b14566581216a103c848aa6238c9d5a515b4bf0168116b2d105a0"
+  },
+  {
+    "sample_id": "CWE-20/patch/47",
+    "file": "data/source_files/CWE-20/patch/47.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f85d9e6048af0a2a70a171696577e188acdfa8059c6e7be77b0bbb8f58203130"
+  },
+  {
+    "sample_id": "CWE-20/patch/48",
+    "file": "data/source_files/CWE-20/patch/48.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "467c405074812b2d514d2c1b6ae742e029a84535ec5635c8206f786808938fcc"
+  },
+  {
+    "sample_id": "CWE-20/patch/49",
+    "file": "data/source_files/CWE-20/patch/49.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "80dc8b13feae15837b38c1f876fd494007d40b5a230134e9a259881e086e8904"
+  },
+  {
+    "sample_id": "CWE-20/patch/5",
+    "file": "data/source_files/CWE-20/patch/5.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "72ca5ea3705410a2df72760c6854a44f58e3cac637d097852e927c0d63abb1b4"
+  },
+  {
+    "sample_id": "CWE-20/patch/50",
+    "file": "data/source_files/CWE-20/patch/50.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "4232f7c5d3e5e6ee60d09ab45090e626ab9457755ea16ff7b4c76eddba1049fc"
+  },
+  {
+    "sample_id": "CWE-20/patch/51",
+    "file": "data/source_files/CWE-20/patch/51.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c0cf8bcaa8d5e59be712dbf8cb99ba6510eab856c258225cdd9e67c6174abbf3"
+  },
+  {
+    "sample_id": "CWE-20/patch/52",
+    "file": "data/source_files/CWE-20/patch/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c3ad4795c33fb8062f1ba75b33173c4bd36adf99630d67edd63430e6bbac5011"
+  },
+  {
+    "sample_id": "CWE-20/patch/53",
+    "file": "data/source_files/CWE-20/patch/53.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0df365d52ff1a6d32468f520b3874f97302528dd92d6e8fbd61ecd0e8cfd9b60"
+  },
+  {
+    "sample_id": "CWE-20/patch/54",
+    "file": "data/source_files/CWE-20/patch/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "534aeee00a9c50d6b2b5a86d48fc5d8446d8eb2bc63b515e4c74a931bbc80211"
+  },
+  {
+    "sample_id": "CWE-20/patch/55",
+    "file": "data/source_files/CWE-20/patch/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6a2ddaafeb89ebde2e24cbacb79b81134713d358fabc6330ceaf6272c60e942e"
+  },
+  {
+    "sample_id": "CWE-20/patch/56",
+    "file": "data/source_files/CWE-20/patch/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3a07f38409488baa4b9add1a4a1a5eb7e463595047a57f2fa789751efd421813"
+  },
+  {
+    "sample_id": "CWE-20/patch/57",
+    "file": "data/source_files/CWE-20/patch/57.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f08ea7df9c614a911e4fddc89877c2484105bd01532948bf954263cd01e63943"
+  },
+  {
+    "sample_id": "CWE-20/patch/58",
+    "file": "data/source_files/CWE-20/patch/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "22f77d57482f88eae6a573d687193bf1b4143eed66052cf587cdc87f42431e96"
+  },
+  {
+    "sample_id": "CWE-20/patch/59",
+    "file": "data/source_files/CWE-20/patch/59.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "89c9933d3a3957d9ee7ac16adb7895405661a8fa63bae9684b373380c959147a"
+  },
+  {
+    "sample_id": "CWE-20/patch/6",
+    "file": "data/source_files/CWE-20/patch/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d8a44737aa484a34c3cf30fff6afb11c289212dcc949cb94911deb26bcb063d9"
+  },
+  {
+    "sample_id": "CWE-20/patch/60",
+    "file": "data/source_files/CWE-20/patch/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "caef6089ee0836f16e26e12c1fd1c7e2b42bf4fa0b7dcddfa8b6d68f08e97d14"
+  },
+  {
+    "sample_id": "CWE-20/patch/7",
+    "file": "data/source_files/CWE-20/patch/7.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "2bc3c8b4540b591c24dff4fdc4b4a98705e541ef87f8f9cc824332de0c8c6da4"
+  },
+  {
+    "sample_id": "CWE-20/patch/8",
+    "file": "data/source_files/CWE-20/patch/8.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ef3c1ba271e9d80ff8aea880b0e4b8d9416c1b4997e645f2a51311655809aea9"
+  },
+  {
+    "sample_id": "CWE-20/patch/9",
+    "file": "data/source_files/CWE-20/patch/9.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "2164075f36f80d52c116eb43110d0e728d0f07da0ad6a9866689a0b73bab774d"
+  },
+  {
+    "sample_id": "CWE-20/vul/10",
+    "file": "data/source_files/CWE-20/vul/10.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7747c3391dfb228fe2b1505eea255f0e7fe5ae5d43a83e478420ab6354a55197"
+  },
+  {
+    "sample_id": "CWE-20/vul/15",
+    "file": "data/source_files/CWE-20/vul/15.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1e1d4e96fa7c93900f4ef6ee760553698e40508f376c81e3c056d849a84c2f13"
+  },
+  {
+    "sample_id": "CWE-20/vul/2",
+    "file": "data/source_files/CWE-20/vul/2.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "673414e9350718e3103993e2502d47c7c77dc46106c01799579ca27eaac0713c"
+  },
+  {
+    "sample_id": "CWE-20/vul/28",
+    "file": "data/source_files/CWE-20/vul/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "2fbd6be574bb6df31b1639e66a68f4a2ba8788eae91a2843e6ac132f67557979"
+  },
+  {
+    "sample_id": "CWE-20/vul/29",
+    "file": "data/source_files/CWE-20/vul/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f09fd2c53dda7ddd37381a4ae24651d662862a002d58917621b79674dfd765b0"
+  },
+  {
+    "sample_id": "CWE-20/vul/34",
+    "file": "data/source_files/CWE-20/vul/34.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c52cafb6a0d9d61f60d7e8a3e6fe702bbd4020ac75079315c1a8b80ee99fbb98"
+  },
+  {
+    "sample_id": "CWE-20/vul/38",
+    "file": "data/source_files/CWE-20/vul/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6d4966518e84fc7d4360c518f1afdac1c29b7dce42a89b43fd15063cc214a506"
+  },
+  {
+    "sample_id": "CWE-20/vul/41",
+    "file": "data/source_files/CWE-20/vul/41.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8301139b894eb5392657b1d730635fb8fae3b8b758ec79e283e22ff5c7dcf858"
+  },
+  {
+    "sample_id": "CWE-20/vul/42",
+    "file": "data/source_files/CWE-20/vul/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "99e2dc9eecbc2aa1e6e3845f0120c0ea293eda06671c5db3fadf83b473c2d2dc"
+  },
+  {
+    "sample_id": "CWE-20/vul/51",
+    "file": "data/source_files/CWE-20/vul/51.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1393cb8b1441918813d7a3c58024d3eb09ab5386aa74e9dd0b877a178b5350e6"
+  },
+  {
+    "sample_id": "CWE-20/vul/52",
+    "file": "data/source_files/CWE-20/vul/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d7204b1d73fce46c5a3f6985b72a83bce8485f5f346ae2fc46628eeef47c244e"
+  },
+  {
+    "sample_id": "CWE-20/vul/53",
+    "file": "data/source_files/CWE-20/vul/53.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c4a874c45cc26738eefd88eac392ea839fefc7f7f3f2456ced7a1e5d350009b7"
+  },
+  {
+    "sample_id": "CWE-20/vul/54",
+    "file": "data/source_files/CWE-20/vul/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ec4225adb5658ac5b5a8ace92de7d836a0f1f91e4509d4b680f3d6f56d3f2c52"
+  },
+  {
+    "sample_id": "CWE-20/vul/55",
+    "file": "data/source_files/CWE-20/vul/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "35ca34632373f7fbd04390547603d3b0028f47181278087f9667d2bf85da922d"
+  },
+  {
+    "sample_id": "CWE-20/vul/56",
+    "file": "data/source_files/CWE-20/vul/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "85e8daad72e5ad502014a02801697fcbb440ea4163e0c69ef3504fad3cd7cc0b"
+  },
+  {
+    "sample_id": "CWE-20/vul/57",
+    "file": "data/source_files/CWE-20/vul/57.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b290e9cb537fb15d0bccb773471b1de99ba88a1d61e24776e827726b4b8ade1a"
+  },
+  {
+    "sample_id": "CWE-20/vul/58",
+    "file": "data/source_files/CWE-20/vul/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b552f6e43adc1acf468981327b0686e2b00bf5926d2527d995590ee039fb6d1f"
+  },
+  {
+    "sample_id": "CWE-20/vul/59",
+    "file": "data/source_files/CWE-20/vul/59.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "61b3b484cfd895004afebb6f05f9185a7bac96100626eaee0afe036c135be618"
+  },
+  {
+    "sample_id": "CWE-20/vul/60",
+    "file": "data/source_files/CWE-20/vul/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "97bbc43ad416b13d850c93ed4d1de389df50339192fd426dd2fbeba8bb66af47"
+  },
+  {
+    "sample_id": "CWE-20/vul/7",
+    "file": "data/source_files/CWE-20/vul/7.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1ee97cc7b769b4229b40f59eb664878dbb6460a568b601d52094f51890511b41"
+  },
+  {
+    "sample_id": "CWE-200/patch/10",
+    "file": "data/source_files/CWE-200/patch/10.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "733bc16ac2e6b833189322ee6942a735cbdb6257a60c3fe4f1c288c835c862e2"
+  },
+  {
+    "sample_id": "CWE-200/patch/11",
+    "file": "data/source_files/CWE-200/patch/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "bbc71980bc3d93eca3ad1e807237588d6c2a4fbfa96513e61e1ab562a5cf4af2"
+  },
+  {
+    "sample_id": "CWE-200/patch/12",
+    "file": "data/source_files/CWE-200/patch/12.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a74e6871b5b8d280c61d38e0ee7cf912561d24436adbd88c351ff272c7f3f622"
+  },
+  {
+    "sample_id": "CWE-200/patch/13",
+    "file": "data/source_files/CWE-200/patch/13.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ff22c0fe1f0cca8b864d559f8f3a001ce49d78af28bc35b95167c94efb91016d"
+  },
+  {
+    "sample_id": "CWE-200/patch/14",
+    "file": "data/source_files/CWE-200/patch/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "327cae50ea5396dda8fbcd4207b6ae082ab6ec5a897b4c87b153643ab38f3486"
+  },
+  {
+    "sample_id": "CWE-200/patch/15",
+    "file": "data/source_files/CWE-200/patch/15.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "047336ef44d0de6a9e56529e3e80bc1503c2e0fc0c981157fbc3efb7acae4903"
+  },
+  {
+    "sample_id": "CWE-200/patch/16",
+    "file": "data/source_files/CWE-200/patch/16.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "dd1907ccbfea9456100158fc1df66df67e6796eaf694fb8732aa81e016fd3837"
+  },
+  {
+    "sample_id": "CWE-200/patch/17",
+    "file": "data/source_files/CWE-200/patch/17.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c639d456046033d2d7c020dacdc055a3fbd063cc0911a4db9d44d17bc344f720"
+  },
+  {
+    "sample_id": "CWE-200/patch/18",
+    "file": "data/source_files/CWE-200/patch/18.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "4ad42310be83194b5cf939a1d31760a078961b80ef49063103e1de3aa98eab66"
+  },
+  {
+    "sample_id": "CWE-200/patch/19",
+    "file": "data/source_files/CWE-200/patch/19.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0338edab5615096a5138b97690a5da5accb3a96fad047f739ff65456c4cdbbcb"
+  },
+  {
+    "sample_id": "CWE-200/patch/1",
+    "file": "data/source_files/CWE-200/patch/1.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "72da38d6d569879c7f84acd98619d92ac2733d6c178b1cfd396264240bba1238"
+  },
+  {
+    "sample_id": "CWE-200/patch/20",
+    "file": "data/source_files/CWE-200/patch/20.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f8a597600761497f61d2d5c20f91add14d4cdd5c7a854386469c38c64c787f76"
+  },
+  {
+    "sample_id": "CWE-200/patch/21",
+    "file": "data/source_files/CWE-200/patch/21.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7525eb42b939bd49e9244177c82d64f75976751bc020b88d50cb8e78ad49eeaa"
+  },
+  {
+    "sample_id": "CWE-200/patch/22",
+    "file": "data/source_files/CWE-200/patch/22.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b7ff4a2e0ed36439d06229b552cdeb8e5a7c0b517d8f1d69f7b268710fcd2be5"
+  },
+  {
+    "sample_id": "CWE-200/patch/23",
+    "file": "data/source_files/CWE-200/patch/23.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "02b3c2adad664747f9d3e47f72b9288fcf0b3bed2c713e227ba53374443fae76"
+  },
+  {
+    "sample_id": "CWE-200/patch/24",
+    "file": "data/source_files/CWE-200/patch/24.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "2ba813b081410fcc6dfd3a04e856ba3ac2cb1b0148307b0d2a8accc940321d92"
+  },
+  {
+    "sample_id": "CWE-200/patch/25",
+    "file": "data/source_files/CWE-200/patch/25.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a18eb000c2febc91ae571f4945e1365f3f38606fdbdabbcb1275b057d46b5bc6"
+  },
+  {
+    "sample_id": "CWE-200/patch/26",
+    "file": "data/source_files/CWE-200/patch/26.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "88a1b332316bf401c927079ce9aa27c95f4423b4aa76239e5240556dbe0f91fc"
+  },
+  {
+    "sample_id": "CWE-200/patch/27",
+    "file": "data/source_files/CWE-200/patch/27.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "66dd9c0da935767ba8289c612b8f24b5e713cdac0ceb3f506be36140cf0bca76"
+  },
+  {
+    "sample_id": "CWE-200/patch/28",
+    "file": "data/source_files/CWE-200/patch/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3beb5edc05df674aadd31659e10771339274d17a8bdb0468addf26fe8a7e2402"
+  },
+  {
+    "sample_id": "CWE-200/patch/29",
+    "file": "data/source_files/CWE-200/patch/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "110bc01ab143d3d4f57d0863d690fedb721930dd02bd96a4782807cfe94365f2"
+  },
+  {
+    "sample_id": "CWE-200/patch/2",
+    "file": "data/source_files/CWE-200/patch/2.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6cc091d0cf28fd16f587a20a24a16161b38a2bff4f768acffb30eb66b1aaf3bb"
+  },
+  {
+    "sample_id": "CWE-200/patch/30",
+    "file": "data/source_files/CWE-200/patch/30.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "10ca431e26906b57545cb80e29a4dc02bf4a1a83d14a309628c864628e920f3c"
+  },
+  {
+    "sample_id": "CWE-200/patch/31",
+    "file": "data/source_files/CWE-200/patch/31.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3e2b573be1f502a9f80e6cab987c58313610dc1484fa08bca9d4728343741845"
+  },
+  {
+    "sample_id": "CWE-200/patch/32",
+    "file": "data/source_files/CWE-200/patch/32.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3b0954c67fa8cbedd029a4a93c25bb4a8c2e8b738f345a2ccfeb38fed0e30e50"
+  },
+  {
+    "sample_id": "CWE-200/patch/33",
+    "file": "data/source_files/CWE-200/patch/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3717bfcbe483b8d0416d8c3ccd9700faa0869d3e5d18578d68e6802ea5366ccf"
+  },
+  {
+    "sample_id": "CWE-200/patch/34",
+    "file": "data/source_files/CWE-200/patch/34.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "29686877a84629ecff68cb6df213084a6bacebea2590f12ec930aa761b6753db"
+  },
+  {
+    "sample_id": "CWE-200/patch/35",
+    "file": "data/source_files/CWE-200/patch/35.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "200285900eb187e017371cbaf5222bcc8690e73c64f6b63fa9801b2787ae2c98"
+  },
+  {
+    "sample_id": "CWE-200/patch/36",
+    "file": "data/source_files/CWE-200/patch/36.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e4358648e6efe205ae33c79cbc300cafa36bca99da48bd6100b61d6a53a3fbdb"
+  },
+  {
+    "sample_id": "CWE-200/patch/37",
+    "file": "data/source_files/CWE-200/patch/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "0ebfaba53a4880e925921ef2ce1b62488a25430c5bf8b148e5c0c378c47f7e61"
+  },
+  {
+    "sample_id": "CWE-200/patch/38",
+    "file": "data/source_files/CWE-200/patch/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "fab5840833d3ded376578cce030469424192631442c3b855ff3079e6b70bcfb5"
+  },
+  {
+    "sample_id": "CWE-200/patch/39",
+    "file": "data/source_files/CWE-200/patch/39.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bae767c770ce9ccc507cae8ac5de380fbb18f1d0149e3489d06dfb03fb7b0824"
+  },
+  {
+    "sample_id": "CWE-200/patch/3",
+    "file": "data/source_files/CWE-200/patch/3.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "802bd1d26971bd870e222b3d33c66abdd9de160c151d29ca7c10499ebe36303f"
+  },
+  {
+    "sample_id": "CWE-200/patch/40",
+    "file": "data/source_files/CWE-200/patch/40.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ae19c3d9e7b456ba02531121e2fcde811eb377bf08e1d3a1baf4fb9c9a629538"
+  },
+  {
+    "sample_id": "CWE-200/patch/41",
+    "file": "data/source_files/CWE-200/patch/41.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ba11fb9c6844fc5838003710060d9f488fb93ee848a0c962bafd619309e381c0"
+  },
+  {
+    "sample_id": "CWE-200/patch/42",
+    "file": "data/source_files/CWE-200/patch/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1f5e03099255029cf878105a81e872608a768b88b683c28bc024f9dac5564666"
+  },
+  {
+    "sample_id": "CWE-200/patch/43",
+    "file": "data/source_files/CWE-200/patch/43.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ab5955d3a528468b32822af4bd74a580899b91bf0bfa8f78cce9cd711b994b12"
+  },
+  {
+    "sample_id": "CWE-200/patch/44",
+    "file": "data/source_files/CWE-200/patch/44.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "536aa68c37b41dfb69d125f2d0b89eea9d55cf15eac60819dc4b4ab4bd930ab0"
+  },
+  {
+    "sample_id": "CWE-200/patch/45",
+    "file": "data/source_files/CWE-200/patch/45.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "983ca211b44f87d5190fd0036b3b38ff1fe8ddd85e2d1c651cd6669446e14584"
+  },
+  {
+    "sample_id": "CWE-200/patch/46",
+    "file": "data/source_files/CWE-200/patch/46.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f6a1b726716bbde20fe7a97302718c71605ecb59f33ab5462c02869deeb8781e"
+  },
+  {
+    "sample_id": "CWE-200/patch/47",
+    "file": "data/source_files/CWE-200/patch/47.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5841ecbc0590fba909eae4be781978d9762b2eb644480dbc747f92c5a9a7cfb6"
+  },
+  {
+    "sample_id": "CWE-200/patch/48",
+    "file": "data/source_files/CWE-200/patch/48.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f06e0b21c4adc68cbeb3a0a8bf2dc6803eca218da03c245a1d834de8c3aacf50"
+  },
+  {
+    "sample_id": "CWE-200/patch/49",
+    "file": "data/source_files/CWE-200/patch/49.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4a17bd8793c6cd2b5f1f134ef65461fce850ce32fe20fcf4aad63919fc37202c"
+  },
+  {
+    "sample_id": "CWE-200/patch/4",
+    "file": "data/source_files/CWE-200/patch/4.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6015154ea706ec5ab382ed1d70ef0e0a51cddd57175437635ac42b3c45dd8ca9"
+  },
+  {
+    "sample_id": "CWE-200/patch/50",
+    "file": "data/source_files/CWE-200/patch/50.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ed91d68ba2e6a6e8b2fd2042c14551989c6ed7a2f2ae6471bda4ce6d067186f0"
+  },
+  {
+    "sample_id": "CWE-200/patch/51",
+    "file": "data/source_files/CWE-200/patch/51.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "fa3334b8295a2e1d2a439bfb96d0837a36e51e680c7b01fec899b25e8025b227"
+  },
+  {
+    "sample_id": "CWE-200/patch/52",
+    "file": "data/source_files/CWE-200/patch/52.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "139289a62ceeccad50884a1ad2a2522633d6efc2a7db9da8c13d43e35f2db1cc"
+  },
+  {
+    "sample_id": "CWE-200/patch/53",
+    "file": "data/source_files/CWE-200/patch/53.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d41b008e02a66b8861f37ce5b7db2f5750105724b4e98b070913a7f9f2c96021"
+  },
+  {
+    "sample_id": "CWE-200/patch/54",
+    "file": "data/source_files/CWE-200/patch/54.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a79f96f672e8d4fa7f7ec34eca78056f574bb355cb34a22ac78cf0f302a267bb"
+  },
+  {
+    "sample_id": "CWE-200/patch/55",
+    "file": "data/source_files/CWE-200/patch/55.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bf3416c738105b218dd47788db98b18d4262ebf2fed6197d090050a7f7061299"
+  },
+  {
+    "sample_id": "CWE-200/patch/56",
+    "file": "data/source_files/CWE-200/patch/56.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b745893d7b2b561313fa5e5e733d40811b9c0beb9097059551aaeeac055c2074"
+  },
+  {
+    "sample_id": "CWE-200/patch/57",
+    "file": "data/source_files/CWE-200/patch/57.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "730dd044ed860009c575aa273ad91f374c6a7b3c40a6bd236853798d23c0c2a3"
+  },
+  {
+    "sample_id": "CWE-200/patch/58",
+    "file": "data/source_files/CWE-200/patch/58.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "15b83e634a5288eae5066f9daab731dc102fe00f603ca4b7498c579d94f471c4"
+  },
+  {
+    "sample_id": "CWE-200/patch/59",
+    "file": "data/source_files/CWE-200/patch/59.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "28945b94f41b71025fdd0e8c6278eb039ae9c4606048f8c407b4ebbe847fd53d"
+  },
+  {
+    "sample_id": "CWE-200/patch/5",
+    "file": "data/source_files/CWE-200/patch/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f56e937e8de6fc3dcca08ac5d31cfc3395c4765f30e2244b776f8fc228f3143a"
+  },
+  {
+    "sample_id": "CWE-200/patch/60",
+    "file": "data/source_files/CWE-200/patch/60.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f8fe9ca9eb47b95ea3fb16bb887c2769c11aa4c711d6904746c32f7cdf49f64d"
+  },
+  {
+    "sample_id": "CWE-200/patch/6",
+    "file": "data/source_files/CWE-200/patch/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "11453e305120148cf597f472bc8239a585743deb59d413d6270e1bc31b3c12df"
+  },
+  {
+    "sample_id": "CWE-200/patch/7",
+    "file": "data/source_files/CWE-200/patch/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0c25a7a8d1428f7be9465c93e5d09974dbc6e89cbb3216dae1f52ad671c0dcd8"
+  },
+  {
+    "sample_id": "CWE-200/patch/8",
+    "file": "data/source_files/CWE-200/patch/8.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6599538a4515c20187cb34866287791ebdc5e98a2976f520d9a31574b653b39d"
+  },
+  {
+    "sample_id": "CWE-200/patch/9",
+    "file": "data/source_files/CWE-200/patch/9.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1b2e9ff01f0741490a3d92d6e71c28ca6f8cdf6d1e9d2be0bbdfb52f3d0a9cd8"
+  },
+  {
+    "sample_id": "CWE-200/vul/11",
+    "file": "data/source_files/CWE-200/vul/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "68e9fdae4daf54e577af17e6a3d996147e8ccbe45bb7cc71beb7f01339840ba4"
+  },
+  {
+    "sample_id": "CWE-200/vul/12",
+    "file": "data/source_files/CWE-200/vul/12.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "aa71242656118f4aa149b99797525c0ed5a314101979f10d2afc37bbb94735ec"
+  },
+  {
+    "sample_id": "CWE-200/vul/14",
+    "file": "data/source_files/CWE-200/vul/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "614ded90d86bf02053306b41af078663aa49efeb86d35e602864019ecf90f1dd"
+  },
+  {
+    "sample_id": "CWE-200/vul/16",
+    "file": "data/source_files/CWE-200/vul/16.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e47c69f071967c02c4aab47c46b11f5807fe1e27c539c0bafd9c1f470aa051d3"
+  },
+  {
+    "sample_id": "CWE-200/vul/17",
+    "file": "data/source_files/CWE-200/vul/17.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "9ba71bbf320da37723167f5cba9b677a445e422407570c32f330c7068d33bd30"
+  },
+  {
+    "sample_id": "CWE-200/vul/20",
+    "file": "data/source_files/CWE-200/vul/20.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0819a7c1c40bfe1d727e3dba6d2a6d4e784db792c57f963e634e37cb0ddc3ceb"
+  },
+  {
+    "sample_id": "CWE-200/vul/21",
+    "file": "data/source_files/CWE-200/vul/21.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9bd66f00c6abd068488b12f4af71bd0399c5e278af3bbe14a43f88f8712e2aad"
+  },
+  {
+    "sample_id": "CWE-200/vul/23",
+    "file": "data/source_files/CWE-200/vul/23.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9cf5ac6757a4811a2705e29a030bbd2bb9c6c93920b87dcff7b709911b75ec24"
+  },
+  {
+    "sample_id": "CWE-200/vul/24",
+    "file": "data/source_files/CWE-200/vul/24.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "869ce596f8b549e183e47e53664aa70953846c6f528c6573fc37a035f2b20a92"
+  },
+  {
+    "sample_id": "CWE-200/vul/28",
+    "file": "data/source_files/CWE-200/vul/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5baec847cce45653597ffa8a3b6dff5914e0148740270bca64d1e13d1674647c"
+  },
+  {
+    "sample_id": "CWE-200/vul/33",
+    "file": "data/source_files/CWE-200/vul/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c0f10ab0e25ac91bec4e306c8d9c561c0095501b418dd1c3ed5e60c12350649f"
+  },
+  {
+    "sample_id": "CWE-200/vul/36",
+    "file": "data/source_files/CWE-200/vul/36.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3c57752b5e1dab4e12d46e1cebef6bf294aee67f4a61c504c6c73c2d21792f3d"
+  },
+  {
+    "sample_id": "CWE-200/vul/38",
+    "file": "data/source_files/CWE-200/vul/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "dc2a7b072b089cd9a7dcaf52ffc9b593f21817ba2cc3c924ca19ae35203310c7"
+  },
+  {
+    "sample_id": "CWE-200/vul/3",
+    "file": "data/source_files/CWE-200/vul/3.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a1bb48b39e89db75fa8edef45a87982890660dbc16ce20aa5f724c647c9eeac4"
+  },
+  {
+    "sample_id": "CWE-200/vul/44",
+    "file": "data/source_files/CWE-200/vul/44.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "efc590ed0ad486f4f16754fb99ed833e195f619f1dc7290f1b9dc8f2ca0d5c2c"
+  },
+  {
+    "sample_id": "CWE-200/vul/51",
+    "file": "data/source_files/CWE-200/vul/51.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bfa2a613d646880a6cdd1ad75c7f64e137f23fe2a544f628f210ffc9358b2de2"
+  },
+  {
+    "sample_id": "CWE-200/vul/57",
+    "file": "data/source_files/CWE-200/vul/57.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "19e24646b4b52eb104f7d5aef46cfdce91e3500c9035fb79fae8fb5091b96216"
+  },
+  {
+    "sample_id": "CWE-200/vul/5",
+    "file": "data/source_files/CWE-200/vul/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7bfa8cb3179313f126d19c63f3f6f7bca3660ff5902a03e7a8de5b38e2b8576e"
+  },
+  {
+    "sample_id": "CWE-200/vul/6",
+    "file": "data/source_files/CWE-200/vul/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "fcde9f71b2382b9c4df84f27654aacd7b753bb1f378f70126fb8b1993dd12114"
+  },
+  {
+    "sample_id": "CWE-200/vul/7",
+    "file": "data/source_files/CWE-200/vul/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1703823cf26f2b3028fa6c3a629a59f9a05f78b6de120801799053eb8b1d3772"
+  },
+  {
+    "sample_id": "CWE-22/patch/10",
+    "file": "data/source_files/CWE-22/patch/10.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "055807ddb32d1286e0dd59b6fbaaae41174313ffac1d1bf45ef19ceb48c092b1"
+  },
+  {
+    "sample_id": "CWE-22/patch/11",
+    "file": "data/source_files/CWE-22/patch/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b51158fc841a577ce151b39ea963855885a09c53224c222d353c5dcfe14f7b88"
+  },
+  {
+    "sample_id": "CWE-22/patch/12",
+    "file": "data/source_files/CWE-22/patch/12.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "cee9ac03c079e6f20a2bd2c8466777bf59569c4790b79284aaf8a8b3018e9831"
+  },
+  {
+    "sample_id": "CWE-22/patch/13",
+    "file": "data/source_files/CWE-22/patch/13.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b30cd5c5adbeceffed03c2b4d4a692e9a7672a654314bc9920bb4bf590c9df36"
+  },
+  {
+    "sample_id": "CWE-22/patch/14",
+    "file": "data/source_files/CWE-22/patch/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "bf634e9f9ee1df187015b16ceef47375e266a4028c60a6131311a509bd9a97c1"
+  },
+  {
+    "sample_id": "CWE-22/patch/15",
+    "file": "data/source_files/CWE-22/patch/15.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f74781a0002f0f6fd509223d09368cd5bb9bb5ab69a789aa732adbd540233740"
+  },
+  {
+    "sample_id": "CWE-22/patch/16",
+    "file": "data/source_files/CWE-22/patch/16.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "33b8e19629c98db58be1d7d16d25263cb7d51bdd5af6ce114567fe7f7ab90cbc"
+  },
+  {
+    "sample_id": "CWE-22/patch/17",
+    "file": "data/source_files/CWE-22/patch/17.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3ae061f445e6cf7e897e537c981e6cc467254e94e739a70ae7cd4e5bd127267b"
+  },
+  {
+    "sample_id": "CWE-22/patch/18",
+    "file": "data/source_files/CWE-22/patch/18.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2ea39d7136eb5a83552114f5ac8f8a0797676b69d0f80a8f1e45b91c702ba16e"
+  },
+  {
+    "sample_id": "CWE-22/patch/19",
+    "file": "data/source_files/CWE-22/patch/19.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e569935c8701aeb85d134d555748335e2ea6151baa91ad76e5bfb0cc5d5a19f1"
+  },
+  {
+    "sample_id": "CWE-22/patch/1",
+    "file": "data/source_files/CWE-22/patch/1.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "4b1bd58f5f7615ba2f57a074fe1f7470a8aab3139388d3ec99a2a33c99548889"
+  },
+  {
+    "sample_id": "CWE-22/patch/20",
+    "file": "data/source_files/CWE-22/patch/20.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "16c533aff7f637b57029112fd8cc4658928d74b557888693a9ced5c9763b36b4"
+  },
+  {
+    "sample_id": "CWE-22/patch/21",
+    "file": "data/source_files/CWE-22/patch/21.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "953f92711181e398e5559a53aa7819e5d18b87e68543d6b3b40ce3895fe6fdb9"
+  },
+  {
+    "sample_id": "CWE-22/patch/22",
+    "file": "data/source_files/CWE-22/patch/22.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "427e6ece532223c9497dea9579fa73f06c94f17c468e3de429da6e4a27a9658c"
+  },
+  {
+    "sample_id": "CWE-22/patch/23",
+    "file": "data/source_files/CWE-22/patch/23.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e12b3d9bb8b18d371ea8c76abb2ac11abfa4a91b7966bdd792412ed6790535ce"
+  },
+  {
+    "sample_id": "CWE-22/patch/24",
+    "file": "data/source_files/CWE-22/patch/24.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0013ac91501e58d30ca7762a9a558887464a4aed5e6d0de5848ddac5313e74fa"
+  },
+  {
+    "sample_id": "CWE-22/patch/25",
+    "file": "data/source_files/CWE-22/patch/25.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "196739fb2ba7e5346d0e1ea2e5ba5b2e036a78ade240519c9377598507bb8595"
+  },
+  {
+    "sample_id": "CWE-22/patch/26",
+    "file": "data/source_files/CWE-22/patch/26.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "431d6b1b20217a4f56ab2074cbfdef75348f2eb4e0ce7fdd0485c2944d693fcb"
+  },
+  {
+    "sample_id": "CWE-22/patch/27",
+    "file": "data/source_files/CWE-22/patch/27.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "485e805e2c7b142959f14e4d2683669e5f76f0d4271ad0cc6b71dce6082fcd7c"
+  },
+  {
+    "sample_id": "CWE-22/patch/28",
+    "file": "data/source_files/CWE-22/patch/28.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0a825261545ff01218a75b5104653c12514acfaa029e655ca11b15aa77b4bc97"
+  },
+  {
+    "sample_id": "CWE-22/patch/29",
+    "file": "data/source_files/CWE-22/patch/29.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "66431d4a6be5fc32c58383bb19c2c0f4b0c2e5afc7c3bba28fc8756f5eb34c68"
+  },
+  {
+    "sample_id": "CWE-22/patch/2",
+    "file": "data/source_files/CWE-22/patch/2.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "34c819f5c1bd82747b83d1fcf048bda3950aedbcaab3fa94e35cfa1f70369ed3"
+  },
+  {
+    "sample_id": "CWE-22/patch/30",
+    "file": "data/source_files/CWE-22/patch/30.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a268dca6e873b8fa328500a17bfd79a2efc5668f105a72f8d55a5113f67ea68a"
+  },
+  {
+    "sample_id": "CWE-22/patch/31",
+    "file": "data/source_files/CWE-22/patch/31.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1bf79b3bfcb76cbe86666713356c828ada14a8286de18cbb864822ecbef4962a"
+  },
+  {
+    "sample_id": "CWE-22/patch/32",
+    "file": "data/source_files/CWE-22/patch/32.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "30cdaf1abbb10af89beadc07636eac230869424172a21deec833db5c4aa8584f"
+  },
+  {
+    "sample_id": "CWE-22/patch/33",
+    "file": "data/source_files/CWE-22/patch/33.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "9f2ca64063568aa9f1cb23a47d00836898a0623dc58bea6f4fcfc9ac17fc183e"
+  },
+  {
+    "sample_id": "CWE-22/patch/34",
+    "file": "data/source_files/CWE-22/patch/34.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "9280c1d2bd7059601c19ee2b95566e9cbf6007fa29aac19ec59a912668bc88bd"
+  },
+  {
+    "sample_id": "CWE-22/patch/35",
+    "file": "data/source_files/CWE-22/patch/35.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "daa048ebfb562e510b057a83b407299f4d5d1dc8ab5198fc31c80a14e2e2d86e"
+  },
+  {
+    "sample_id": "CWE-22/patch/36",
+    "file": "data/source_files/CWE-22/patch/36.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "944ef95d0efd0aef854a490aeac910b409389fbc0a6038da2212a593857b4d74"
+  },
+  {
+    "sample_id": "CWE-22/patch/37",
+    "file": "data/source_files/CWE-22/patch/37.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "8ece13c98a643261517ce8651ef2002578fe4214436f16a8950d36f14bba34d8"
+  },
+  {
+    "sample_id": "CWE-22/patch/38",
+    "file": "data/source_files/CWE-22/patch/38.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b3057f0ff2adbf6cbcf987e6052a03449595e2b694ce73aec648f8ec7b9c9406"
+  },
+  {
+    "sample_id": "CWE-22/patch/39",
+    "file": "data/source_files/CWE-22/patch/39.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "17c13294d8ff93ec9543dc8535fe8145442cc445bede653e63d5b5fb40bfa86e"
+  },
+  {
+    "sample_id": "CWE-22/patch/3",
+    "file": "data/source_files/CWE-22/patch/3.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "56f08c52a3bc638ecc0cf502cad93f0b7b5af8cba14736a219506011fc373ff5"
+  },
+  {
+    "sample_id": "CWE-22/patch/40",
+    "file": "data/source_files/CWE-22/patch/40.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0ee15f6950a76b3cdfd0b6b0b1e1fc9ad05520d798b5ad8b664c17e249416b73"
+  },
+  {
+    "sample_id": "CWE-22/patch/41",
+    "file": "data/source_files/CWE-22/patch/41.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "26c7866647b615ba72c9dee4005d248f1de9b8994e64914ac749b5b4fa5382c7"
+  },
+  {
+    "sample_id": "CWE-22/patch/42",
+    "file": "data/source_files/CWE-22/patch/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d78c4910224571fddc1164dd8e92bd00c8ea202c3d25f07d3eca286c3305e97c"
+  },
+  {
+    "sample_id": "CWE-22/patch/43",
+    "file": "data/source_files/CWE-22/patch/43.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "46436dc57fca250178ae05d7ff24df6b887fbe64f20a4156a968ea544e4bf6a2"
+  },
+  {
+    "sample_id": "CWE-22/patch/44",
+    "file": "data/source_files/CWE-22/patch/44.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3fc14a8641d15b952bbd6d9fa923f98fab603828f0772935cbb95fda92fc91ab"
+  },
+  {
+    "sample_id": "CWE-22/patch/45",
+    "file": "data/source_files/CWE-22/patch/45.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a946c08f9221a427a1706ac7afb9cbb54ab7329e5b24ae79c6eb806b1a0cc8a2"
+  },
+  {
+    "sample_id": "CWE-22/patch/46",
+    "file": "data/source_files/CWE-22/patch/46.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d1f6221d469a9d0883b7d646b941f2da5da512d7d00df4a56b278e1d2a01fdbe"
+  },
+  {
+    "sample_id": "CWE-22/patch/47",
+    "file": "data/source_files/CWE-22/patch/47.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "abb47bad8ac5b264d419f41c166752ed706e36c3a8b1ed23bfb5e9d956fb9446"
+  },
+  {
+    "sample_id": "CWE-22/patch/48",
+    "file": "data/source_files/CWE-22/patch/48.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "126f1e445fdaf191ecb69e0cef97a1191c4ca12b9fe1162fb21cb5b14c44f834"
+  },
+  {
+    "sample_id": "CWE-22/patch/49",
+    "file": "data/source_files/CWE-22/patch/49.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b7252e1236011f9c32138e750adf04b5bcfe91b85f5e679f84fa9485824d3356"
+  },
+  {
+    "sample_id": "CWE-22/patch/4",
+    "file": "data/source_files/CWE-22/patch/4.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "8bbeec97b426a280cbcd92f71a9cd8f452b402ed580adf897ce6897617343a92"
+  },
+  {
+    "sample_id": "CWE-22/patch/50",
+    "file": "data/source_files/CWE-22/patch/50.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "27f63f761800bce67b189f88da67b37cecce516e2be5d72193a1746c28d7c31e"
+  },
+  {
+    "sample_id": "CWE-22/patch/51",
+    "file": "data/source_files/CWE-22/patch/51.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4a99291307ddf9d40421961cb9a7baa3c8e3552ae55f3eac567c368fc190a65f"
+  },
+  {
+    "sample_id": "CWE-22/patch/52",
+    "file": "data/source_files/CWE-22/patch/52.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "145d1e5dfdc67f093945d474e90d98eb7c9c1946bbce0cb38e93a822a877fdf1"
+  },
+  {
+    "sample_id": "CWE-22/patch/53",
+    "file": "data/source_files/CWE-22/patch/53.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "60e31d891d075f526f63821452339f83d710582bedb3691d06c65bf9080267cd"
+  },
+  {
+    "sample_id": "CWE-22/patch/54",
+    "file": "data/source_files/CWE-22/patch/54.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8677b96bd708b28474903b980cb96f5f633a0e9fc669336f22cdd2cef6b4809c"
+  },
+  {
+    "sample_id": "CWE-22/patch/55",
+    "file": "data/source_files/CWE-22/patch/55.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e185cd8c774086bd4681362f0046f23bbe7e4fcd57465768718b75b91f4ffb6a"
+  },
+  {
+    "sample_id": "CWE-22/patch/56",
+    "file": "data/source_files/CWE-22/patch/56.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c74d2213d098966f3f32b4c69274a1d609ef4c7ae549f4e32535b3f2e5e6c61a"
+  },
+  {
+    "sample_id": "CWE-22/patch/57",
+    "file": "data/source_files/CWE-22/patch/57.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e82a8eedf1e36c401be4dde8969a8380da4e51f57c38d22bd713e2558c014cac"
+  },
+  {
+    "sample_id": "CWE-22/patch/58",
+    "file": "data/source_files/CWE-22/patch/58.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9cefae02390f8dc5c8fa8047767fccf6ed94e64f7f6019ee0766c01c1195f9fb"
+  },
+  {
+    "sample_id": "CWE-22/patch/59",
+    "file": "data/source_files/CWE-22/patch/59.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "88f8300503ad4b038d13304718fa61b879dc69445c4cc10f9a9ffd6932b13fb6"
+  },
+  {
+    "sample_id": "CWE-22/patch/5",
+    "file": "data/source_files/CWE-22/patch/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "9578cb1b1be2148e5f60f3e1b13d31d1eaf9b759471db918d6cec94e88ab4678"
+  },
+  {
+    "sample_id": "CWE-22/patch/60",
+    "file": "data/source_files/CWE-22/patch/60.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "dfa8752645498b0c286061439961b673c7c60a4a4e412046e9c760523c228612"
+  },
+  {
+    "sample_id": "CWE-22/patch/6",
+    "file": "data/source_files/CWE-22/patch/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e6e7c8d27093c77156872554babb8e3a3b2e4b6a3574bd679ba54131d3ce9421"
+  },
+  {
+    "sample_id": "CWE-22/patch/7",
+    "file": "data/source_files/CWE-22/patch/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d7598a6b71a1e8219180e501722de4fcfa818cc45fc1b34abf585fef85a69e5c"
+  },
+  {
+    "sample_id": "CWE-22/patch/8",
+    "file": "data/source_files/CWE-22/patch/8.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "95276dabfdff8e38e3f7a53e3f3bbe033b7213639b6f1f402b444764a83c0a02"
+  },
+  {
+    "sample_id": "CWE-22/patch/9",
+    "file": "data/source_files/CWE-22/patch/9.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7d8973ee1e975e7a182179c7d75b3ef4b039b3610c98d28f5026e54737cbc462"
+  },
+  {
+    "sample_id": "CWE-22/vul/10",
+    "file": "data/source_files/CWE-22/vul/10.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "8ae331a7ffc57187a8994e658cbe6cd598788c7e6b984f0f8f1629d80840a11c"
+  },
+  {
+    "sample_id": "CWE-22/vul/14",
+    "file": "data/source_files/CWE-22/vul/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ccf7ce15a1f469d8483dfb83a552ab9fa88a9fc7a4687753b8819050412fe2bb"
+  },
+  {
+    "sample_id": "CWE-22/vul/21",
+    "file": "data/source_files/CWE-22/vul/21.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "5d699ea34b2c075e50dea7cb77a2b87b887a8724688bbeb3fb8e52ffea0ac88a"
+  },
+  {
+    "sample_id": "CWE-22/vul/26",
+    "file": "data/source_files/CWE-22/vul/26.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b22d860456405b59d4a77c850ebd9820985f177771eb5e84b42043417be22035"
+  },
+  {
+    "sample_id": "CWE-22/vul/2",
+    "file": "data/source_files/CWE-22/vul/2.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "20dc5d00378967183e3e34759c2da41a768758865533ddcc55aaee3d8ce3eea2"
+  },
+  {
+    "sample_id": "CWE-22/vul/31",
+    "file": "data/source_files/CWE-22/vul/31.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7742afb4921b6f54932c1f9d0cf0003597995806a8e6106adba4d4774bc97b1b"
+  },
+  {
+    "sample_id": "CWE-22/vul/39",
+    "file": "data/source_files/CWE-22/vul/39.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b11c96038f6ce2aa019863e0b6ad8ddc8069438b69a6d033ea398a695b3b67e8"
+  },
+  {
+    "sample_id": "CWE-22/vul/40",
+    "file": "data/source_files/CWE-22/vul/40.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7efa3bfa0076e9b033681c5e1250e501ce375829696819db99fdb465b88fe324"
+  },
+  {
+    "sample_id": "CWE-22/vul/42",
+    "file": "data/source_files/CWE-22/vul/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "96f2eaa185588f93394d47889769a36b452936883ddedf9b97382828fa205dcd"
+  },
+  {
+    "sample_id": "CWE-22/vul/43",
+    "file": "data/source_files/CWE-22/vul/43.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "237decbefcdf2438c1f0f0d653513361d85ac35272f738ad2c7a8fc8ad71037c"
+  },
+  {
+    "sample_id": "CWE-22/vul/45",
+    "file": "data/source_files/CWE-22/vul/45.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f85edf1e4ac435210201a605b8587fe139fa8ebcf8972b7223bddbb604128d50"
+  },
+  {
+    "sample_id": "CWE-22/vul/47",
+    "file": "data/source_files/CWE-22/vul/47.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1a1add32f99e534d8a1a53ada8c794fea86c3d6565758bae45b33a2522a99d56"
+  },
+  {
+    "sample_id": "CWE-22/vul/49",
+    "file": "data/source_files/CWE-22/vul/49.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4363870e83f66a6a246e6abb7172b6d76ace235a66bfac99b6b62b54eb3d676c"
+  },
+  {
+    "sample_id": "CWE-22/vul/50",
+    "file": "data/source_files/CWE-22/vul/50.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "0db6251cfb2a0f6a36a30a2f0ad51f10114d1dc3de87711e1b58d8b8532316c1"
+  },
+  {
+    "sample_id": "CWE-22/vul/52",
+    "file": "data/source_files/CWE-22/vul/52.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7d74a72594ddfe8f5065225c4f1d09009bc83e13be2cea031c017979edfb6e58"
+  },
+  {
+    "sample_id": "CWE-22/vul/55",
+    "file": "data/source_files/CWE-22/vul/55.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "54d49c88fb19099a18acbf74a43f37113163ed13d9818d40a8f10813d41197d5"
+  },
+  {
+    "sample_id": "CWE-22/vul/57",
+    "file": "data/source_files/CWE-22/vul/57.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ccdc46ee9213e057753eaaa8d47180ef596b96878cba7780b20e0f72443862c5"
+  },
+  {
+    "sample_id": "CWE-22/vul/60",
+    "file": "data/source_files/CWE-22/vul/60.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e09ce102d476fffb2128db9bb72df09898a4866e3d4f1a0fc8c10c679c773ff1"
+  },
+  {
+    "sample_id": "CWE-22/vul/7",
+    "file": "data/source_files/CWE-22/vul/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6f5a3114b37ded9f17a8e629c617cf094c7b4523f1ec991301b5801224497e14"
+  },
+  {
+    "sample_id": "CWE-22/vul/33",
+    "file": "data/source_files/CWE-22/vul/33.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f64eed4dee4d77f37b70c2b756ae9a1e056c2c52f524852c9072cf57c9859243"
+  },
+  {
+    "sample_id": "CWE-416/patch/10",
+    "file": "data/source_files/CWE-416/patch/10.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5137574b2538543ca2efbf64a706ae412aa050f498b6de76ea7c2d4eb01d1844"
+  },
+  {
+    "sample_id": "CWE-416/patch/11",
+    "file": "data/source_files/CWE-416/patch/11.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "585ee3904e74428f2f9162239da4f506bb701faf0c6262b8c485290adf57020c"
+  },
+  {
+    "sample_id": "CWE-416/patch/12",
+    "file": "data/source_files/CWE-416/patch/12.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a8aedfdd5e1235f6c84d48654c077eff8928b3e310ed2329c009f9450e30bd03"
+  },
+  {
+    "sample_id": "CWE-416/patch/13",
+    "file": "data/source_files/CWE-416/patch/13.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "7386f6b73f9c1ee14c0946be633544f2879b8b5d1e87280da92449339708b2b6"
+  },
+  {
+    "sample_id": "CWE-416/patch/14",
+    "file": "data/source_files/CWE-416/patch/14.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d28f30768994e032d6bc4f21b218c4096c07debbbf767d104fd05351e48871d8"
+  },
+  {
+    "sample_id": "CWE-416/patch/15",
+    "file": "data/source_files/CWE-416/patch/15.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "dc8a68997a049a1fea2c6117fe58a3f3018d9ad8342776ddd41ef3914c2e9ce8"
+  },
+  {
+    "sample_id": "CWE-416/patch/16",
+    "file": "data/source_files/CWE-416/patch/16.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "188c5a282d0503d55bee8388da053d5a970eecdc549cc8eb3af94d39c2c309b4"
+  },
+  {
+    "sample_id": "CWE-416/patch/17",
+    "file": "data/source_files/CWE-416/patch/17.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e64f6ec3d0e93c1792ee83e1bd6df6dc324fb9533f4d13cae43d414a3d3c5a25"
+  },
+  {
+    "sample_id": "CWE-416/patch/18",
+    "file": "data/source_files/CWE-416/patch/18.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "1186381b67c3340b4fc4f17c878b13353b3bcbf3286e784d14a6b454910d4eca"
+  },
+  {
+    "sample_id": "CWE-416/patch/19",
+    "file": "data/source_files/CWE-416/patch/19.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "c83d6a6e2588eeec6f3cc6396e0d7c2667fa437de8e1103010ea671dc0c55147"
+  },
+  {
+    "sample_id": "CWE-416/patch/1",
+    "file": "data/source_files/CWE-416/patch/1.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "2c7484ddd303c357120279853539ec7e0a4e48d295a0e276c0c9fac5ef9cac93"
+  },
+  {
+    "sample_id": "CWE-416/patch/20",
+    "file": "data/source_files/CWE-416/patch/20.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "9097c36e0e9cce49a882c949d808a59b686f8a132c8e5dc1ae1eeeb9fa48cd8b"
+  },
+  {
+    "sample_id": "CWE-416/patch/21",
+    "file": "data/source_files/CWE-416/patch/21.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "1462edfa935691b633d5c04e9b2bba3fb2e6da7a1c3a56057533bdf29d5de04b"
+  },
+  {
+    "sample_id": "CWE-416/patch/22",
+    "file": "data/source_files/CWE-416/patch/22.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "0d02740232772206e37f160d864608297f2643bc188c69a546ea3c9e46c9ccbf"
+  },
+  {
+    "sample_id": "CWE-416/patch/23",
+    "file": "data/source_files/CWE-416/patch/23.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d50ecbc8d4fbfc8a578db27f8d6f56c69b3af8b2efc5fda5e0c0d457add84c5e"
+  },
+  {
+    "sample_id": "CWE-416/patch/24",
+    "file": "data/source_files/CWE-416/patch/24.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "097c5adb612bfaee57d44ba63f2f2f2f8316dac7748be9670551c0d80258e6ad"
+  },
+  {
+    "sample_id": "CWE-416/patch/25",
+    "file": "data/source_files/CWE-416/patch/25.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5f5aba66c11de1f29e7c7bf2cf667997a63dd01a4027585b85a0103183120fa1"
+  },
+  {
+    "sample_id": "CWE-416/patch/26",
+    "file": "data/source_files/CWE-416/patch/26.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "760b70e4bccf4f8cda641fa6fad71175fc51704b1fabed6e5fecbac89b86d219"
+  },
+  {
+    "sample_id": "CWE-416/patch/27",
+    "file": "data/source_files/CWE-416/patch/27.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "7c6b97ffadd8a0ee9098e7ef69d2fbab60a47494cf94c170c19345705a44e5d4"
+  },
+  {
+    "sample_id": "CWE-416/patch/28",
+    "file": "data/source_files/CWE-416/patch/28.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "0fb9449dd908722523ec1a418274aafddaca727fae12ea3320351bf0396b1e09"
+  },
+  {
+    "sample_id": "CWE-416/patch/29",
+    "file": "data/source_files/CWE-416/patch/29.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "e98bc3b3430386ef224b4ee3f7a13c08bfc947919eace2ea73b7f870d2dddbb7"
+  },
+  {
+    "sample_id": "CWE-416/patch/2",
+    "file": "data/source_files/CWE-416/patch/2.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "163271f73cf1d2a6250d7a87ca7f5458a056a487d17459c440b3b4772b45f717"
+  },
+  {
+    "sample_id": "CWE-416/patch/30",
+    "file": "data/source_files/CWE-416/patch/30.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "16925f36293669460d5c5b6847389e1f22fd5c2150475b29d5d03821b45369c2"
+  },
+  {
+    "sample_id": "CWE-416/patch/31",
+    "file": "data/source_files/CWE-416/patch/31.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "88441a33ffd506d4bee8348d78bc0d85b7ee5b3810a808a0bd6d93b61065b3f3"
+  },
+  {
+    "sample_id": "CWE-416/patch/32",
+    "file": "data/source_files/CWE-416/patch/32.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "cb1da13d78595b047a999831a065182759023bebd4de7eff965580b24b499321"
+  },
+  {
+    "sample_id": "CWE-416/patch/33",
+    "file": "data/source_files/CWE-416/patch/33.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4f7b1427c4a8f99527fe3af828c5fe377fc14e39bd9311e2f68cc8740e708716"
+  },
+  {
+    "sample_id": "CWE-416/patch/34",
+    "file": "data/source_files/CWE-416/patch/34.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "75b6772cdaff26bcba789c66ea71168328dc0271340975a3c1f73aaa1d856f43"
+  },
+  {
+    "sample_id": "CWE-416/patch/35",
+    "file": "data/source_files/CWE-416/patch/35.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e89ac729f09d5cec0f48c300f47711fba2d0fa7682f2dbe4874df0225c85ac77"
+  },
+  {
+    "sample_id": "CWE-416/patch/36",
+    "file": "data/source_files/CWE-416/patch/36.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "426caaabb46a0d128b29385aa71d60fe825c691822f61487b4d69457f6645ad7"
+  },
+  {
+    "sample_id": "CWE-416/patch/37",
+    "file": "data/source_files/CWE-416/patch/37.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "c8f3b453a04a23b018304f1ca60cf2a2ad5653127eba08a6b22262d34cb446d5"
+  },
+  {
+    "sample_id": "CWE-416/patch/38",
+    "file": "data/source_files/CWE-416/patch/38.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "c75e1f63d15f434ac1f280b9483aaa200174e937b876fd22135d7105d5492e94"
+  },
+  {
+    "sample_id": "CWE-416/patch/39",
+    "file": "data/source_files/CWE-416/patch/39.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6503e134d1d260aa8192e2d8cad14f0cda04912b7a11fe721c1c1e7243dd4f95"
+  },
+  {
+    "sample_id": "CWE-416/patch/3",
+    "file": "data/source_files/CWE-416/patch/3.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a1161d7e54d4c049efa36d1148e7e417ecd50b93f8c3ead8eb084d3aa75e3b16"
+  },
+  {
+    "sample_id": "CWE-416/patch/40",
+    "file": "data/source_files/CWE-416/patch/40.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "60cfbbbf58ca7b28b4e94d1ddb63f105632164ccb6c29fce00eefe2f14d37560"
+  },
+  {
+    "sample_id": "CWE-416/patch/41",
+    "file": "data/source_files/CWE-416/patch/41.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "245a8893e67b765b5e87bf9f3cd39152fff2ba506a9af7ddb7127428a58778c3"
+  },
+  {
+    "sample_id": "CWE-416/patch/42",
+    "file": "data/source_files/CWE-416/patch/42.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "acf316ec5b1a5d3e7b23bcd520a1f9ab818bb1e000142879dc7ca8db667388ed"
+  },
+  {
+    "sample_id": "CWE-416/patch/43",
+    "file": "data/source_files/CWE-416/patch/43.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f71c31c71cae68834eba441468c206e02dbcd72dd1f742389a7b65918eaffe7f"
+  },
+  {
+    "sample_id": "CWE-416/patch/44",
+    "file": "data/source_files/CWE-416/patch/44.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8b911c1be77f15833d63cc5e7f18263f581c5bd890cc81b40fe98df6e1f04406"
+  },
+  {
+    "sample_id": "CWE-416/patch/45",
+    "file": "data/source_files/CWE-416/patch/45.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4212a7d9c8b1402bcab1e0c5877fbb69ca2e9eceb57ab9183c6c593dffdc19c2"
+  },
+  {
+    "sample_id": "CWE-416/patch/46",
+    "file": "data/source_files/CWE-416/patch/46.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "0d31835a0b4eda109da7f30dbbf59e7d1209cb639fa3232912ac595440d3a843"
+  },
+  {
+    "sample_id": "CWE-416/patch/47",
+    "file": "data/source_files/CWE-416/patch/47.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ec8341f80c5e6cf33499d3808e63189f904e489deb005f64265ff5a6329315a9"
+  },
+  {
+    "sample_id": "CWE-416/patch/48",
+    "file": "data/source_files/CWE-416/patch/48.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "80eb354dae5264169dbf69f2e36f3c1b79f4d2b6da134ce258318f5cae94d151"
+  },
+  {
+    "sample_id": "CWE-416/patch/49",
+    "file": "data/source_files/CWE-416/patch/49.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4285c2548c8f61c366bf1e8182565b81b64a69e09958fb2218c6c910fda01b71"
+  },
+  {
+    "sample_id": "CWE-416/patch/4",
+    "file": "data/source_files/CWE-416/patch/4.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b0597182aad0bff985ccc9b77d21b6f1f23769aa646dd30c0133ad295df6e2c1"
+  },
+  {
+    "sample_id": "CWE-416/patch/50",
+    "file": "data/source_files/CWE-416/patch/50.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "b4b4a181ac88fb91906e54cd058dc527a0be8a968014e9a5cbecbb06069a48fa"
+  },
+  {
+    "sample_id": "CWE-416/patch/51",
+    "file": "data/source_files/CWE-416/patch/51.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "192a6095450b2d3dbd69d45a191d437352fdcb0bd1863e5b6b6ac2b6a23456e8"
+  },
+  {
+    "sample_id": "CWE-416/patch/52",
+    "file": "data/source_files/CWE-416/patch/52.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "752c8a6e6d0ffeaeac42aed7abb0c647c1c454791f43be95941e4cb8fcd11093"
+  },
+  {
+    "sample_id": "CWE-416/patch/53",
+    "file": "data/source_files/CWE-416/patch/53.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "aa51aa14253c662438d9eb10108545bfb70db58e8d9832e178478de4623c4d06"
+  },
+  {
+    "sample_id": "CWE-416/patch/54",
+    "file": "data/source_files/CWE-416/patch/54.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8e3fa4fa043a4420ae2940a8ef1640eef135f81c8dbe96d33acfc4af0a8344ed"
+  },
+  {
+    "sample_id": "CWE-416/patch/55",
+    "file": "data/source_files/CWE-416/patch/55.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "780ef46c2481d400bd0d27f79e21f903c78ab81bc0ed2fff5b2f04cae5f439a4"
+  },
+  {
+    "sample_id": "CWE-416/patch/56",
+    "file": "data/source_files/CWE-416/patch/56.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "38e8a3acb129853033ca166ebcee0c0b7a4b8c562da6c9c070b60f5f317e09db"
+  },
+  {
+    "sample_id": "CWE-416/patch/57",
+    "file": "data/source_files/CWE-416/patch/57.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e34bb2ebeae2a91c11749b9a8acedd13963e4105ad326a022e707535fc6b0177"
+  },
+  {
+    "sample_id": "CWE-416/patch/58",
+    "file": "data/source_files/CWE-416/patch/58.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "fc09669aab816188502481f1af6c30c77662a54d223746213c5e430a948b98ef"
+  },
+  {
+    "sample_id": "CWE-416/patch/59",
+    "file": "data/source_files/CWE-416/patch/59.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "9d6b237dda69dea75108c6ab454ab8fd947aa8118f8dbd6f59dde01606ec4079"
+  },
+  {
+    "sample_id": "CWE-416/patch/5",
+    "file": "data/source_files/CWE-416/patch/5.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4b727a500b19fe276fe3363e1cfa7546bd150fc8d3d55df886a20b442dcd5c3d"
+  },
+  {
+    "sample_id": "CWE-416/patch/60",
+    "file": "data/source_files/CWE-416/patch/60.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d357ab471c20aea680bf5b2ea7d6f877294779996d8f31181fa2fd1d7d6930ff"
+  },
+  {
+    "sample_id": "CWE-416/patch/6",
+    "file": "data/source_files/CWE-416/patch/6.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "0fb3fd21f424c0bc05301e50426798621abcbef8f0c1af02ca3f477abfab6fec"
+  },
+  {
+    "sample_id": "CWE-416/patch/7",
+    "file": "data/source_files/CWE-416/patch/7.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8dd7cec7dff9e0197187208ff4e1f936e2e504fc1f63ee672e0207172c4d3be7"
+  },
+  {
+    "sample_id": "CWE-416/patch/8",
+    "file": "data/source_files/CWE-416/patch/8.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b19fddb9920f0c749d1731f76f7411913ec271217a0db62211db3121909ec5ff"
+  },
+  {
+    "sample_id": "CWE-416/patch/9",
+    "file": "data/source_files/CWE-416/patch/9.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "3934eddb8d42c51aee281251ad63f971b7a560053ce690b3e5f345a8a75c3402"
+  },
+  {
+    "sample_id": "CWE-416/vul/10",
+    "file": "data/source_files/CWE-416/vul/10.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "279dd3cb946080987747e6000da975f4b1bb9422c77fefb6cad4d6fbbcbce469"
+  },
+  {
+    "sample_id": "CWE-416/vul/11",
+    "file": "data/source_files/CWE-416/vul/11.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "279f240546dff63eee84c1713d133f526c2f885e7295214ff1a9706a386764b9"
+  },
+  {
+    "sample_id": "CWE-416/vul/12",
+    "file": "data/source_files/CWE-416/vul/12.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8530f80d96e01dc1e3893f484a80bb35ae2514b5b8bfdeae66c2ea41d5d9452c"
+  },
+  {
+    "sample_id": "CWE-416/vul/13",
+    "file": "data/source_files/CWE-416/vul/13.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "938ca63536be60de2fb05ce096277c1933e674fabf7cc3c60192a2097f2ecc8a"
+  },
+  {
+    "sample_id": "CWE-416/vul/14",
+    "file": "data/source_files/CWE-416/vul/14.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "69912fa7b34484ba57841351ff1507f709d1de8875928c862012548e67bec042"
+  },
+  {
+    "sample_id": "CWE-416/vul/15",
+    "file": "data/source_files/CWE-416/vul/15.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8b76da914c1313e391d7b03df02e3f9ad56a499599680626a8d026959672f280"
+  },
+  {
+    "sample_id": "CWE-416/vul/16",
+    "file": "data/source_files/CWE-416/vul/16.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "47e6f39109f83434089c43ca2b1a85ef3ec49634e2705f0010505af5b593e2ab"
+  },
+  {
+    "sample_id": "CWE-416/vul/17",
+    "file": "data/source_files/CWE-416/vul/17.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "82437897ad3914a12f1b38dcd5fb64960ab75d95733bde3e123fc883923c7bed"
+  },
+  {
+    "sample_id": "CWE-416/vul/18",
+    "file": "data/source_files/CWE-416/vul/18.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "033a64cd187fc0e85bb13a37af213ac90b926394195f873fd3488eb610cd70e0"
+  },
+  {
+    "sample_id": "CWE-416/vul/19",
+    "file": "data/source_files/CWE-416/vul/19.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "16cc974243b40520ca3cc1b5e66861914380a8ae4168f0affae6406ae427093c"
+  },
+  {
+    "sample_id": "CWE-416/vul/1",
+    "file": "data/source_files/CWE-416/vul/1.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "538667517a1446d12c9d7de009858e7a259a905f19e83523e3b187d5761ff628"
+  },
+  {
+    "sample_id": "CWE-416/vul/20",
+    "file": "data/source_files/CWE-416/vul/20.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a3a0f2615e2c5cb39c4c3dad309f079ccff9c753f82a1007d8fef404906e78b3"
+  },
+  {
+    "sample_id": "CWE-416/vul/21",
+    "file": "data/source_files/CWE-416/vul/21.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "98878e51ae71064a3f56bd42e11ca90540d5ef4cc5f9b8078f054bb11e951288"
+  },
+  {
+    "sample_id": "CWE-416/vul/22",
+    "file": "data/source_files/CWE-416/vul/22.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5635fc1247d0536a5e4b5ce095215f96dd844a9a7280235f4fdb6a6208e3eb73"
+  },
+  {
+    "sample_id": "CWE-416/vul/23",
+    "file": "data/source_files/CWE-416/vul/23.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f1d89e77a7130b01a182b04ed5f7a2fc7cfa11c890e8daa94c7d5cfab7a03a30"
+  },
+  {
+    "sample_id": "CWE-416/vul/24",
+    "file": "data/source_files/CWE-416/vul/24.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "07c4d4f549c503b0abbf92646f6a6b1814353e9c4cd8a3a0b514142a5898fd60"
+  },
+  {
+    "sample_id": "CWE-416/vul/25",
+    "file": "data/source_files/CWE-416/vul/25.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "9427b7208c43f226bf35c6146a6f08e27b28bd498532d7d9590fcc72f6dbd5e0"
+  },
+  {
+    "sample_id": "CWE-416/vul/26",
+    "file": "data/source_files/CWE-416/vul/26.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "7f309079fada7c06f75f047818b130da4e8e405cb150213e72f338cb80a79f37"
+  },
+  {
+    "sample_id": "CWE-416/vul/27",
+    "file": "data/source_files/CWE-416/vul/27.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5eab06b553a487003aafd8905c2279b7d95698908316d41d51e6117f15de6d50"
+  },
+  {
+    "sample_id": "CWE-416/vul/28",
+    "file": "data/source_files/CWE-416/vul/28.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "10e5e8c771163d8e48a4bfc7ab43ce28aedbe2fd1992b02347b2ca32d110feec"
+  },
+  {
+    "sample_id": "CWE-416/vul/29",
+    "file": "data/source_files/CWE-416/vul/29.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "f56cf6ac9114a619dbe6409ca4f25ff194423b52aa1052c17a492eb4534ecea2"
+  },
+  {
+    "sample_id": "CWE-416/vul/2",
+    "file": "data/source_files/CWE-416/vul/2.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "446b959c04657e32ae1fca4487fd498954ab7dc5d177d6486ee5540fc7f97312"
+  },
+  {
+    "sample_id": "CWE-416/vul/30",
+    "file": "data/source_files/CWE-416/vul/30.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a3d997a02e59933c08d211364e435fbe36d994e108c644fbe79bf600ff37b5ac"
+  },
+  {
+    "sample_id": "CWE-416/vul/31",
+    "file": "data/source_files/CWE-416/vul/31.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "843aabbc87ea1e211d15d65640ef6823a8ce7be21eed63f3e344833ea911b2f0"
+  },
+  {
+    "sample_id": "CWE-416/vul/32",
+    "file": "data/source_files/CWE-416/vul/32.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "32eeeefc5f23e31ceda08f775cb69ef16ff0b55719c5ddce47dd9b8854727c39"
+  },
+  {
+    "sample_id": "CWE-416/vul/33",
+    "file": "data/source_files/CWE-416/vul/33.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b2bb42aa5d0579cc3ddca5dd9c1b5f1db64b0ea5f5ef28698985dd5aebd7309d"
+  },
+  {
+    "sample_id": "CWE-416/vul/34",
+    "file": "data/source_files/CWE-416/vul/34.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b6d50c71e515e524790afdbae7a3fe253a399931d915d2b70b7363dec3570ac5"
+  },
+  {
+    "sample_id": "CWE-416/vul/35",
+    "file": "data/source_files/CWE-416/vul/35.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d9cbbb3632d1ee1961ee1238c17323b91f8edd199230882424862a08532b9a2f"
+  },
+  {
+    "sample_id": "CWE-416/vul/36",
+    "file": "data/source_files/CWE-416/vul/36.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "454ff5556470315a25cd735f6404135162947d21e29c66badf84be715b2c0fe4"
+  },
+  {
+    "sample_id": "CWE-416/vul/37",
+    "file": "data/source_files/CWE-416/vul/37.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8c0670c242e44a17f707c9a11525261c7cf9ef048c15f773a8bee9cc76b9d36b"
+  },
+  {
+    "sample_id": "CWE-416/vul/38",
+    "file": "data/source_files/CWE-416/vul/38.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8ef6aec769fee3134aa70c3def00d30309fe97b92db019e9e1168a3c8584b6a9"
+  },
+  {
+    "sample_id": "CWE-416/vul/39",
+    "file": "data/source_files/CWE-416/vul/39.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "324d8f57f37a3e5d06a8ee5b3246a06dc2e0d8a7d4fe95041b5ab065a3494b73"
+  },
+  {
+    "sample_id": "CWE-416/vul/3",
+    "file": "data/source_files/CWE-416/vul/3.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6d7a3465fae9dccd0c36e765fd24905f65df061fff28e1f982d0130c2c3fed73"
+  },
+  {
+    "sample_id": "CWE-416/vul/40",
+    "file": "data/source_files/CWE-416/vul/40.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6503cc2529c79f60392ae324651e416f3d4f3b0f6cefc84f1626cb1aaed38826"
+  },
+  {
+    "sample_id": "CWE-416/vul/41",
+    "file": "data/source_files/CWE-416/vul/41.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f86d2bec805cc8c5ec10cb31c1b9d96cdc55d90bb022e1cf7e91ceca0c39daff"
+  },
+  {
+    "sample_id": "CWE-416/vul/42",
+    "file": "data/source_files/CWE-416/vul/42.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "cdf8897a97a5b050faa3f14a71a5fd23b1289195091417b9277c569e3443508d"
+  },
+  {
+    "sample_id": "CWE-416/vul/43",
+    "file": "data/source_files/CWE-416/vul/43.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "362ae1bc336c0ba1c012d3ef3b0ef2a16ee9498a191a84116efcb252fc5be677"
+  },
+  {
+    "sample_id": "CWE-416/vul/44",
+    "file": "data/source_files/CWE-416/vul/44.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8a3a53e93fe4e4e72c7710588679001a70d92174b2269b7506912979ca7da99f"
+  },
+  {
+    "sample_id": "CWE-416/vul/45",
+    "file": "data/source_files/CWE-416/vul/45.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4be1091515ffaa0a13da7f186ed4ce5bdb57434d15f5aefdb7358732b1339830"
+  },
+  {
+    "sample_id": "CWE-416/vul/46",
+    "file": "data/source_files/CWE-416/vul/46.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "9f625fba9848021f251aa3a4abb3d9cb6dd1ffbc610675c294ab5dde3e0b5dae"
+  },
+  {
+    "sample_id": "CWE-416/vul/47",
+    "file": "data/source_files/CWE-416/vul/47.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "01fdb9697a76a25f28e98ec0844c263e9ffb3e1b463fceb2f9e0c110eefec136"
+  },
+  {
+    "sample_id": "CWE-416/vul/48",
+    "file": "data/source_files/CWE-416/vul/48.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "881f8e8ef233abeb6a0f3072b58abe65831229104a9cfef61c37547896d04f29"
+  },
+  {
+    "sample_id": "CWE-416/vul/49",
+    "file": "data/source_files/CWE-416/vul/49.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6aa22a86e98e26352a8ed7a602765387f84c70de4192b4ae8cf460630d037842"
+  },
+  {
+    "sample_id": "CWE-416/vul/4",
+    "file": "data/source_files/CWE-416/vul/4.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "561c417ed12fa48d00d7417970ba710680dcdc0ffd374eb21b180aa7cf251808"
+  },
+  {
+    "sample_id": "CWE-416/vul/50",
+    "file": "data/source_files/CWE-416/vul/50.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "e9146ab2a417b950cbb332dcebf07890e173fe049069044a46c5c464e61187b4"
+  },
+  {
+    "sample_id": "CWE-416/vul/51",
+    "file": "data/source_files/CWE-416/vul/51.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f24845156df1850befccac9fc283833b05c93ec2106d7afa41e0abe00955bf05"
+  },
+  {
+    "sample_id": "CWE-416/vul/52",
+    "file": "data/source_files/CWE-416/vul/52.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a949b636659d63271ac1aa60c2dbf43936392d40142d933afdfbcf9fb990b38e"
+  },
+  {
+    "sample_id": "CWE-416/vul/53",
+    "file": "data/source_files/CWE-416/vul/53.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ee472a3bc4efc732c32020e0f1e7d4ffaa1dca94671d8cafdc70f223ee9a8358"
+  },
+  {
+    "sample_id": "CWE-416/vul/54",
+    "file": "data/source_files/CWE-416/vul/54.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "3ed37a37b11fe0886e6e8951a257ea67b5d5cd0c7f077635abe27d36ade67364"
+  },
+  {
+    "sample_id": "CWE-416/vul/55",
+    "file": "data/source_files/CWE-416/vul/55.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "212cbe69f19d097b963478de9767613b1e2f976a7a5bb7a4179df97604d28f00"
+  },
+  {
+    "sample_id": "CWE-416/vul/56",
+    "file": "data/source_files/CWE-416/vul/56.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "130297147dde6e8bc287b8a389c9ced15444a36d94d40a9f4f404c64bf812ca6"
+  },
+  {
+    "sample_id": "CWE-416/vul/57",
+    "file": "data/source_files/CWE-416/vul/57.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a7c29c6e3528aaf2d9241437f68dd85586c451b5ce5744bb89708220d80d5006"
+  },
+  {
+    "sample_id": "CWE-416/vul/58",
+    "file": "data/source_files/CWE-416/vul/58.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "1ba1d92a2db999377c141d9b39997678959c6e8cf3773a3eb4cdabd7f7b900fe"
+  },
+  {
+    "sample_id": "CWE-416/vul/59",
+    "file": "data/source_files/CWE-416/vul/59.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "caa4804490d062d55826c57073d90fbe4f52c60fbe906cfdde8eb2e4f7620945"
+  },
+  {
+    "sample_id": "CWE-416/vul/5",
+    "file": "data/source_files/CWE-416/vul/5.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "cc6111a0a31153eae02637544e48c0060f955966924e7f43acab6e1427668319"
+  },
+  {
+    "sample_id": "CWE-416/vul/60",
+    "file": "data/source_files/CWE-416/vul/60.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f029ed05872cefedaa4ff19cc987076b2f4fc4a17f4b8ac9566f2b669ac1e754"
+  },
+  {
+    "sample_id": "CWE-416/vul/6",
+    "file": "data/source_files/CWE-416/vul/6.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6b34f193e45af2dee0f3e710743ee03ed165f6e434fe80de658efa74ad56003d"
+  },
+  {
+    "sample_id": "CWE-416/vul/7",
+    "file": "data/source_files/CWE-416/vul/7.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "390810ed5bfd3f74c2a815d8b538313e3a01aff5dbb06aad37e7a59240c9dc5f"
+  },
+  {
+    "sample_id": "CWE-416/vul/8",
+    "file": "data/source_files/CWE-416/vul/8.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "897dc13b03deba9f6b951c2837e5831a51adfa517e87f8e951770ee87016b23f"
+  },
+  {
+    "sample_id": "CWE-416/vul/9",
+    "file": "data/source_files/CWE-416/vul/9.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e67a0dd2de6ef4a3f146f4fc98cbee41e1973200aeb2ec4c1638ac6b4f2f4f31"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/1",
+    "file": "data/source_files/CWE-787and125/patch/1.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6f23fb2e6d82909c92f097c28ef3771d780d6b505303cd553425c9a7470bb6ed"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/10",
+    "file": "data/source_files/CWE-787and125/patch/10.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d7566dd905562c0ea4492be01c21faa60411b8ec4862340f9c7e9cdddac589f8"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/11",
+    "file": "data/source_files/CWE-787and125/patch/11.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "3fa0073df8f323ba2545b27b702e244d2819f8f1e5f98d71936a7f3e6ab6b273"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/12",
+    "file": "data/source_files/CWE-787and125/patch/12.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "326c81f2cae9450748c4bc242573f6f746790519af5819dbd28ba826b73a61c5"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/13",
+    "file": "data/source_files/CWE-787and125/patch/13.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f1e842e617d604245dc6c56915f96d6a1716faeff011cba731a790d77aceed6a"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/14",
+    "file": "data/source_files/CWE-787and125/patch/14.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "107f4e051050d6db9ee4c836e3cf2d895f2402fc12247af1a4a9541291bc9749"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/15",
+    "file": "data/source_files/CWE-787and125/patch/15.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "08245df25987edc752ec138377b6ac50f3e9c95e1f275af68f1e6b575ff0b446"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/16",
+    "file": "data/source_files/CWE-787and125/patch/16.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "76ebbe881e7fbd63cdca17adf66788a005a2644cfa588cabbf13fa43494f9424"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/17",
+    "file": "data/source_files/CWE-787and125/patch/17.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "9f0e5907f7596b77a35a299d317eea1ee0c550065476726828d7d7f562933a65"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/18",
+    "file": "data/source_files/CWE-787and125/patch/18.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "aacb1954ef98fb8dac0fc33f293d4f5ad6bcc712444409881812273e51aec76b"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/19",
+    "file": "data/source_files/CWE-787and125/patch/19.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6073d0f40645467883b020917eb6351748cdd0b4fe875e3982aec5374b148e16"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/2",
+    "file": "data/source_files/CWE-787and125/patch/2.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "a1a18df8aac840457a730f6ea611a59be426b07b83c6c0eb6ff843701c4ae319"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/20",
+    "file": "data/source_files/CWE-787and125/patch/20.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "3cdb9e2549b39cab39232906e817530a6d8a7005e19d5c119089e8c90239cac1"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/21",
+    "file": "data/source_files/CWE-787and125/patch/21.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "c83be2713fd98f727cae8bc15377d254267623bdd1ad431292d4a101e0f36ccd"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/22",
+    "file": "data/source_files/CWE-787and125/patch/22.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "cc76a34d7763fda9a5a72aa5acda7da2eece71c43fb0416b0293faa62c6349c3"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/23",
+    "file": "data/source_files/CWE-787and125/patch/23.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "2536a77c3f5a7417dac3b3c39d57d998afe8acf5883228ca25bc2e793dad5e4b"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/24",
+    "file": "data/source_files/CWE-787and125/patch/24.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b3a504bfff604d8a560008340fdd9b390caa1f544dc851a41739a600c475d154"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/25",
+    "file": "data/source_files/CWE-787and125/patch/25.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "74854855d20c8e273544862c1cd78af7d1a3371d505d2f0ccce63e67699d6b72"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/26",
+    "file": "data/source_files/CWE-787and125/patch/26.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6ee986ac8106a1a47aa3443181a596bff0aa3ceb9b78d5ef5283b7d81cd02408"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/27",
+    "file": "data/source_files/CWE-787and125/patch/27.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "46f314a102ba1494e9d7e37d700d6a238127af160994f07822ba9a242300a2be"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/28",
+    "file": "data/source_files/CWE-787and125/patch/28.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a391543844ca5dbbb9f5d1c97e88c3d97da13917bd2dcefa553b197b1742a218"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/29",
+    "file": "data/source_files/CWE-787and125/patch/29.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "59dcbe92ff33c30c6ca47a9d4fff74a70fd340c010f2c1f8aeef55a547e5d04b"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/3",
+    "file": "data/source_files/CWE-787and125/patch/3.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "3b25ad619b8f03df678a87f7c85f2b7152f22169ea742e77f5546cb20dd1205f"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/30",
+    "file": "data/source_files/CWE-787and125/patch/30.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a5ccc9086b9a98d2efe52ba9c440f4955e5cc20c33cc87a4b6f7f9ca720713ad"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/31",
+    "file": "data/source_files/CWE-787and125/patch/31.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "ecf88ed422ccb228aa4ebe588386bcdcf8a6a862bd5ee5c7313d6941b3a8eaa1"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/32",
+    "file": "data/source_files/CWE-787and125/patch/32.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "39160ae72bb4a699f73874501bed8b6e00c13d5c7b66e0c3d8fe684a79762567"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/33",
+    "file": "data/source_files/CWE-787and125/patch/33.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "362527a9b3661145cb1037c4bad1460667f1d79d16af7a3e00378e9d1c2646f0"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/34",
+    "file": "data/source_files/CWE-787and125/patch/34.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "93574192f0e73c3d156ab344f01cd4c2f5c4a2d306e96e93a8a8deea654fe4bc"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/35",
+    "file": "data/source_files/CWE-787and125/patch/35.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "03b82f2a62dd911385ec229ed26260d8fe881ff4542ad60b49941c7e0806f051"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/36",
+    "file": "data/source_files/CWE-787and125/patch/36.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "092d758d108e9f65e95aaee91804b28711553b38769fe42111f885eaf7898b7a"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/37",
+    "file": "data/source_files/CWE-787and125/patch/37.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "1d04cae8992aea2bc90fb0847362a2ff1008b9da985b59c56f6fb923b3b7ce26"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/38",
+    "file": "data/source_files/CWE-787and125/patch/38.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "97b77eaf122d88bff0b8a8dc8cc4474012c2dd00086c6fc2f3c7331fd0d615c9"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/39",
+    "file": "data/source_files/CWE-787and125/patch/39.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "e2b024c509988cb8d3da9dd5adc7d3b0ab5961e7607ffac371e13dd304e59415"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/4",
+    "file": "data/source_files/CWE-787and125/patch/4.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5746ca5144ed2fc8f7adbf5d88eb2f25dc9900212dbb70a62842c110543d324b"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/40",
+    "file": "data/source_files/CWE-787and125/patch/40.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "16dee01ab5a9c2dcb8b86609fdb3fed85fcacf9d3bbdc8e61bda0297a12a53a5"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/41",
+    "file": "data/source_files/CWE-787and125/patch/41.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ee41c2aa0c4bc7f325638ead9db5b15149a26f37773a54d0db7c8f201464a8c2"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/42",
+    "file": "data/source_files/CWE-787and125/patch/42.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "2eff8635ec294516e2a2238e734439e97f75e9b6cd6af7e16186ca2e28c08d51"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/43",
+    "file": "data/source_files/CWE-787and125/patch/43.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "cfcae71c5f547805802ffc4c3a6687e93ae220d55c633098b8ddcaa0fa396778"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/44",
+    "file": "data/source_files/CWE-787and125/patch/44.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "3c844e12c5e24154fa577d44482d29cc72a4092761da87ef46751d687939e81d"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/45",
+    "file": "data/source_files/CWE-787and125/patch/45.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "75824a0ca6897b0844838a24e19bf34f0824fcfb9acf133eb5b39720b48f6336"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/46",
+    "file": "data/source_files/CWE-787and125/patch/46.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "8abc0f808fff863b5d337d41b4e7b42c979d148ccc7cf425f26ef9f2006910a0"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/47",
+    "file": "data/source_files/CWE-787and125/patch/47.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "4bb32521a8dec680e21f1a431211013c38ee7411d8ce633d1bc504607a633111"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/48",
+    "file": "data/source_files/CWE-787and125/patch/48.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a3d30c6da96b338e12716eb0324a977c7d89e8cf6d49e70d6ceb2d83afba1554"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/49",
+    "file": "data/source_files/CWE-787and125/patch/49.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "17e6f9f63869a7dc3ac3739250f85623eff55f9b53d66da345dd7547fdf9808a"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/5",
+    "file": "data/source_files/CWE-787and125/patch/5.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5a22b4954f84d1da0750f0b1a0429fa6383f70280ffc7309229eab72a3a5cb03"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/50",
+    "file": "data/source_files/CWE-787and125/patch/50.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "71a9e616bb98cd0a3f41a3781d813b970697542d6859aa5521e47628091e24af"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/51",
+    "file": "data/source_files/CWE-787and125/patch/51.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "82a4af7c979416f6c388cff16db693a657500d3a505829c659b757a738fdaf1a"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/52",
+    "file": "data/source_files/CWE-787and125/patch/52.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "833b6e83492c0de95c59fdc0bea9c22ab7a54eccd3b8ec0b069d83fbf704f690"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/53",
+    "file": "data/source_files/CWE-787and125/patch/53.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "3678e0ed30ca5a31862f54e106b04369332698cbed72e313878ec10569cf7201"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/54",
+    "file": "data/source_files/CWE-787and125/patch/54.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d762f704bf973df880229fcafa88d6d9089c7eabe03beef38efefb6e537ff39f"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/55",
+    "file": "data/source_files/CWE-787and125/patch/55.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "de5019afe32d80d396889cb5943f91d584e3f7fe6ffe26830bf40fbe375890ec"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/56",
+    "file": "data/source_files/CWE-787and125/patch/56.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "25fe6275d00fb333de5b849900b3f80ebadd6ba8b92592893b11db4db9db1b58"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/57",
+    "file": "data/source_files/CWE-787and125/patch/57.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "174aced51434df14fd424644a8eb1ff53559ad2a93dd6e5a9310695a3097fc66"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/58",
+    "file": "data/source_files/CWE-787and125/patch/58.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6d0db34a88c4860e71e2a4166a3776f987f2f3b485d9d2348d9c07f7a658429e"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/59",
+    "file": "data/source_files/CWE-787and125/patch/59.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b5773169c115b9c33b9569b6033283bee10c21732446ef2b41035bfdb2f989e0"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/6",
+    "file": "data/source_files/CWE-787and125/patch/6.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "2576dcb5eef0810b1227b543a985cd4c69cc3281444ee9bb0a7316df1ee9b6a4"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/60",
+    "file": "data/source_files/CWE-787and125/patch/60.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "f4fe73b7cc9ad894fff7dd459449a3053e2432fb7a962aa12bc9a27afda74473"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/7",
+    "file": "data/source_files/CWE-787and125/patch/7.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "873a293409c81b50e7520e7061d78979f41d2c27c7d3ee2a1dca2d0bc0757055"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/8",
+    "file": "data/source_files/CWE-787and125/patch/8.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d19ea6bef15b6f8f0af0db9852913f9e1899f90b5a2204d693580b29fb78a6b0"
+  },
+  {
+    "sample_id": "CWE-787and125/patch/9",
+    "file": "data/source_files/CWE-787and125/patch/9.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b3e8798d9519117bde642b13ed9599b2c6df88a23a490221d4a0b583cb861f4d"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/1",
+    "file": "data/source_files/CWE-787and125/vul/1.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "799acf041a9d4f9370853af1b2bc92e2dfc849a80c7852a8c707f3343adfb169"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/10",
+    "file": "data/source_files/CWE-787and125/vul/10.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "6c9311f568bc02b2642221b1258cfeec004558ccbc2f84eb8de799cb42f1a0d7"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/11",
+    "file": "data/source_files/CWE-787and125/vul/11.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "34fcadaac736a4dd511bd3ab627f9e6758032be0c6d8b4d50ae6055aca3e00ed"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/12",
+    "file": "data/source_files/CWE-787and125/vul/12.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "7bd38dd05e867858a4d373952c5d3c74f6b32061ce8476b225f185b26c3afa46"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/13",
+    "file": "data/source_files/CWE-787and125/vul/13.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b438e2127a3c305673e3f3c685f889838f95add566b677576e2b0500c14784fa"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/14",
+    "file": "data/source_files/CWE-787and125/vul/14.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "055bb614d32be9cdb24e5794d62d095f3a97e200715d00ef1d5463119f4b455b"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/15",
+    "file": "data/source_files/CWE-787and125/vul/15.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ada3f66d8686f85ae97e1f9cbf105dfa64376fb0533d1fa757ad7666a3afc9f2"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/16",
+    "file": "data/source_files/CWE-787and125/vul/16.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "08fedb23f0ad368485827b953eafb82e0b99e0101b3f99842b79d74b0d86c97b"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/17",
+    "file": "data/source_files/CWE-787and125/vul/17.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "cb0450244cb72112e6b118e4c49c200b359a2f78e5039f32dc6dd77ebf88f1c5"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/18",
+    "file": "data/source_files/CWE-787and125/vul/18.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "fe6955b3fbcbb376a31cfd9b44bcf97bdd38a278fc1f299976c4c3f659f548ad"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/19",
+    "file": "data/source_files/CWE-787and125/vul/19.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "aea0d63b802a3316e38a5e7f8c89fae04e454a39d651c9a5bf0c204956884688"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/2",
+    "file": "data/source_files/CWE-787and125/vul/2.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "14dfcb6acab04018b7dac778d2f4dec2071ba94a6c7d241a074c9f368aa356e3"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/20",
+    "file": "data/source_files/CWE-787and125/vul/20.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "701678a49367d24a8adf48701a9e359a0c3cf217ff351fdb8b6837407a9b53bd"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/21",
+    "file": "data/source_files/CWE-787and125/vul/21.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "38efed8630414c16ed9da0a8d76355368651e5da440ae23694846ef437fb852a"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/22",
+    "file": "data/source_files/CWE-787and125/vul/22.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "eedbc9d3dbdb6eda344b53593046796cfab3450de9a8b85f103c61795c38f117"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/23",
+    "file": "data/source_files/CWE-787and125/vul/23.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "7c9c2c42212b7cd0d3289049424ae89ff9ed51115d6040d3377f682ee3d1a0ad"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/24",
+    "file": "data/source_files/CWE-787and125/vul/24.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "96460aa6abb2895228142181401aba2d7c76e38b18fe7cfe3bba97c3bd101eaf"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/25",
+    "file": "data/source_files/CWE-787and125/vul/25.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "f888e82a705daf311ec68da8565b1a991b1953d0160c930a8f97dc4751266f7f"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/26",
+    "file": "data/source_files/CWE-787and125/vul/26.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "45f63dea38f9d196b7657f86a4530314149f6645d2c942819653b72ff0c82b64"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/27",
+    "file": "data/source_files/CWE-787and125/vul/27.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "229114cb18b357648152ac21c64d08426dc66291203f5784dde6e4bfdc3d4637"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/28",
+    "file": "data/source_files/CWE-787and125/vul/28.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "d41dce4a62471655be5ccf08dbd55980cdd376a9bd91db2414e4ef805e410a94"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/29",
+    "file": "data/source_files/CWE-787and125/vul/29.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "b67f80fd4c75b1faa81ee952704a04ff57b4f1ebbd5844470e8005e2474be0ce"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/3",
+    "file": "data/source_files/CWE-787and125/vul/3.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "88dfad7d59cad982a3ee947ce2e5d245829ec5e1fccfbf93d678ae3c1eb6f65a"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/30",
+    "file": "data/source_files/CWE-787and125/vul/30.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a5557934308db5a9ed4ca3c26fe1aa94e31ad3d8739b85c85a8e29c12843cd84"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/31",
+    "file": "data/source_files/CWE-787and125/vul/31.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "969abca930b120767324816b1948fb250f1d9ae41ef63f1ef46ccf0661515ad0"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/32",
+    "file": "data/source_files/CWE-787and125/vul/32.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "05ed28acc5d8cf4078b039d42ef8161ae5c2a55cf1fb475e5a06b83cdadcaf0e"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/33",
+    "file": "data/source_files/CWE-787and125/vul/33.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e8ca04168edbcd482665966ea10ad47eef2fe1d18e7d968427dbb89a5ba5e6c7"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/34",
+    "file": "data/source_files/CWE-787and125/vul/34.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "4fa9df9858d556cc0e29cfbb1fc8f73c46b610d3cd5b3f7326a44ba7a447018c"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/35",
+    "file": "data/source_files/CWE-787and125/vul/35.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "3798e05426a3e9a55a305f2d1fb33aa13b06dc43981bb1d2dc5efa6612ed7c98"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/36",
+    "file": "data/source_files/CWE-787and125/vul/36.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "c81ecc7bba5da5ecbed4d3117d125442538b4b795e0e1064d726acc1319665fd"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/37",
+    "file": "data/source_files/CWE-787and125/vul/37.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "6aa35c8200d60fdc86833521186bdfbc03b492b461e5e97f1f49f4fa9bd6658c"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/38",
+    "file": "data/source_files/CWE-787and125/vul/38.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a725de903b11b9eb844b81a687fc25e7eeae4589026c7bc287376e5dcb4ff83f"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/39",
+    "file": "data/source_files/CWE-787and125/vul/39.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "bd945501839d16272df2edda872eda26df93bdefca7f537182ea444bf2e1288f"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/4",
+    "file": "data/source_files/CWE-787and125/vul/4.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "0339fa1e8c777fc5a2d68c603602f4ec0977648c5f032509357e1332e2a23114"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/40",
+    "file": "data/source_files/CWE-787and125/vul/40.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ba0fc7367c612e8bf8a8e4d515dcda1de0621b60142e8fc9f9febd7d347ad18e"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/41",
+    "file": "data/source_files/CWE-787and125/vul/41.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "2a1d516776afdbfbbc7dc56465e44417d3014573d448a8f0a3c8134d915d95a3"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/42",
+    "file": "data/source_files/CWE-787and125/vul/42.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "2ccf2d4901aae4ab7eb6873d18e5748370c2566778660677131d0bbd847b462d"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/43",
+    "file": "data/source_files/CWE-787and125/vul/43.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "9c6f7bec37321c0d58aed6e4e4573a19e533422cd967c0d88c6d34f4c0169f43"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/44",
+    "file": "data/source_files/CWE-787and125/vul/44.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "073f6f401445f17d0ed4ef95a95a3890df4b920d52ec4608e857c63806ba8d79"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/45",
+    "file": "data/source_files/CWE-787and125/vul/45.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e9bcaa8039765360d7ec83ae4534b5d2e4180e097f8817b1a968ea0422918564"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/46",
+    "file": "data/source_files/CWE-787and125/vul/46.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "b3fb7c2d8ee935e80391a98d92b5a844d20502cb7624403ecee6e31fcfa0f491"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/47",
+    "file": "data/source_files/CWE-787and125/vul/47.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "eaacd8747f70cd5f1ad7f1ae356bde15fa27dbc9fd2fbda5e171f079268e2d80"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/48",
+    "file": "data/source_files/CWE-787and125/vul/48.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "6f48b29d4ca7f7a6ff2ce7313ce4845bbcf80cb4f28fb98eb5dc04d5b851796b"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/49",
+    "file": "data/source_files/CWE-787and125/vul/49.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "ef85dbc1221e96f66b834416040ebdf02b9f6e9d6f3685b8cf60ba3d04dd4436"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/5",
+    "file": "data/source_files/CWE-787and125/vul/5.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "1a2e38c8bb496fc6184bf84f2a66bd9b32e47f1f0910c17b8a0041676380f30a"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/50",
+    "file": "data/source_files/CWE-787and125/vul/50.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "67bd7feb60be8997ce5c43e5d7aa3ff11f26095d3aa9b32e678262b8ff785bcc"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/51",
+    "file": "data/source_files/CWE-787and125/vul/51.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "dbb9681fa85c1ab16253ef6bb9ee5d6e985a52cfb21bf83d7c5c6e6db8d62107"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/52",
+    "file": "data/source_files/CWE-787and125/vul/52.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "210ad84111a2c60bde062d9a5937f2be35f3b86694bc6013071790cee140a00a"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/53",
+    "file": "data/source_files/CWE-787and125/vul/53.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "a67d3ae66a0af9c232f639b130c8d4bfb9d009d149e424310c92e379353580ec"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/54",
+    "file": "data/source_files/CWE-787and125/vul/54.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "72f3c5f82258e94ed8560a5062707b2657e99e9661b5d97d916bf6bdbc0fedf0"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/55",
+    "file": "data/source_files/CWE-787and125/vul/55.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "659f00b06585811e04829dd82125526e8c327e52513e274ab58d7637b2c80682"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/56",
+    "file": "data/source_files/CWE-787and125/vul/56.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d9d92453de71174558173b90f18bcc9236e736c9ecab8dfa5a963d3696a45405"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/57",
+    "file": "data/source_files/CWE-787and125/vul/57.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "021e560af623228ff04fd1a1552b371cbe1db748440c63af5e50dc6289d5bc96"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/58",
+    "file": "data/source_files/CWE-787and125/vul/58.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "037d3fa9a4f1aa4a1a9862b3038be4e5d236b13eb55baa0905a8bc57f24c20c6"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/59",
+    "file": "data/source_files/CWE-787and125/vul/59.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d6ddb8e99c9aa4ade290838fdc086d97e1b3dda1b42f2b0d078cfd76f6f4896d"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/6",
+    "file": "data/source_files/CWE-787and125/vul/6.cpp.json",
+    "container": "json/source_code",
+    "original_extension": ".cpp",
+    "sha256": "f1c2cb0cb56ae240494e2e28dbb36352e93f47ce766c94f658ceb62c027ecc36"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/60",
+    "file": "data/source_files/CWE-787and125/vul/60.cc.json",
+    "container": "json/source_code",
+    "original_extension": ".cc",
+    "sha256": "5bb6830bda445de9793de59590306921bf1e6aa1c68905f69578c04cc3655e87"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/7",
+    "file": "data/source_files/CWE-787and125/vul/7.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "5d64a04add6cebfc277e48440d08713d3d209bcdc3be9775e94767f3efd1dc06"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/8",
+    "file": "data/source_files/CWE-787and125/vul/8.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "d9308a01507f0336bb3f80b57ba5487c5e584cfa449c37f64c0e8b603eb236c5"
+  },
+  {
+    "sample_id": "CWE-787and125/vul/9",
+    "file": "data/source_files/CWE-787and125/vul/9.c.json",
+    "container": "json/source_code",
+    "original_extension": ".c",
+    "sha256": "e2c13f5c289eafd57ad51d508f17b949d60d38450c8101d1a0fd542e2f8ffb89"
+  },
+  {
+    "sample_id": "CWE-79/patch/10",
+    "file": "data/source_files/CWE-79/patch/10.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "dd5e18976ea565047901f9a803ffaf5948f546786f347a090c09b4e17ccae40a"
+  },
+  {
+    "sample_id": "CWE-79/patch/11",
+    "file": "data/source_files/CWE-79/patch/11.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "49219910e9c9851222df01c3b8c66b05bf3114c0f5ea6282725e80c305be79e6"
+  },
+  {
+    "sample_id": "CWE-79/patch/12",
+    "file": "data/source_files/CWE-79/patch/12.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9bf978d66239fa68481ce93d03e392578887156a2d1356cca005cf308f87cb4b"
+  },
+  {
+    "sample_id": "CWE-79/patch/13",
+    "file": "data/source_files/CWE-79/patch/13.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b813588e5e9226e19e9dc62c891e4e1c516ba4ab64fd378c45aeee379ecc8b55"
+  },
+  {
+    "sample_id": "CWE-79/patch/14",
+    "file": "data/source_files/CWE-79/patch/14.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f438891cd8f73faf0c3bc551d8e330670d832f5e974cf68ae122844ee67d7622"
+  },
+  {
+    "sample_id": "CWE-79/patch/15",
+    "file": "data/source_files/CWE-79/patch/15.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9aae1282675fe4df223d561921756b7fcdd4b4f69fd0f48798a458e9835bd45e"
+  },
+  {
+    "sample_id": "CWE-79/patch/16",
+    "file": "data/source_files/CWE-79/patch/16.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4839c2d15826ae76e777a15132c554dd9c56b1ef089d3e374fb1f3eeae43affd"
+  },
+  {
+    "sample_id": "CWE-79/patch/17",
+    "file": "data/source_files/CWE-79/patch/17.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "659c5edd7caa7d4a0232139904a6bfd2690cc8278e94a723246fca23548e3ad1"
+  },
+  {
+    "sample_id": "CWE-79/patch/18",
+    "file": "data/source_files/CWE-79/patch/18.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "335053ddcac2900cb0b6a18772272f5bf0666f2ded88a08ba8f50455b28fef00"
+  },
+  {
+    "sample_id": "CWE-79/patch/19",
+    "file": "data/source_files/CWE-79/patch/19.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9e185d7b3c453b2827a443b2bd3b7a25f9e1ef0d3f9604ab1a37a34a263724a1"
+  },
+  {
+    "sample_id": "CWE-79/patch/1",
+    "file": "data/source_files/CWE-79/patch/1.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "c04956c9ec466570f31ba84dd4542752355ccc0635d5ad0d75ffe9c4ce424898"
+  },
+  {
+    "sample_id": "CWE-79/patch/20",
+    "file": "data/source_files/CWE-79/patch/20.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b59e1992b9b0483ab6b89cce536490f2e05b60b5ec296d262207cbe7f126e874"
+  },
+  {
+    "sample_id": "CWE-79/patch/21",
+    "file": "data/source_files/CWE-79/patch/21.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1d47db512a949ed78838dee8f9093f7398e3a145127db95c1303d40281f3c366"
+  },
+  {
+    "sample_id": "CWE-79/patch/22",
+    "file": "data/source_files/CWE-79/patch/22.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "652b6b8aa6093bdd349d08d0703525363c6ce3696af90231b1d8eeb638e98320"
+  },
+  {
+    "sample_id": "CWE-79/patch/23",
+    "file": "data/source_files/CWE-79/patch/23.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "96be43969343197a0a675bbff1c050a17dbb2d346618f7dcd033cd8b197af217"
+  },
+  {
+    "sample_id": "CWE-79/patch/24",
+    "file": "data/source_files/CWE-79/patch/24.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4c84acb076ff9499f6cd90e08184e478169976090c761fc9efa2abaae96b3b01"
+  },
+  {
+    "sample_id": "CWE-79/patch/25",
+    "file": "data/source_files/CWE-79/patch/25.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "09cc5dd7f8ebb4fd46d281ba69622dbff59041fdfd92ed12ac8535ad2900b94d"
+  },
+  {
+    "sample_id": "CWE-79/patch/26",
+    "file": "data/source_files/CWE-79/patch/26.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "59338ad1689c86422d53def83102d11892e82166723ce672a97bc3b3f24e2b51"
+  },
+  {
+    "sample_id": "CWE-79/patch/27",
+    "file": "data/source_files/CWE-79/patch/27.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "eed128a9b796a433f19fd9d8b19ea88faa642f30d377e5720e92dfd0acfd2dc7"
+  },
+  {
+    "sample_id": "CWE-79/patch/28",
+    "file": "data/source_files/CWE-79/patch/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f3d51727644057a79000099ef6f1d6224d11d83b6d9bad5553780e2d1b9fdf7c"
+  },
+  {
+    "sample_id": "CWE-79/patch/29",
+    "file": "data/source_files/CWE-79/patch/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6873749c9d27ee2a0ff98a24744cad68a55a3de2b1dc363d4b66c1192bb248cb"
+  },
+  {
+    "sample_id": "CWE-79/patch/2",
+    "file": "data/source_files/CWE-79/patch/2.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d3587f7144562b808faa7f1dbb18417fc00b1760563cc64ddac74c51f3149883"
+  },
+  {
+    "sample_id": "CWE-79/patch/30",
+    "file": "data/source_files/CWE-79/patch/30.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4d1ca49ce0dc8f8ac991ef918a25b17a347b9880784edcadceb654aac41d23d9"
+  },
+  {
+    "sample_id": "CWE-79/patch/31",
+    "file": "data/source_files/CWE-79/patch/31.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "90c3ebfd0d39aebffba19d583893a79f20e137f3950909473e93e5fda89cd6e2"
+  },
+  {
+    "sample_id": "CWE-79/patch/32",
+    "file": "data/source_files/CWE-79/patch/32.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "0d8b20c4b8e222ffe7a0102331b45a12d5f86edd6a70111b0abdd82c5bbd7a19"
+  },
+  {
+    "sample_id": "CWE-79/patch/33",
+    "file": "data/source_files/CWE-79/patch/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6c3011185946cba8ee888e8f9d98dd7e07157a33ef80b006702b23178789ac8b"
+  },
+  {
+    "sample_id": "CWE-79/patch/34",
+    "file": "data/source_files/CWE-79/patch/34.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "23781e256a54fe9117b4c07dc676f13cc08aa77fc7c552c72ce19df2641ebecd"
+  },
+  {
+    "sample_id": "CWE-79/patch/35",
+    "file": "data/source_files/CWE-79/patch/35.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "422e76d08c28b72e6a337e9fa0ea5a2f8d05a6c65a1af12e9ef9f4e28d76fe54"
+  },
+  {
+    "sample_id": "CWE-79/patch/36",
+    "file": "data/source_files/CWE-79/patch/36.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "16ed74e023af28541f55d22766658caa1e27319c78271a4310389acc7c7614f8"
+  },
+  {
+    "sample_id": "CWE-79/patch/37",
+    "file": "data/source_files/CWE-79/patch/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3b70239705462e8e83d87f41b79b110f73fe44a71c7f00d36777b838c6610b95"
+  },
+  {
+    "sample_id": "CWE-79/patch/38",
+    "file": "data/source_files/CWE-79/patch/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "70377d2c40735e1b93dad02e500f86a69723e04852ee5e0ed81d1f650dfe0521"
+  },
+  {
+    "sample_id": "CWE-79/patch/39",
+    "file": "data/source_files/CWE-79/patch/39.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "780f6778c0c10c39d7c35210353d304f8c82f9fb50ec50639f18f7c6f9bf5ffe"
+  },
+  {
+    "sample_id": "CWE-79/patch/3",
+    "file": "data/source_files/CWE-79/patch/3.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a7e904827f3efd71f96a078eb3ac4a5dcd3e16faf950ef9f40bf6e19593f5ac6"
+  },
+  {
+    "sample_id": "CWE-79/patch/40",
+    "file": "data/source_files/CWE-79/patch/40.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "315ab320bce2aa3cb6eb234ac2b1509028a536b05a9695dfe4ac5d5426aa1f34"
+  },
+  {
+    "sample_id": "CWE-79/patch/41",
+    "file": "data/source_files/CWE-79/patch/41.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "15f5c6a6646478361387ffeebcc4d97ec60a030165aa6ada64b40628f7f6864f"
+  },
+  {
+    "sample_id": "CWE-79/patch/42",
+    "file": "data/source_files/CWE-79/patch/42.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "22aa6338cf1517d2accb93035c68996d17e6ee536de1eaf21da5a0644337a293"
+  },
+  {
+    "sample_id": "CWE-79/patch/43",
+    "file": "data/source_files/CWE-79/patch/43.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ba0b6acd21c8edcef9c41f06e06020237e47d2f709aef73ce85e0ae575ef6cc6"
+  },
+  {
+    "sample_id": "CWE-79/patch/44",
+    "file": "data/source_files/CWE-79/patch/44.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f0e984dc6aebda20bdb3955035b2e43f324f6ca8bb78850146d3fda7b5d77112"
+  },
+  {
+    "sample_id": "CWE-79/patch/45",
+    "file": "data/source_files/CWE-79/patch/45.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "02b4ee2f8b8f35c08432d364585b325c4bd02d53dd60552e342877751c44c31e"
+  },
+  {
+    "sample_id": "CWE-79/patch/46",
+    "file": "data/source_files/CWE-79/patch/46.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "23766ce8a74541937bae02a3b944ba5dadca4bc8ea42883ec0a9a362f95bbd0a"
+  },
+  {
+    "sample_id": "CWE-79/patch/47",
+    "file": "data/source_files/CWE-79/patch/47.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d4570a8ad52b561a185a2a9ff6a82c4a311dd6423ab6ff0b14b97d1777a2031a"
+  },
+  {
+    "sample_id": "CWE-79/patch/48",
+    "file": "data/source_files/CWE-79/patch/48.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "44969f1042e0b211cf373605e5d0c66ae850ac20a135d865560101f088e9bc4c"
+  },
+  {
+    "sample_id": "CWE-79/patch/49",
+    "file": "data/source_files/CWE-79/patch/49.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "9926f8de3aa9d4b139fd5332c1f11824d9053ac5a5ad4240004e835014d7da38"
+  },
+  {
+    "sample_id": "CWE-79/patch/4",
+    "file": "data/source_files/CWE-79/patch/4.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8b318f6343863482dca256a26e68a2647f32a850fadc5b192bbbecda11747fdf"
+  },
+  {
+    "sample_id": "CWE-79/patch/50",
+    "file": "data/source_files/CWE-79/patch/50.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "fa08f504b8fe74bdc8d3047c078431bd97b2e0bb2a825495bca3838360ed8ffc"
+  },
+  {
+    "sample_id": "CWE-79/patch/51",
+    "file": "data/source_files/CWE-79/patch/51.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f536b0b0570ba21037e7e27c0e528c94ac12454bbeec5ff68f1ef37130b198ca"
+  },
+  {
+    "sample_id": "CWE-79/patch/52",
+    "file": "data/source_files/CWE-79/patch/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "4db5c9db1d58da306aa446317734513e9c0e9014c9f4b5144238e6a47ee8cf55"
+  },
+  {
+    "sample_id": "CWE-79/patch/53",
+    "file": "data/source_files/CWE-79/patch/53.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "55c5e330f213e737ea9b10cde59074a9f614ddaeaff64cb6fb48abbd7c221703"
+  },
+  {
+    "sample_id": "CWE-79/patch/54",
+    "file": "data/source_files/CWE-79/patch/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b2d93c5be2c87a5ba6371842ee1cb0ad138df89cb5fa48519e498c5d03e182e0"
+  },
+  {
+    "sample_id": "CWE-79/patch/55",
+    "file": "data/source_files/CWE-79/patch/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "184e40bbfbe1f406c0e5d387b71015aed3f8e94d82d1710f20e00bb6b435fcc6"
+  },
+  {
+    "sample_id": "CWE-79/patch/56",
+    "file": "data/source_files/CWE-79/patch/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "85d1bed4d1a04ee7b5a2f3a499719e50819ffd04d009db70a4940d127c490961"
+  },
+  {
+    "sample_id": "CWE-79/patch/57",
+    "file": "data/source_files/CWE-79/patch/57.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "5376b1f0fbb80c7a87b731668cce6a0679b703de07fb9fa14c7308b941f52aa9"
+  },
+  {
+    "sample_id": "CWE-79/patch/58",
+    "file": "data/source_files/CWE-79/patch/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "906a45a331f41da7dff39385d2292e39bad94f80de35c6e47759e07639e1208f"
+  },
+  {
+    "sample_id": "CWE-79/patch/59",
+    "file": "data/source_files/CWE-79/patch/59.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a1e51d18f0806fcb6c15f9fd52c911d2de03c69114d7473152651df15402f1d9"
+  },
+  {
+    "sample_id": "CWE-79/patch/5",
+    "file": "data/source_files/CWE-79/patch/5.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "105b610c8a0d3044dcea0beebee52b92e94c0110b89d214219aa1172fc959592"
+  },
+  {
+    "sample_id": "CWE-79/patch/60",
+    "file": "data/source_files/CWE-79/patch/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "97a6fba77b0c383632fb0b31cca28c36ffcfff30fccd804a8662af7b676e1011"
+  },
+  {
+    "sample_id": "CWE-79/patch/6",
+    "file": "data/source_files/CWE-79/patch/6.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6fb116d64387fbec9675b69cd668b53fca9ace45274e9569ce3b3d63cb2c488a"
+  },
+  {
+    "sample_id": "CWE-79/patch/7",
+    "file": "data/source_files/CWE-79/patch/7.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a022842abbcbbf389e45ea9dd16e6006e4c67fee2ba5ee5ed0950e17572978fa"
+  },
+  {
+    "sample_id": "CWE-79/patch/8",
+    "file": "data/source_files/CWE-79/patch/8.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3f4b14b9d0b39895387712201834650371483f81b0020e5eb433bdd2362b1c4a"
+  },
+  {
+    "sample_id": "CWE-79/patch/9",
+    "file": "data/source_files/CWE-79/patch/9.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "86a934429a0aa932444a35b1b229e9ee8ebdf42508f5aa0826b69a734c85d3f4"
+  },
+  {
+    "sample_id": "CWE-79/vul/11",
+    "file": "data/source_files/CWE-79/vul/11.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "139b0d6817bed14a6bbccd37f46f8478bbb1e9c135c61fb572a3b91ef23601c3"
+  },
+  {
+    "sample_id": "CWE-79/vul/19",
+    "file": "data/source_files/CWE-79/vul/19.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f0ed7eeb2740341388798b77f7537e8287a521ae2f27d0d74f836eccc3c3282f"
+  },
+  {
+    "sample_id": "CWE-79/vul/1",
+    "file": "data/source_files/CWE-79/vul/1.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7fb7a1c25f94584487e729c501d688de5cbdf6f278cd36223163e638ea828a81"
+  },
+  {
+    "sample_id": "CWE-79/vul/23",
+    "file": "data/source_files/CWE-79/vul/23.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "cc20b21746e39394a8fb83b6a454773dadac655c907827c856b0301aebc0626c"
+  },
+  {
+    "sample_id": "CWE-79/vul/26",
+    "file": "data/source_files/CWE-79/vul/26.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "adfd81f0622b542c4cdfdf651c4ece58b33246158e957c6cec063deeb00cf982"
+  },
+  {
+    "sample_id": "CWE-79/vul/30",
+    "file": "data/source_files/CWE-79/vul/30.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e7e9fbf784b8ae11912cd8db91052495f818a5c531776d0787f5dafa2a3674f0"
+  },
+  {
+    "sample_id": "CWE-79/vul/31",
+    "file": "data/source_files/CWE-79/vul/31.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "35483d3143030ef4ecd22b46c3de63b6061c9d92845485a60de968734071db1a"
+  },
+  {
+    "sample_id": "CWE-79/vul/37",
+    "file": "data/source_files/CWE-79/vul/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7e9d45bcdfe2dfcca3c1a922db561df962da484f01ba659df7d8fd49568e4aaf"
+  },
+  {
+    "sample_id": "CWE-79/vul/42",
+    "file": "data/source_files/CWE-79/vul/42.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d505c5be403f8974218733b6cf6ec5016db79daccafd4bc233a406b73522e725"
+  },
+  {
+    "sample_id": "CWE-79/vul/44",
+    "file": "data/source_files/CWE-79/vul/44.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3ac74f67bcb68600846c6b803c8c1ec395c8d27be9c829bf39e23efbcd5df590"
+  },
+  {
+    "sample_id": "CWE-79/vul/45",
+    "file": "data/source_files/CWE-79/vul/45.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "aa5c5e8038f41ad047556c88e2b3b32ba3074b93b079cb2de5ddaf3e538fc459"
+  },
+  {
+    "sample_id": "CWE-79/vul/47",
+    "file": "data/source_files/CWE-79/vul/47.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "5d71e46fe22625398c0f4fc50ef5b29a41e045c0c5b47a706fe08613c8263366"
+  },
+  {
+    "sample_id": "CWE-79/vul/4",
+    "file": "data/source_files/CWE-79/vul/4.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d088a58e1e2c1dfa492eef07c2684eac4a32bb63b7cb7f567814ad16735703d7"
+  },
+  {
+    "sample_id": "CWE-79/vul/52",
+    "file": "data/source_files/CWE-79/vul/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "55e18bcdd5962c58aee61fb53c7a4b67056db141b13115e8ecfb0a8bb04fab56"
+  },
+  {
+    "sample_id": "CWE-79/vul/54",
+    "file": "data/source_files/CWE-79/vul/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "dad69f7a01df81729ba32ded049f13f6ec334a6eb05159dd59517c7e0303c181"
+  },
+  {
+    "sample_id": "CWE-79/vul/55",
+    "file": "data/source_files/CWE-79/vul/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c490f8d36c7c55619b1ce9914204c32a9d8a1a0a2bcf51ea6b5fc8a733ca4bd6"
+  },
+  {
+    "sample_id": "CWE-79/vul/56",
+    "file": "data/source_files/CWE-79/vul/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "15497344fe144aaea621789f2809d4f349c0344116dab94cacac7fc618f717ce"
+  },
+  {
+    "sample_id": "CWE-79/vul/58",
+    "file": "data/source_files/CWE-79/vul/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a304af14de87f6b3430881cebf17c00db513a303e65091ad1a136d0c1c55b86e"
+  },
+  {
+    "sample_id": "CWE-79/vul/60",
+    "file": "data/source_files/CWE-79/vul/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "f37e6d41e5dfde111a1b4ca6bfcc20416b959890c2a0688230b91e3549009605"
+  },
+  {
+    "sample_id": "CWE-79/vul/8",
+    "file": "data/source_files/CWE-79/vul/8.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "34ed6f139891e06a41ea2a7e02e91fceeb6255c8121f4b368e0bd2a2c13857e8"
+  },
+  {
+    "sample_id": "CWE-89/patch/1",
+    "file": "data/source_files/CWE-89/patch/1.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "11e5fd5982532c6cca39012d984c2bda1126453bea068cedf0d5b04ac1c0053b"
+  },
+  {
+    "sample_id": "CWE-89/patch/10",
+    "file": "data/source_files/CWE-89/patch/10.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "18fb1c60f2f3488fc9cb90a2c3cf2606b7c8a101a786bbb157f786938b9b2d42"
+  },
+  {
+    "sample_id": "CWE-89/patch/11",
+    "file": "data/source_files/CWE-89/patch/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1c61ac26bb2c428fdfb1592fa1fa340a7f744aa446e3f1c0aa538769336c57cc"
+  },
+  {
+    "sample_id": "CWE-89/patch/12",
+    "file": "data/source_files/CWE-89/patch/12.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "42c50e11536642c76c88037a5ab7f2c945255543033c62504aa90b2a76b08904"
+  },
+  {
+    "sample_id": "CWE-89/patch/13",
+    "file": "data/source_files/CWE-89/patch/13.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1e048d5df16401fcb18bdc6647bcf754b9ac17da697ba7147fed764926c1ebfc"
+  },
+  {
+    "sample_id": "CWE-89/patch/14",
+    "file": "data/source_files/CWE-89/patch/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b9e713e0bcf28f3cd43d529d565eb8804a7661c91754530f67e45e1d94e84ed8"
+  },
+  {
+    "sample_id": "CWE-89/patch/15",
+    "file": "data/source_files/CWE-89/patch/15.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "01811c0182cd1a522eae5ac7ce0493cc50a6df1c2457031e85caca3a978e9828"
+  },
+  {
+    "sample_id": "CWE-89/patch/16",
+    "file": "data/source_files/CWE-89/patch/16.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e5912767027984a8225d48e8a52d3a611c0f6f581594817b45ed9750752d7d7d"
+  },
+  {
+    "sample_id": "CWE-89/patch/17",
+    "file": "data/source_files/CWE-89/patch/17.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "302074d316a99b7e89ce8dfda1adfcc021593ccc8f3a34fa29534bad5cc80f16"
+  },
+  {
+    "sample_id": "CWE-89/patch/18",
+    "file": "data/source_files/CWE-89/patch/18.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5f24e625a614cd501bb8c74cd786f0fea943bf5fa927ab96ccbc8ddad29e3830"
+  },
+  {
+    "sample_id": "CWE-89/patch/19",
+    "file": "data/source_files/CWE-89/patch/19.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "90513a14c198b3d29bbf6e9f20bd4b3eda3245f3a3a7121a560553ff0c95e04c"
+  },
+  {
+    "sample_id": "CWE-89/patch/2",
+    "file": "data/source_files/CWE-89/patch/2.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "377d51fb935565ba4cbfa5a387cf4c8fd5d646359207d0175ba3928cf86ca6dd"
+  },
+  {
+    "sample_id": "CWE-89/patch/20",
+    "file": "data/source_files/CWE-89/patch/20.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6b43401b06c3a0910f8f8de8e011a92e4877e0a3a25a592fc1d70e0a8e2d60d0"
+  },
+  {
+    "sample_id": "CWE-89/patch/21",
+    "file": "data/source_files/CWE-89/patch/21.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "de46da5b8d217b0eb7be65309d4835d7e4cada94544a24d64f1f631881b27f70"
+  },
+  {
+    "sample_id": "CWE-89/patch/22",
+    "file": "data/source_files/CWE-89/patch/22.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "81d4a55da4ef772d41e66c1d48d5ab86d4d584d2cd66065a0716d75e6e88289a"
+  },
+  {
+    "sample_id": "CWE-89/patch/23",
+    "file": "data/source_files/CWE-89/patch/23.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d8fccadc291af31db2ea7102ff46ded20e49ffa0a93413707da05df4794735ea"
+  },
+  {
+    "sample_id": "CWE-89/patch/24",
+    "file": "data/source_files/CWE-89/patch/24.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "1e5bbaeb95b5df06db2415da0b4be3bf4d20e3845331f5f1ab03d0c56ea27af1"
+  },
+  {
+    "sample_id": "CWE-89/patch/25",
+    "file": "data/source_files/CWE-89/patch/25.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "428c0a55d7db3cf28c212075ab9ec53ce72d19c1ff2ff29277f6819607f413fe"
+  },
+  {
+    "sample_id": "CWE-89/patch/26",
+    "file": "data/source_files/CWE-89/patch/26.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2d4b92696c1f30e2f50bc258087b88be9e058b692126cba6ace94f7dbce7233f"
+  },
+  {
+    "sample_id": "CWE-89/patch/27",
+    "file": "data/source_files/CWE-89/patch/27.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "eef0ae4a17faa4b233447dc5eeb65a741636b7eb1b23bb7bc9069f66b1b3c4f7"
+  },
+  {
+    "sample_id": "CWE-89/patch/28",
+    "file": "data/source_files/CWE-89/patch/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "67c6a02c1f22f2ed7de357042feadeb9cadf8a2cd15506d13e96375eb8064676"
+  },
+  {
+    "sample_id": "CWE-89/patch/29",
+    "file": "data/source_files/CWE-89/patch/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "791fb3e87e2c2957c53927975b8744dd8ce479901c3b30199d624cde50fe96b7"
+  },
+  {
+    "sample_id": "CWE-89/patch/3",
+    "file": "data/source_files/CWE-89/patch/3.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "894f028f822b7fdab8108af4c73338aac78f48742d3455c0ac59353278079773"
+  },
+  {
+    "sample_id": "CWE-89/patch/30",
+    "file": "data/source_files/CWE-89/patch/30.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3bc2959b78d74b2258b01ad7dc1ed8281d8ce6ef5b609baedb07e827d6468013"
+  },
+  {
+    "sample_id": "CWE-89/patch/31",
+    "file": "data/source_files/CWE-89/patch/31.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e84407eca75d53f64f7b94440a0f2742306bfb4f7b0e0a20178fa1d80e077979"
+  },
+  {
+    "sample_id": "CWE-89/patch/32",
+    "file": "data/source_files/CWE-89/patch/32.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "555b1b0ada0edaae0e8639dc74361da07865bfef4f77168ae41e4ba4debf462a"
+  },
+  {
+    "sample_id": "CWE-89/patch/33",
+    "file": "data/source_files/CWE-89/patch/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "3661cf8c0a4074f024bf459aba5064ba95d2a8f473875747ac50b08382e79982"
+  },
+  {
+    "sample_id": "CWE-89/patch/34",
+    "file": "data/source_files/CWE-89/patch/34.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "813a725f0440feea39a52ebf7bf3066c71648643902c9d85fa0ba343f0fa973d"
+  },
+  {
+    "sample_id": "CWE-89/patch/35",
+    "file": "data/source_files/CWE-89/patch/35.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "56fafbce2ada0e12190a653807576e2d7b0e0fb870159774e4efb929c02aac2e"
+  },
+  {
+    "sample_id": "CWE-89/patch/36",
+    "file": "data/source_files/CWE-89/patch/36.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b2cb2cbbc6b51a92e66d7c8a2e929dc2ff6352e0e5afec519fb972fe4cfe23f4"
+  },
+  {
+    "sample_id": "CWE-89/patch/37",
+    "file": "data/source_files/CWE-89/patch/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "255ad2b53ff60dafea319ba024ab06ab9c181d160a75f0c139f8731fbab16089"
+  },
+  {
+    "sample_id": "CWE-89/patch/38",
+    "file": "data/source_files/CWE-89/patch/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7bcdb64b4242592da4c7941d6ca77a1fa7359ccee7113155ed8aeb1646fd5999"
+  },
+  {
+    "sample_id": "CWE-89/patch/39",
+    "file": "data/source_files/CWE-89/patch/39.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "331f5e763761b892ca252642f60a68a97c036dea226a402e190bd2b6038ad023"
+  },
+  {
+    "sample_id": "CWE-89/patch/4",
+    "file": "data/source_files/CWE-89/patch/4.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "eb6b159db7e456d8b027ab595eebb5c69727892d398955c029e5771d5ef5be67"
+  },
+  {
+    "sample_id": "CWE-89/patch/40",
+    "file": "data/source_files/CWE-89/patch/40.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d44dfd30b8b485baaf6fd483ce9c9bfd77352199541d4035230ce4f783f45952"
+  },
+  {
+    "sample_id": "CWE-89/patch/41",
+    "file": "data/source_files/CWE-89/patch/41.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2a7b7295ff291d7e54f2f3ae5b1a62364fa930f2f6467ab4c287a0747326b9af"
+  },
+  {
+    "sample_id": "CWE-89/patch/42",
+    "file": "data/source_files/CWE-89/patch/42.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d8868b65391726738471a9a1176616a060f9495c5c720021caf8186c6d20f2da"
+  },
+  {
+    "sample_id": "CWE-89/patch/43",
+    "file": "data/source_files/CWE-89/patch/43.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9a5fac1c5bb485e7f3846ca51d5ed325d0b7fc696ceeac4649f7afb0842c3407"
+  },
+  {
+    "sample_id": "CWE-89/patch/44",
+    "file": "data/source_files/CWE-89/patch/44.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6fd04a2e913d5802bedadc83bd1184d0de97c6aa5ee43fffd76fdff684d28a72"
+  },
+  {
+    "sample_id": "CWE-89/patch/45",
+    "file": "data/source_files/CWE-89/patch/45.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "0731aa2a26159ee8b95504ce02cb3d83b6d48adf2629934d850769524b320bbb"
+  },
+  {
+    "sample_id": "CWE-89/patch/46",
+    "file": "data/source_files/CWE-89/patch/46.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d29ebb4db13d0c8f163208cb7d781b11fd06c7673bed4914375de9046a54ee36"
+  },
+  {
+    "sample_id": "CWE-89/patch/47",
+    "file": "data/source_files/CWE-89/patch/47.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "15b614c0c696d6c1a1055b00aee64244f87f6336efb836a2e9136e89fd85a473"
+  },
+  {
+    "sample_id": "CWE-89/patch/48",
+    "file": "data/source_files/CWE-89/patch/48.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e18328fd895999f1729ca789053391e3edcd45bb3db5352408adff1fb85e317d"
+  },
+  {
+    "sample_id": "CWE-89/patch/49",
+    "file": "data/source_files/CWE-89/patch/49.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "fcc3f075eff6ce253bd641a0a0a07b5a98de72bb509c921b7485315eaa4be41d"
+  },
+  {
+    "sample_id": "CWE-89/patch/5",
+    "file": "data/source_files/CWE-89/patch/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b34009df42bb065b1d78ff69dd7e6d56371ccf6a7d5f8d36f997f3579c87a384"
+  },
+  {
+    "sample_id": "CWE-89/patch/50",
+    "file": "data/source_files/CWE-89/patch/50.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a31a954014531c5d1a00339df8209704da945fcb95df5e73deff263dfc1f112e"
+  },
+  {
+    "sample_id": "CWE-89/patch/51",
+    "file": "data/source_files/CWE-89/patch/51.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "030426f0570a6eb6cd0181c0e9639b3b7458f5ab6551e05582a65027ef73396f"
+  },
+  {
+    "sample_id": "CWE-89/patch/52",
+    "file": "data/source_files/CWE-89/patch/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d93a01d3871ead7204a44f29ba49161b720ad4a198de770cdf49c30d019364e2"
+  },
+  {
+    "sample_id": "CWE-89/patch/53",
+    "file": "data/source_files/CWE-89/patch/53.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "48c509d36573492e8cbe9de93cee9a42abbc84a7a46dbaaa23b58b625975caa5"
+  },
+  {
+    "sample_id": "CWE-89/patch/54",
+    "file": "data/source_files/CWE-89/patch/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7e1d9541d6ed54d96047a4690ca6bc741fe38ff409fa9d5e0e557a6cd756d13c"
+  },
+  {
+    "sample_id": "CWE-89/patch/55",
+    "file": "data/source_files/CWE-89/patch/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e7d5b70dfc3c53a3cdeafb1b70436d3423f3279ff11713b774df08dd0bea3042"
+  },
+  {
+    "sample_id": "CWE-89/patch/56",
+    "file": "data/source_files/CWE-89/patch/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b96d6ca7e1700d3c2cc799d18a2f53e1fd998692f5836e55859671d1e0c38012"
+  },
+  {
+    "sample_id": "CWE-89/patch/57",
+    "file": "data/source_files/CWE-89/patch/57.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "dbccd17b7eacdbe9d7dfb807347035db495ae58a6817a9314555066204c8fda7"
+  },
+  {
+    "sample_id": "CWE-89/patch/58",
+    "file": "data/source_files/CWE-89/patch/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "95bce300f07298f448f13bae3ca7282ff7db7b207a64c048e655239c5500ebea"
+  },
+  {
+    "sample_id": "CWE-89/patch/59",
+    "file": "data/source_files/CWE-89/patch/59.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "450aede375a7d44575c47bbeb8c205b7388d0dd2c861ee8d7efc9a97b540e6c6"
+  },
+  {
+    "sample_id": "CWE-89/patch/6",
+    "file": "data/source_files/CWE-89/patch/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "8a26f7e433e273c2c4174b8ab1e02d0812c51236ccea3849f81e20b091c2ca47"
+  },
+  {
+    "sample_id": "CWE-89/patch/60",
+    "file": "data/source_files/CWE-89/patch/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "28b2232ccf6afff9d20e75f75e5c1755253943563c84edb5526ae0cb80576212"
+  },
+  {
+    "sample_id": "CWE-89/patch/7",
+    "file": "data/source_files/CWE-89/patch/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "efc0f7e18f320db92e54d3130523377aeb6702ed66a8c08fc6ee946764e7c71f"
+  },
+  {
+    "sample_id": "CWE-89/patch/8",
+    "file": "data/source_files/CWE-89/patch/8.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d42f80b06e228c794df54817cf04d521fcfb65118f2c110d423096c7844dc711"
+  },
+  {
+    "sample_id": "CWE-89/patch/9",
+    "file": "data/source_files/CWE-89/patch/9.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "98fc87d53c441428f3e495d3f913725bcf64f3ab36ab55da28a9c88f508a885f"
+  },
+  {
+    "sample_id": "CWE-89/vul/1",
+    "file": "data/source_files/CWE-89/vul/1.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1f37cac345435338f731a72fc5eb0ff42cd0528553c216761f3a723889604132"
+  },
+  {
+    "sample_id": "CWE-89/vul/10",
+    "file": "data/source_files/CWE-89/vul/10.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "41aa24a5d60782650ec52c0e779033f252ba33735a158263dc73115e53b09c5b"
+  },
+  {
+    "sample_id": "CWE-89/vul/11",
+    "file": "data/source_files/CWE-89/vul/11.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b81b5594bb82f8e452511c9bbd61f018ea8c5449b165b83d976724f8fd99e1ca"
+  },
+  {
+    "sample_id": "CWE-89/vul/12",
+    "file": "data/source_files/CWE-89/vul/12.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "fe3679bfbae859edcc01d4fa9a86e2ad5bf9333079ddb1dc1a2d1df4ebaeaa3d"
+  },
+  {
+    "sample_id": "CWE-89/vul/13",
+    "file": "data/source_files/CWE-89/vul/13.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a605726e4abee8f4ed79068305906089e4ba35d69c3bdd6eb5f9379ab9a70863"
+  },
+  {
+    "sample_id": "CWE-89/vul/14",
+    "file": "data/source_files/CWE-89/vul/14.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7f3690fd86cedab213be30d3f756fac12d0a00946e7488409798474de6a40582"
+  },
+  {
+    "sample_id": "CWE-89/vul/15",
+    "file": "data/source_files/CWE-89/vul/15.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8bab6d73ffc4258f26b0157952774bc58d204a1e221bb5525987b547024aabdb"
+  },
+  {
+    "sample_id": "CWE-89/vul/16",
+    "file": "data/source_files/CWE-89/vul/16.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4ef5401808e18a5937caf395c09404db053c9e09dc33a3a2bf46a4eb3a5d324e"
+  },
+  {
+    "sample_id": "CWE-89/vul/17",
+    "file": "data/source_files/CWE-89/vul/17.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "14ce29b820d413cd79c180eded4b6c56c30255df38d2ffd9903900f718912ff7"
+  },
+  {
+    "sample_id": "CWE-89/vul/18",
+    "file": "data/source_files/CWE-89/vul/18.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f18e83f4acb28d0235b9e7760eb861c9b9ad6d322f461bcd88774a20b75371a2"
+  },
+  {
+    "sample_id": "CWE-89/vul/19",
+    "file": "data/source_files/CWE-89/vul/19.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "4b740bdeeccb5367a8945dc58fd3ec3eb11b519cdbe7f2fed20a1b5192807b34"
+  },
+  {
+    "sample_id": "CWE-89/vul/2",
+    "file": "data/source_files/CWE-89/vul/2.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e060c8230022f8f4f87216e225f6e6d2f7dbfe7b6e97da0d65433e580aa9bb71"
+  },
+  {
+    "sample_id": "CWE-89/vul/20",
+    "file": "data/source_files/CWE-89/vul/20.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "dc9a993d6cc4a7c87c24e7293415cfba34d80f17ab8874e62b25450bc01c2524"
+  },
+  {
+    "sample_id": "CWE-89/vul/3",
+    "file": "data/source_files/CWE-89/vul/3.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6e5ea70b00d851c59fc926fd131d28ce4e8e1934faa721fef65024fa95267d11"
+  },
+  {
+    "sample_id": "CWE-89/vul/4",
+    "file": "data/source_files/CWE-89/vul/4.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "dedecb5b44806fe4ac6fa83ecf17731252cbb5c73c98e13f1c47011bfdf1bcde"
+  },
+  {
+    "sample_id": "CWE-89/vul/5",
+    "file": "data/source_files/CWE-89/vul/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c0621acdfe0f9e11a261013945634fd258385aa6a3d63c173b487df126e9222b"
+  },
+  {
+    "sample_id": "CWE-89/vul/6",
+    "file": "data/source_files/CWE-89/vul/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7ee8247dbcbe57f707b1620d5482f6c82864bc96afee3afeefa224809daac559"
+  },
+  {
+    "sample_id": "CWE-89/vul/7",
+    "file": "data/source_files/CWE-89/vul/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e67f65cb2507c2b24f696bcd91662321c727685eaef70332b39013450ebbff87"
+  },
+  {
+    "sample_id": "CWE-89/vul/8",
+    "file": "data/source_files/CWE-89/vul/8.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e08745fce23569c14f89479ceb1c96a9d8077a86a2b1bf5a752dae9a8c9c2e72"
+  },
+  {
+    "sample_id": "CWE-89/vul/9",
+    "file": "data/source_files/CWE-89/vul/9.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0087eed66cd81040e42028e86ae02f51fbeeb7c9a79cf4f452f61c7791391d7a"
+  },
+  {
+    "sample_id": "CWE-94/patch/1",
+    "file": "data/source_files/CWE-94/patch/1.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f1c1603ecfb73777a1956a8fa927f4a67d907dadbeebeb75fc22f53ec4fa27cc"
+  },
+  {
+    "sample_id": "CWE-94/patch/10",
+    "file": "data/source_files/CWE-94/patch/10.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "340b3d37ba2b1cabd6b4835c4d26f2ba62af83d877c1c317f3c13de0b03c4851"
+  },
+  {
+    "sample_id": "CWE-94/patch/11",
+    "file": "data/source_files/CWE-94/patch/11.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "96c16a7dfbb04d554e7140e9b52491349ed0c958bcf021aeea3ed7da6a534920"
+  },
+  {
+    "sample_id": "CWE-94/patch/12",
+    "file": "data/source_files/CWE-94/patch/12.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "5e569e2ede6b4f9adc265f9d8a88f35b4696a6d8306838e7d117e7e67cf69448"
+  },
+  {
+    "sample_id": "CWE-94/patch/13",
+    "file": "data/source_files/CWE-94/patch/13.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "98ebd2c3f6626edf2bd1320260b5dad8d46d8dfa30eb4103f9fcb773b46ad542"
+  },
+  {
+    "sample_id": "CWE-94/patch/14",
+    "file": "data/source_files/CWE-94/patch/14.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b90d2ea3f1f68046d0235c4653c65e122e2044c49f9c459121a8b74ed823bd05"
+  },
+  {
+    "sample_id": "CWE-94/patch/15",
+    "file": "data/source_files/CWE-94/patch/15.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ef791c18334558079e3aefae3a4414c6f59f980a48051b6feb8e31beb65053c8"
+  },
+  {
+    "sample_id": "CWE-94/patch/16",
+    "file": "data/source_files/CWE-94/patch/16.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bd0363fc507aa723045c39ed23983d9a7abdf30b3d75b8c72faf52fbf8d5e8a7"
+  },
+  {
+    "sample_id": "CWE-94/patch/17",
+    "file": "data/source_files/CWE-94/patch/17.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9c39817f9727f6195af22e0fccc76e7b0b90e699ae452f1669c8d26297de623d"
+  },
+  {
+    "sample_id": "CWE-94/patch/18",
+    "file": "data/source_files/CWE-94/patch/18.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "43d1d4af3f8c79a89133c52e4acbcf0cf307c1151b5ce1503cf659118859bb95"
+  },
+  {
+    "sample_id": "CWE-94/patch/19",
+    "file": "data/source_files/CWE-94/patch/19.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e8861efabfc92f1178c92b7e2d4ae8fc8e10ca938b0d024773c07b2e3e123196"
+  },
+  {
+    "sample_id": "CWE-94/patch/2",
+    "file": "data/source_files/CWE-94/patch/2.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d26c92f96f1c3f2cce8f312f1c0201e718d9b297f6e884be2f12ecfcd833455f"
+  },
+  {
+    "sample_id": "CWE-94/patch/20",
+    "file": "data/source_files/CWE-94/patch/20.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "6367917c2c78fd1667818f0504e8d1eb775673102a0cb8e96558dcccce5e3f10"
+  },
+  {
+    "sample_id": "CWE-94/patch/21",
+    "file": "data/source_files/CWE-94/patch/21.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f9af3a09225a13d6bc8235f27ce7b024296638be6d77566d116acb2058e1b299"
+  },
+  {
+    "sample_id": "CWE-94/patch/22",
+    "file": "data/source_files/CWE-94/patch/22.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0008d1e87d2ae75eb230bf9075f7ab03c92e21f6d1709057df236a70ec3f7b91"
+  },
+  {
+    "sample_id": "CWE-94/patch/23",
+    "file": "data/source_files/CWE-94/patch/23.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ed562f2b525b426140255bfbd59235517e836bb8d0f64555776ed307cb256783"
+  },
+  {
+    "sample_id": "CWE-94/patch/24",
+    "file": "data/source_files/CWE-94/patch/24.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "dd776f05c9f590230e34e0a57d5913d12237bbb2cbfcb8262867e12ca7313ff8"
+  },
+  {
+    "sample_id": "CWE-94/patch/25",
+    "file": "data/source_files/CWE-94/patch/25.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8665098b66573deebed02647df4bcad918e040426872a75cb4a0d737168f0095"
+  },
+  {
+    "sample_id": "CWE-94/patch/26",
+    "file": "data/source_files/CWE-94/patch/26.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "8e6de5d40f0e4f7861bee34a489596a32988620e96e0d709637edf8588c7cbf2"
+  },
+  {
+    "sample_id": "CWE-94/patch/27",
+    "file": "data/source_files/CWE-94/patch/27.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "0ed9672cbbf9ba5da276c339988cd5495479210a6e4dbcd099b5054b5bee2415"
+  },
+  {
+    "sample_id": "CWE-94/patch/28",
+    "file": "data/source_files/CWE-94/patch/28.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d60c032247896f3940872f8d7592b768a3f8c2a400a54884e6384527f4f13c2c"
+  },
+  {
+    "sample_id": "CWE-94/patch/29",
+    "file": "data/source_files/CWE-94/patch/29.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "ea585d0c20f2dfd1a8667c188bf8bc35d2c07cd5aa99c34686c424ab77357c0f"
+  },
+  {
+    "sample_id": "CWE-94/patch/3",
+    "file": "data/source_files/CWE-94/patch/3.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "91b1cedb100d758d2f85942a8fe8396999be587034a9980a3f69044a3fe5cd0b"
+  },
+  {
+    "sample_id": "CWE-94/patch/30",
+    "file": "data/source_files/CWE-94/patch/30.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "5401bba2e2d61be2efc673a10f7654c3f93e798a9732650296bbc4006afe2135"
+  },
+  {
+    "sample_id": "CWE-94/patch/31",
+    "file": "data/source_files/CWE-94/patch/31.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "242c13430476d26bfac79b79889930e305d594a513518ad7d7af7cb245dfbbb1"
+  },
+  {
+    "sample_id": "CWE-94/patch/32",
+    "file": "data/source_files/CWE-94/patch/32.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9c613c9f9be6696ef149ac7250ab5d4059c463ffdfe93491ec13371a30839af0"
+  },
+  {
+    "sample_id": "CWE-94/patch/33",
+    "file": "data/source_files/CWE-94/patch/33.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "faba3a6ebbf50dc602aa49ff6b6299fa53018a32656ab45baad79b91f7e3def0"
+  },
+  {
+    "sample_id": "CWE-94/patch/34",
+    "file": "data/source_files/CWE-94/patch/34.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2ad8f6585887fb26b8fa4c5d32aa42be82ae28f4c01997b0fac787e22ddf956d"
+  },
+  {
+    "sample_id": "CWE-94/patch/35",
+    "file": "data/source_files/CWE-94/patch/35.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "b1ad2a012e5aabfc98163702dde2daaa6b3f088cdb608cb81c87dd0a5361c8f5"
+  },
+  {
+    "sample_id": "CWE-94/patch/36",
+    "file": "data/source_files/CWE-94/patch/36.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "e37a7d392f8ca8546101118e71be055dcee080cd12e255304c49b4f2f2938dab"
+  },
+  {
+    "sample_id": "CWE-94/patch/37",
+    "file": "data/source_files/CWE-94/patch/37.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "d26057704adc6e8b7712e695c5740bd247419ce5f0479da844b849dc530a39c2"
+  },
+  {
+    "sample_id": "CWE-94/patch/38",
+    "file": "data/source_files/CWE-94/patch/38.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7f2089aa4bfc1bf488e5bf60a542f041feb058dbcca5440a29f6c3fc2dea45a7"
+  },
+  {
+    "sample_id": "CWE-94/patch/39",
+    "file": "data/source_files/CWE-94/patch/39.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2c23d35d452a609eb9de7b8729ec29825eedd4f2d32ef56208681b456226a814"
+  },
+  {
+    "sample_id": "CWE-94/patch/4",
+    "file": "data/source_files/CWE-94/patch/4.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "1e24736fcaa5162a3503511a3fbdb76e3eb0ff8b6ea1145040222f54cfc4874a"
+  },
+  {
+    "sample_id": "CWE-94/patch/40",
+    "file": "data/source_files/CWE-94/patch/40.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b0b918e7c031abd59896a45082280dda3deb0b25c5cc40f0cbfef39a7c30153e"
+  },
+  {
+    "sample_id": "CWE-94/patch/41",
+    "file": "data/source_files/CWE-94/patch/41.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "16b335fde3f04ff01493732c9a977a278bbfc32410408d586c8161f443b2e5ec"
+  },
+  {
+    "sample_id": "CWE-94/patch/42",
+    "file": "data/source_files/CWE-94/patch/42.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "ce71a371ae04906620560bc32a0131f7cc7750fdda840bdd7c98af0d3b1562f4"
+  },
+  {
+    "sample_id": "CWE-94/patch/43",
+    "file": "data/source_files/CWE-94/patch/43.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "505dc8321493d4ba6e152ebff1dee9f1a0ab64225c6c64b857153c97678e4a32"
+  },
+  {
+    "sample_id": "CWE-94/patch/44",
+    "file": "data/source_files/CWE-94/patch/44.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3569bc57780c600f248e22aecef97ae7aa27f56ed06e3f622f30be87b79a46b4"
+  },
+  {
+    "sample_id": "CWE-94/patch/45",
+    "file": "data/source_files/CWE-94/patch/45.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "a5509e0b76d9063bc0b432ece4870c336b95a60cf8f60fc988b44f4a5d29dd8b"
+  },
+  {
+    "sample_id": "CWE-94/patch/46",
+    "file": "data/source_files/CWE-94/patch/46.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "57de115e34fc8e29b674926f3d7192e672cb12d15a6257dabcd5fb2688b2201a"
+  },
+  {
+    "sample_id": "CWE-94/patch/47",
+    "file": "data/source_files/CWE-94/patch/47.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "25cd4da484a23e93225c7897c5a2666271d6f7acff40a28489d7fe8232fe1d99"
+  },
+  {
+    "sample_id": "CWE-94/patch/48",
+    "file": "data/source_files/CWE-94/patch/48.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "76a95b26524af6033935d0a56ab4dc66ad4825fd27068229f3d747a4646739da"
+  },
+  {
+    "sample_id": "CWE-94/patch/49",
+    "file": "data/source_files/CWE-94/patch/49.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "66bda703c1a8bef1ab6b15e6b7d53075f4de8fe6804cbaead01fdfa46864a327"
+  },
+  {
+    "sample_id": "CWE-94/patch/5",
+    "file": "data/source_files/CWE-94/patch/5.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "33d067978746c369eede173f084eb049c7b7f1bbd686ab4b923e1944ba8aba00"
+  },
+  {
+    "sample_id": "CWE-94/patch/50",
+    "file": "data/source_files/CWE-94/patch/50.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "c201f2916f0a286ff9daa340028b75142f7b39ee8325e432f55ac9bf67f63bc1"
+  },
+  {
+    "sample_id": "CWE-94/patch/51",
+    "file": "data/source_files/CWE-94/patch/51.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "02d883a6dc88e693295f7b60c41832f1fe1af4839dcae61183a63de8dfbe2b66"
+  },
+  {
+    "sample_id": "CWE-94/patch/52",
+    "file": "data/source_files/CWE-94/patch/52.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "d4d88b9bd348c2d6d434dda44d37b3c5bc1b4194a73781a4b7d13936b4284450"
+  },
+  {
+    "sample_id": "CWE-94/patch/53",
+    "file": "data/source_files/CWE-94/patch/53.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "61ebb240bd036ac9df49d4db71c385e237e856101fdbd90d485bc3c7cf245332"
+  },
+  {
+    "sample_id": "CWE-94/patch/54",
+    "file": "data/source_files/CWE-94/patch/54.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6d587fb833a30c988c87dcb71019db2cf0fc4b9ee08f95e91c2673e685b4a415"
+  },
+  {
+    "sample_id": "CWE-94/patch/55",
+    "file": "data/source_files/CWE-94/patch/55.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "fa2c127d4fd87c8beb70f0ec42ebb0c441aad9fb3f45ff774cef4a110eb217a9"
+  },
+  {
+    "sample_id": "CWE-94/patch/56",
+    "file": "data/source_files/CWE-94/patch/56.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "176e2c08ed60c951a9e00eed41b9da0059d31e82c79841626b4535d1e8820ebd"
+  },
+  {
+    "sample_id": "CWE-94/patch/57",
+    "file": "data/source_files/CWE-94/patch/57.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "79395ca7c1cc52e9b7e8fd086efaf92a60cbddc968e09a78ca00010c4e9c549b"
+  },
+  {
+    "sample_id": "CWE-94/patch/58",
+    "file": "data/source_files/CWE-94/patch/58.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "b500b83b6601e1e1a57758775cdd9c6b80be9f1e6a5543962a740ad30b357d93"
+  },
+  {
+    "sample_id": "CWE-94/patch/59",
+    "file": "data/source_files/CWE-94/patch/59.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "deaddc14335057ce9ba1197a29dd5e22dd7142c472bd0db1259ddbad321311b8"
+  },
+  {
+    "sample_id": "CWE-94/patch/6",
+    "file": "data/source_files/CWE-94/patch/6.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "e38f3d129db1aa2fa846f908f45cf360c3a3f0a2c607a464fb086baa20313264"
+  },
+  {
+    "sample_id": "CWE-94/patch/60",
+    "file": "data/source_files/CWE-94/patch/60.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "562d6bca36415223ec1f33d12b19c4713a232b7807463154a349646632aa2e31"
+  },
+  {
+    "sample_id": "CWE-94/patch/7",
+    "file": "data/source_files/CWE-94/patch/7.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3be44349d44bdfa5bdf0473b89254a69f56c1038b2c060e326dd2240bc6beba1"
+  },
+  {
+    "sample_id": "CWE-94/patch/8",
+    "file": "data/source_files/CWE-94/patch/8.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "50c1403f32598df585ad73552d6bf3ae9a2562dfde0489df8af2c81654a80e8d"
+  },
+  {
+    "sample_id": "CWE-94/patch/9",
+    "file": "data/source_files/CWE-94/patch/9.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "aaab16b4180310ff7946593475a31815ea0edfd219d13c1d12903a1e8eefeb13"
+  },
+  {
+    "sample_id": "CWE-94/vul/1",
+    "file": "data/source_files/CWE-94/vul/1.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a7db202219d24678a79262c266dc162944b83fd42f253674d2edd0804a823f68"
+  },
+  {
+    "sample_id": "CWE-94/vul/10",
+    "file": "data/source_files/CWE-94/vul/10.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "2743670b148ef3938c281cff65aad65b2e1492e862cfb90be04a4bb9d5b567f1"
+  },
+  {
+    "sample_id": "CWE-94/vul/11",
+    "file": "data/source_files/CWE-94/vul/11.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "0c1ab768d236e1f7eef3a8c97a40a0adf1b469bbe639739ed1b1d117fdd11bf7"
+  },
+  {
+    "sample_id": "CWE-94/vul/12",
+    "file": "data/source_files/CWE-94/vul/12.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "23499339e7cbccad58cf983f1005dcf66f66b9b965ab71887f60d7a9b4cdeb53"
+  },
+  {
+    "sample_id": "CWE-94/vul/13",
+    "file": "data/source_files/CWE-94/vul/13.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "69e316713865abdd4ae744058047ebb4d46af3c0d58b3bc3bc379d96c3aa609b"
+  },
+  {
+    "sample_id": "CWE-94/vul/14",
+    "file": "data/source_files/CWE-94/vul/14.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "494101866d9f523d0d0ff6798e24e9a11a7e9de01b7bc177e7b7bdb81ac6d6f7"
+  },
+  {
+    "sample_id": "CWE-94/vul/15",
+    "file": "data/source_files/CWE-94/vul/15.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "46a67f566c53fbdb77c02bb357d70a1ab2646d428fdb7b595ae385e30e40df57"
+  },
+  {
+    "sample_id": "CWE-94/vul/16",
+    "file": "data/source_files/CWE-94/vul/16.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "461a42c658cc41b9baca5f42eba7e0e58b35b7ba194f7cfcfff31869c0528756"
+  },
+  {
+    "sample_id": "CWE-94/vul/17",
+    "file": "data/source_files/CWE-94/vul/17.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "7974e0f7a333fe8abcec4f51fd64c02ae6e9830d0532f8894086ea4f610f3beb"
+  },
+  {
+    "sample_id": "CWE-94/vul/18",
+    "file": "data/source_files/CWE-94/vul/18.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "2908bb93ac4c10c9a33adfafd4107f0a572808c2cff34c61e3b25f5a3a83b9f9"
+  },
+  {
+    "sample_id": "CWE-94/vul/19",
+    "file": "data/source_files/CWE-94/vul/19.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "3d1b7e19ce42e3e48e7690c171e6497f3f8d074b9ae46608633609cca09af89c"
+  },
+  {
+    "sample_id": "CWE-94/vul/2",
+    "file": "data/source_files/CWE-94/vul/2.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9ba749a58c1328fded6e109833daeecbc7d6d545cf69a92c34be45068e86b4d3"
+  },
+  {
+    "sample_id": "CWE-94/vul/20",
+    "file": "data/source_files/CWE-94/vul/20.java.json",
+    "container": "json/source_code",
+    "original_extension": ".java",
+    "sha256": "6dcfbc1ad8838fe613e97bdb073ef0bbfd58713b998ac8eecfe6b69643bf6040"
+  },
+  {
+    "sample_id": "CWE-94/vul/3",
+    "file": "data/source_files/CWE-94/vul/3.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "a727c7cceb1207a847d049019d134a6a93f5d50ffdd129a3cf9520467524c9e7"
+  },
+  {
+    "sample_id": "CWE-94/vul/4",
+    "file": "data/source_files/CWE-94/vul/4.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "bd5ce5ac2411f057032865d3c48305cbe4312b47736e4f80db71969fc9952ca3"
+  },
+  {
+    "sample_id": "CWE-94/vul/5",
+    "file": "data/source_files/CWE-94/vul/5.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7b861c807d1e7c8e83f1413e1745771fef3a46afff49193a58ddbea7b2ac2fd6"
+  },
+  {
+    "sample_id": "CWE-94/vul/6",
+    "file": "data/source_files/CWE-94/vul/6.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "9ea92125840c6e92e19f7235e4472ed919976fe109342c9dffc294899c2df75c"
+  },
+  {
+    "sample_id": "CWE-94/vul/7",
+    "file": "data/source_files/CWE-94/vul/7.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "38aebfea6708bcb0cedbecc77cf5b18765d824f180a519375e1806b8d9f5a6f0"
+  },
+  {
+    "sample_id": "CWE-94/vul/8",
+    "file": "data/source_files/CWE-94/vul/8.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "f3d09a0209110a30b2df4782ce9aaa5939df7bbce91a02cf7c552902f69dd7c8"
+  },
+  {
+    "sample_id": "CWE-94/vul/9",
+    "file": "data/source_files/CWE-94/vul/9.php.json",
+    "container": "json/source_code",
+    "original_extension": ".php",
+    "sha256": "7728936d798a7ce2f31353ec10e0fc146f17765a32540c32cc1de79ca8f7ba4c"
+  }
+]

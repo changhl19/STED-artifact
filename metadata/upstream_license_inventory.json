@@ -1,0 +1,1932 @@
+[
+  {
+    "repository": "https://github.com/201206030/novel-plus",
+    "sample_ids": [
+      "CWE-79/patch/54",
+      "CWE-79/patch/55",
+      "CWE-79/vul/54",
+      "CWE-79/vul/55"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/202ecommerce/paypal",
+    "sample_ids": [
+      "CWE-89/patch/35"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/AcademySoftwareFoundation/OpenImageIO",
+    "sample_ids": [
+      "CWE-787and125/patch/34",
+      "CWE-787and125/vul/34"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Cacti/cacti",
+    "sample_ids": [
+      "CWE-20/patch/12",
+      "CWE-89/patch/20",
+      "CWE-89/vul/13"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/DSpace/DSpace",
+    "sample_ids": [
+      "CWE-22/patch/20",
+      "CWE-79/patch/58",
+      "CWE-79/vul/58"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Dolibarr/dolibarr",
+    "sample_ids": [
+      "CWE-20/patch/34",
+      "CWE-20/vul/34"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Enalean/tuleap",
+    "sample_ids": [
+      "CWE-200/patch/52",
+      "CWE-79/patch/1",
+      "CWE-79/patch/34",
+      "CWE-79/patch/39",
+      "CWE-79/vul/1"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Exiv2/exiv2",
+    "sample_ids": [
+      "CWE-787and125/patch/35",
+      "CWE-787and125/patch/6",
+      "CWE-787and125/vul/35",
+      "CWE-787and125/vul/6"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/FFmpeg/FFmpeg",
+    "sample_ids": [
+      "CWE-787and125/patch/33",
+      "CWE-787and125/vul/33"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/FOGProject/fogproject",
+    "sample_ids": [
+      "CWE-22/patch/45",
+      "CWE-22/vul/45"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/FreeRDP/FreeRDP",
+    "sample_ids": [
+      "CWE-787and125/patch/46",
+      "CWE-787and125/patch/51",
+      "CWE-787and125/vul/46",
+      "CWE-787and125/vul/51"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/GeoWebCache/geowebcache",
+    "sample_ids": [
+      "CWE-22/patch/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/HtmlUnit/htmlunit",
+    "sample_ids": [
+      "CWE-94/patch/22",
+      "CWE-94/patch/23"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Icinga/icingaweb2",
+    "sample_ids": [
+      "CWE-22/patch/44",
+      "CWE-22/patch/47",
+      "CWE-22/vul/47"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ImageMagick/ImageMagick",
+    "sample_ids": [
+      "CWE-416/patch/11",
+      "CWE-416/patch/18",
+      "CWE-416/vul/11",
+      "CWE-416/vul/18"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/JATOS/JATOS",
+    "sample_ids": [
+      "CWE-22/patch/14",
+      "CWE-22/vul/14"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Karlatemp/UnsafeAccessor",
+    "sample_ids": [
+      "CWE-200/patch/12",
+      "CWE-200/patch/13",
+      "CWE-200/vul/12"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Konloch/bytecode-viewer",
+    "sample_ids": [
+      "CWE-22/patch/25"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/LEMS/jLEMS",
+    "sample_ids": [
+      "CWE-22/patch/40",
+      "CWE-22/vul/40"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/LabRedesCefetRJ/WeGIA",
+    "sample_ids": [
+      "CWE-79/patch/3",
+      "CWE-79/patch/4",
+      "CWE-79/vul/4",
+      "CWE-89/patch/29",
+      "CWE-89/patch/30",
+      "CWE-89/vul/14"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/LycheeOrg/Lychee",
+    "sample_ids": [
+      "CWE-89/patch/44"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OSGeo/shapelib",
+    "sample_ids": [
+      "CWE-416/patch/55",
+      "CWE-416/vul/55"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenAPITools/openapi-generator",
+    "sample_ids": [
+      "CWE-22/patch/3"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenClinica/OpenClinica",
+    "sample_ids": [
+      "CWE-22/patch/22",
+      "CWE-22/patch/29"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenOLAT/OpenOLAT",
+    "sample_ids": [
+      "CWE-22/patch/34"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenPrinting/cups",
+    "sample_ids": [
+      "CWE-416/patch/19",
+      "CWE-416/patch/20",
+      "CWE-416/vul/19",
+      "CWE-416/vul/20"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenRefine/OpenRefine",
+    "sample_ids": [
+      "CWE-22/patch/2",
+      "CWE-22/patch/7",
+      "CWE-22/vul/2",
+      "CWE-22/vul/7",
+      "CWE-79/patch/59",
+      "CWE-79/patch/60",
+      "CWE-79/vul/60",
+      "CWE-89/patch/26",
+      "CWE-89/patch/27",
+      "CWE-89/patch/40",
+      "CWE-89/patch/41",
+      "CWE-89/vul/6",
+      "CWE-89/vul/7",
+      "CWE-89/vul/8",
+      "CWE-94/patch/6",
+      "CWE-94/patch/7"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/OpenSC/OpenSC",
+    "sample_ids": [
+      "CWE-416/patch/6",
+      "CWE-416/patch/7",
+      "CWE-416/vul/6",
+      "CWE-416/vul/7",
+      "CWE-787and125/patch/42",
+      "CWE-787and125/vul/42"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Perl/perl5",
+    "sample_ids": [
+      "CWE-787and125/patch/3",
+      "CWE-787and125/vul/3"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Piwigo/Piwigo",
+    "sample_ids": [
+      "CWE-79/patch/35"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/PrestaShop/PrestaShop",
+    "sample_ids": [
+      "CWE-20/patch/29",
+      "CWE-20/patch/30",
+      "CWE-20/patch/8",
+      "CWE-20/patch/9",
+      "CWE-20/vul/29",
+      "CWE-79/patch/25",
+      "CWE-94/patch/38",
+      "CWE-94/vul/7"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/PrestaShop/ps_contactinfo",
+    "sample_ids": [
+      "CWE-79/patch/2"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/RIOT-OS/RIOT",
+    "sample_ids": [
+      "CWE-787and125/patch/8",
+      "CWE-787and125/vul/8"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/StarCitizenTools/mediawiki-skins-Citizen",
+    "sample_ids": [
+      "CWE-79/patch/17"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/Sylius/PayPalPlugin",
+    "sample_ids": [
+      "CWE-200/patch/24",
+      "CWE-200/vul/24"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/TA-Lib/ta-lib",
+    "sample_ids": [
+      "CWE-787and125/vul/1"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/TYPO3/typo3",
+    "sample_ids": [
+      "CWE-200/patch/40",
+      "CWE-200/patch/47",
+      "CWE-200/patch/49",
+      "CWE-200/patch/56",
+      "CWE-79/patch/18"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/TreasureHuntGame/TreasureHunt",
+    "sample_ids": [
+      "CWE-89/patch/16",
+      "CWE-89/vul/11"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ZoneMinder/zoneminder",
+    "sample_ids": [
+      "CWE-20/patch/42",
+      "CWE-20/vul/42",
+      "CWE-200/patch/27",
+      "CWE-200/patch/44",
+      "CWE-200/vul/44",
+      "CWE-79/patch/15",
+      "CWE-89/patch/24",
+      "CWE-89/patch/28",
+      "CWE-89/vul/19"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/alextselegidis/easyappointments",
+    "sample_ids": [
+      "CWE-94/patch/19",
+      "CWE-94/patch/20"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/alfio-event/alf.io",
+    "sample_ids": [
+      "CWE-79/patch/47",
+      "CWE-79/patch/48",
+      "CWE-79/vul/47"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ampache/ampache",
+    "sample_ids": [
+      "CWE-79/patch/13"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/anuko/timetracker",
+    "sample_ids": [
+      "CWE-89/patch/37"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/apache/axis-axis1-java",
+    "sample_ids": [
+      "CWE-20/patch/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/api-platform/core",
+    "sample_ids": [
+      "CWE-20/patch/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/assimp/assimp",
+    "sample_ids": [
+      "CWE-787and125/patch/31",
+      "CWE-787and125/vul/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/aws/amazon-redshift-jdbc-driver",
+    "sample_ids": [
+      "CWE-89/patch/23"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/aws/aws-sdk-php",
+    "sample_ids": [
+      "CWE-22/patch/56"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ballcat-projects/ballcat-codegen",
+    "sample_ids": [
+      "CWE-94/patch/40",
+      "CWE-94/patch/41"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/baserproject/basercms",
+    "sample_ids": [
+      "CWE-22/patch/55",
+      "CWE-22/vul/55"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/bfabiszewski/libmobi",
+    "sample_ids": [
+      "CWE-787and125/patch/23",
+      "CWE-787and125/vul/23"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/bigfork/silverstripe-form-capture",
+    "sample_ids": [
+      "CWE-79/patch/40"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/bigtreecms/BigTree-CMS",
+    "sample_ids": [
+      "CWE-94/patch/10"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/bspkrs/MCPMappingViewer",
+    "sample_ids": [
+      "CWE-22/patch/16"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/cachethq/cachet",
+    "sample_ids": [
+      "CWE-94/patch/29"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/cecilapp/cecil",
+    "sample_ids": [
+      "CWE-79/patch/30",
+      "CWE-79/vul/30"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/chamilo/chamilo-lms",
+    "sample_ids": [
+      "CWE-22/patch/54"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/chromiumembedded/cef",
+    "sample_ids": [
+      "CWE-787and125/patch/39",
+      "CWE-787and125/vul/39"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/cockpit-hq/cockpit",
+    "sample_ids": [
+      "CWE-79/patch/31",
+      "CWE-79/patch/32",
+      "CWE-79/vul/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/codecentric/spring-boot-admin",
+    "sample_ids": [
+      "CWE-94/patch/42",
+      "CWE-94/patch/43"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/codehaus-plexus/plexus-archiver",
+    "sample_ids": [
+      "CWE-22/patch/30"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/composer/composer",
+    "sample_ids": [
+      "CWE-20/patch/38",
+      "CWE-20/patch/39",
+      "CWE-20/vul/38"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/concretecms/concretecms",
+    "sample_ids": [
+      "CWE-22/patch/60",
+      "CWE-22/vul/60",
+      "CWE-79/patch/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/contao/contao",
+    "sample_ids": [
+      "CWE-79/patch/38"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/craftcms/cms",
+    "sample_ids": [
+      "CWE-94/patch/26",
+      "CWE-94/patch/27",
+      "CWE-94/patch/28",
+      "CWE-94/patch/9"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/crate/crate",
+    "sample_ids": [
+      "CWE-22/patch/28"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ctripcorp/apollo",
+    "sample_ids": [
+      "CWE-20/patch/48"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dataease/dataease",
+    "sample_ids": [
+      "CWE-20/patch/22",
+      "CWE-20/patch/23",
+      "CWE-20/patch/43"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/davemckain/qtiworks",
+    "sample_ids": [
+      "CWE-22/patch/31",
+      "CWE-22/vul/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dgarijo/Widoco",
+    "sample_ids": [
+      "CWE-22/patch/15"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dhis2/dhis2-core",
+    "sample_ids": [
+      "CWE-89/patch/51"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dolibarr/dolibarr",
+    "sample_ids": [
+      "CWE-89/patch/46",
+      "CWE-89/patch/47"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dompdf/dompdf",
+    "sample_ids": [
+      "CWE-20/patch/35"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/dromara/hertzbeat",
+    "sample_ids": [
+      "CWE-94/patch/34"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/facebook/fbthrift",
+    "sample_ids": [
+      "CWE-20/patch/46"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/facebook/hermes",
+    "sample_ids": [
+      "CWE-787and125/patch/17",
+      "CWE-787and125/vul/17"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/facebook/redex",
+    "sample_ids": [
+      "CWE-787and125/patch/52",
+      "CWE-787and125/vul/52"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/filegator/filegator",
+    "sample_ids": [
+      "CWE-22/patch/46"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/firefly-iii/firefly-iii",
+    "sample_ids": [
+      "CWE-20/patch/25",
+      "CWE-20/patch/26"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/flarum/framework",
+    "sample_ids": [
+      "CWE-22/patch/51"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/flatpressblog/flatpress",
+    "sample_ids": [
+      "CWE-22/patch/50",
+      "CWE-22/vul/50"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/fobybus/social-media-skeleton",
+    "sample_ids": [
+      "CWE-79/patch/37",
+      "CWE-79/vul/37",
+      "CWE-89/patch/39"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/folio-org/spring-module-core",
+    "sample_ids": [
+      "CWE-89/patch/52",
+      "CWE-89/patch/53"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/fossbilling/fossbilling",
+    "sample_ids": [
+      "CWE-94/patch/25"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/francoisjacquet/rosariosis",
+    "sample_ids": [
+      "CWE-200/patch/45"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/freeswitch/sofia-sip",
+    "sample_ids": [
+      "CWE-787and125/patch/18",
+      "CWE-787and125/patch/54",
+      "CWE-787and125/patch/55",
+      "CWE-787and125/vul/18",
+      "CWE-787and125/vul/54",
+      "CWE-787and125/vul/55"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/froxlor/froxlor",
+    "sample_ids": [
+      "CWE-22/patch/53",
+      "CWE-94/patch/16"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/geoserver/geoserver",
+    "sample_ids": [
+      "CWE-20/patch/11",
+      "CWE-20/patch/36",
+      "CWE-200/patch/19",
+      "CWE-200/patch/2",
+      "CWE-200/patch/6",
+      "CWE-200/vul/6",
+      "CWE-79/patch/56",
+      "CWE-79/patch/57",
+      "CWE-79/vul/56",
+      "CWE-89/patch/55"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/geosolutions-it/jai-ext",
+    "sample_ids": [
+      "CWE-94/patch/39",
+      "CWE-94/vul/18"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/geotools/geotools",
+    "sample_ids": [
+      "CWE-89/patch/56"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/getgrav/grav",
+    "sample_ids": [
+      "CWE-22/patch/43",
+      "CWE-22/vul/43",
+      "CWE-94/patch/2",
+      "CWE-94/patch/3",
+      "CWE-94/vul/2",
+      "CWE-94/vul/3"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/getkirby/kirby",
+    "sample_ids": [
+      "CWE-79/patch/23",
+      "CWE-79/vul/23"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/getrebuild/rebuild",
+    "sample_ids": [
+      "CWE-89/patch/54"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/glpi-project/glpi",
+    "sample_ids": [
+      "CWE-200/patch/33",
+      "CWE-200/patch/41",
+      "CWE-200/patch/43",
+      "CWE-200/vul/33",
+      "CWE-79/patch/24",
+      "CWE-89/patch/18",
+      "CWE-89/patch/42",
+      "CWE-89/vul/12"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/gocd/gocd",
+    "sample_ids": [
+      "CWE-20/patch/24",
+      "CWE-200/patch/11",
+      "CWE-200/vul/11"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/gpac/gpac",
+    "sample_ids": [
+      "CWE-416/patch/46",
+      "CWE-416/patch/47",
+      "CWE-416/vul/46",
+      "CWE-416/vul/47",
+      "CWE-787and125/patch/40",
+      "CWE-787and125/patch/41",
+      "CWE-787and125/patch/45",
+      "CWE-787and125/vul/40",
+      "CWE-787and125/vul/41",
+      "CWE-787and125/vul/45"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/gradle/gradle",
+    "sample_ids": [
+      "CWE-20/patch/45",
+      "CWE-22/patch/11",
+      "CWE-22/patch/12"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/gssapi/gss-ntlmssp",
+    "sample_ids": [
+      "CWE-787and125/patch/10",
+      "CWE-787and125/patch/47",
+      "CWE-787and125/vul/10",
+      "CWE-787and125/vul/47"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/guzzle/guzzle",
+    "sample_ids": [
+      "CWE-200/patch/39",
+      "CWE-200/patch/42"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/humhub/humhub",
+    "sample_ids": [
+      "CWE-200/patch/38",
+      "CWE-200/vul/38"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/iBotPeaches/Apktool",
+    "sample_ids": [
+      "CWE-22/patch/8",
+      "CWE-22/patch/9"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/jgraph/drawio",
+    "sample_ids": [
+      "CWE-200/patch/14",
+      "CWE-200/patch/15",
+      "CWE-200/vul/14",
+      "CWE-22/patch/33",
+      "CWE-22/vul/33"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/jimmo/micropython",
+    "sample_ids": [
+      "CWE-416/patch/8",
+      "CWE-416/vul/8"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/jlangch/venice",
+    "sample_ids": [
+      "CWE-22/patch/19"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/jogetworkflow/jw-community",
+    "sample_ids": [
+      "CWE-79/patch/44",
+      "CWE-79/patch/46",
+      "CWE-79/vul/44"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/joniles/mpxj",
+    "sample_ids": [
+      "CWE-200/patch/10",
+      "CWE-200/patch/9",
+      "CWE-22/patch/1"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/jstachio/jstachio",
+    "sample_ids": [
+      "CWE-79/patch/52",
+      "CWE-79/vul/52"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/kanboard/kanboard",
+    "sample_ids": [
+      "CWE-200/patch/46",
+      "CWE-89/patch/38",
+      "CWE-89/vul/16"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/laravel/pulse",
+    "sample_ids": [
+      "CWE-94/patch/8"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/librenms/librenms",
+    "sample_ids": [
+      "CWE-200/patch/51",
+      "CWE-200/vul/51",
+      "CWE-79/patch/12",
+      "CWE-79/patch/21",
+      "CWE-79/patch/8",
+      "CWE-79/patch/9",
+      "CWE-79/vul/8",
+      "CWE-89/patch/21",
+      "CWE-89/patch/22",
+      "CWE-89/patch/45",
+      "CWE-89/vul/17",
+      "CWE-89/vul/18",
+      "CWE-89/vul/20",
+      "CWE-94/patch/32",
+      "CWE-94/patch/33",
+      "CWE-94/vul/4",
+      "CWE-94/vul/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/lipnitsk/libcue",
+    "sample_ids": [
+      "CWE-787and125/patch/7",
+      "CWE-787and125/vul/7"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/lirantal/daloradius",
+    "sample_ids": [
+      "CWE-94/patch/11",
+      "CWE-94/patch/12",
+      "CWE-94/patch/13",
+      "CWE-94/patch/14",
+      "CWE-94/patch/15"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/livewire/livewire",
+    "sample_ids": [
+      "CWE-20/patch/14"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/lukashinsch/spring-boot-actuator-logview",
+    "sample_ids": [
+      "CWE-22/patch/36"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/m1k1o/blog",
+    "sample_ids": [
+      "CWE-20/patch/37"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/mantisbt-plugins/LinkedCustomFields",
+    "sample_ids": [
+      "CWE-79/patch/33"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/mantisbt/mantisbt",
+    "sample_ids": [
+      "CWE-200/patch/34"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/melMass/comfy_mtb",
+    "sample_ids": [
+      "CWE-94/patch/44"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/melisplatform/melis-asset-manager",
+    "sample_ids": [
+      "CWE-22/patch/49",
+      "CWE-22/vul/49"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/metersphere/metersphere",
+    "sample_ids": [
+      "CWE-200/patch/4",
+      "CWE-200/patch/8",
+      "CWE-79/patch/41"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/micronaut-projects/micronaut-core",
+    "sample_ids": [
+      "CWE-22/patch/35",
+      "CWE-22/patch/37"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/micropython/micropython",
+    "sample_ids": [
+      "CWE-416/patch/1",
+      "CWE-416/vul/1"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/microweber/microweber",
+    "sample_ids": [
+      "CWE-200/patch/37"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/miraheze/CreateWiki",
+    "sample_ids": [
+      "CWE-200/patch/55",
+      "CWE-79/patch/11",
+      "CWE-79/vul/11"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/miraheze/ImportDump",
+    "sample_ids": [
+      "CWE-79/patch/10"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/miraheze/ManageWiki",
+    "sample_ids": [
+      "CWE-200/patch/21",
+      "CWE-200/vul/21"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/mybb/mybb",
+    "sample_ids": [
+      "CWE-20/patch/10",
+      "CWE-20/vul/10"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/neo4j-contrib/neo4j-apoc-procedures",
+    "sample_ids": [
+      "CWE-22/patch/24"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/netty/netty",
+    "sample_ids": [
+      "CWE-20/patch/6"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/netty/netty-incubator-codec-ohttp",
+    "sample_ids": [
+      "CWE-20/patch/49"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/neutrinolabs/xrdp",
+    "sample_ids": [
+      "CWE-787and125/patch/43",
+      "CWE-787and125/patch/44",
+      "CWE-787and125/vul/43",
+      "CWE-787and125/vul/44"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/nextcloud/android",
+    "sample_ids": [
+      "CWE-89/patch/57"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/nextcloud/mail",
+    "sample_ids": [
+      "CWE-200/patch/58"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/nextcloud/server",
+    "sample_ids": [
+      "CWE-200/patch/35",
+      "CWE-200/patch/60"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/nextcloud/text",
+    "sample_ids": [
+      "CWE-200/patch/59"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/nilsonLazarin/WeGIA",
+    "sample_ids": [
+      "CWE-94/patch/1",
+      "CWE-94/vul/1"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/onnx/onnx",
+    "sample_ids": [
+      "CWE-787and125/patch/38",
+      "CWE-787and125/vul/38"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/opencart/opencart",
+    "sample_ids": [
+      "CWE-20/patch/28",
+      "CWE-20/vul/28",
+      "CWE-22/patch/52",
+      "CWE-22/vul/52"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/openemr/openemr",
+    "sample_ids": [
+      "CWE-94/patch/24"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/openhab/openhab-webui",
+    "sample_ids": [
+      "CWE-22/patch/26",
+      "CWE-22/patch/27",
+      "CWE-22/vul/26"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/openmrs/openmrs-core",
+    "sample_ids": [
+      "CWE-22/patch/32"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/openmrs/openmrs-module-appointmentscheduling",
+    "sample_ids": [
+      "CWE-79/patch/45",
+      "CWE-79/vul/45"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/openssl/openssl",
+    "sample_ids": [
+      "CWE-416/patch/2",
+      "CWE-416/patch/3",
+      "CWE-416/vul/2",
+      "CWE-416/vul/3",
+      "CWE-787and125/vul/2"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/oroinc/platform",
+    "sample_ids": [
+      "CWE-200/patch/48"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/oveleon/contao-cookiebar",
+    "sample_ids": [
+      "CWE-79/patch/14"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/parisneo/lollms",
+    "sample_ids": [
+      "CWE-94/patch/46"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pgjdbc/pgjdbc",
+    "sample_ids": [
+      "CWE-200/patch/20",
+      "CWE-200/vul/20"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pimcore/admin-ui-classic-bundle",
+    "sample_ids": [
+      "CWE-200/patch/32",
+      "CWE-89/patch/17"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pimcore/customer-data-framework",
+    "sample_ids": [
+      "CWE-89/patch/36",
+      "CWE-89/vul/15"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pimcore/pimcore",
+    "sample_ids": [
+      "CWE-200/patch/28",
+      "CWE-200/patch/53",
+      "CWE-200/vul/28",
+      "CWE-89/patch/32",
+      "CWE-89/patch/33",
+      "CWE-89/patch/34",
+      "CWE-89/patch/43",
+      "CWE-89/patch/49",
+      "CWE-89/patch/50"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pixee/java-security-toolkit",
+    "sample_ids": [
+      "CWE-22/patch/6"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pixelfed/pixelfed",
+    "sample_ids": [
+      "CWE-200/patch/36",
+      "CWE-200/vul/36"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pkp/ojs",
+    "sample_ids": [
+      "CWE-79/patch/27"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/plantuml/plantuml",
+    "sample_ids": [
+      "CWE-79/patch/42",
+      "CWE-79/vul/42"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pluginsGLPI/barcode",
+    "sample_ids": [
+      "CWE-22/patch/42",
+      "CWE-22/vul/42"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pluginsGLPI/fields",
+    "sample_ids": [
+      "CWE-89/patch/25"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pluginsGLPI/sccm",
+    "sample_ids": [
+      "CWE-200/patch/23",
+      "CWE-200/vul/23"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/portabilis/i-educar",
+    "sample_ids": [
+      "CWE-20/patch/13"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/provectus/kafka-ui",
+    "sample_ids": [
+      "CWE-94/patch/4"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pterodactyl/panel",
+    "sample_ids": [
+      "CWE-79/patch/19",
+      "CWE-79/vul/19"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pyload/pyload",
+    "sample_ids": [
+      "CWE-94/patch/47"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pytorch/serve",
+    "sample_ids": [
+      "CWE-22/patch/10",
+      "CWE-22/vul/10"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/pytorchlightning/pytorch-lightning",
+    "sample_ids": [
+      "CWE-94/patch/48"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/radareorg/radare2",
+    "sample_ids": [
+      "CWE-416/patch/56",
+      "CWE-416/patch/57",
+      "CWE-416/patch/58",
+      "CWE-416/vul/56",
+      "CWE-416/vul/57",
+      "CWE-416/vul/58",
+      "CWE-787and125/patch/21",
+      "CWE-787and125/vul/21"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/reactphp/http",
+    "sample_ids": [
+      "CWE-20/patch/41",
+      "CWE-20/vul/41"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/redis/redis",
+    "sample_ids": [
+      "CWE-787and125/patch/26",
+      "CWE-787and125/vul/26"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/rizinorg/rizin",
+    "sample_ids": [
+      "CWE-787and125/patch/14",
+      "CWE-787and125/patch/15",
+      "CWE-787and125/patch/16",
+      "CWE-787and125/patch/22",
+      "CWE-787and125/vul/14",
+      "CWE-787and125/vul/15",
+      "CWE-787and125/vul/16",
+      "CWE-787and125/vul/22"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/robo-code/robocode",
+    "sample_ids": [
+      "CWE-20/patch/44"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/roundcube/roundcubemail",
+    "sample_ids": [
+      "CWE-79/patch/16"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/ruby/json",
+    "sample_ids": [
+      "CWE-787and125/patch/32",
+      "CWE-787and125/vul/32"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/run-llama/llama_index",
+    "sample_ids": [
+      "CWE-94/patch/45"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/salesagility/SuiteCRM-Core",
+    "sample_ids": [
+      "CWE-200/patch/29",
+      "CWE-200/patch/50"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/salesagility/suitecrm",
+    "sample_ids": [
+      "CWE-94/patch/35",
+      "CWE-94/patch/36",
+      "CWE-94/patch/37",
+      "CWE-94/vul/6"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/scifio/scifio",
+    "sample_ids": [
+      "CWE-22/patch/17"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/shopware/platform",
+    "sample_ids": [
+      "CWE-20/patch/27",
+      "CWE-200/patch/26",
+      "CWE-94/patch/21"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/shopware/shopware",
+    "sample_ids": [
+      "CWE-200/patch/22"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/sigstore/sigstore-java",
+    "sample_ids": [
+      "CWE-20/patch/19",
+      "CWE-20/patch/20",
+      "CWE-20/patch/21",
+      "CWE-20/patch/50"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/silverstripe/silverstripe-framework",
+    "sample_ids": [
+      "CWE-79/patch/20"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/silverstripe/silverstripe-reports",
+    "sample_ids": [
+      "CWE-200/patch/54"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/snipe/snipe-it",
+    "sample_ids": [
+      "CWE-79/patch/29"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/spatie/browsershot",
+    "sample_ids": [
+      "CWE-20/patch/1",
+      "CWE-20/patch/7",
+      "CWE-20/vul/7"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/squid-cache/squid",
+    "sample_ids": [
+      "CWE-787and125/patch/37",
+      "CWE-787and125/vul/37"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/star7th/showdoc",
+    "sample_ids": [
+      "CWE-89/patch/48"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/statamic/cms",
+    "sample_ids": [
+      "CWE-22/patch/59",
+      "CWE-94/patch/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/stefanberger/libtpms",
+    "sample_ids": [
+      "CWE-787and125/patch/24",
+      "CWE-787and125/patch/25",
+      "CWE-787and125/vul/24",
+      "CWE-787and125/vul/25"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/sulu/sulu",
+    "sample_ids": [
+      "CWE-22/patch/41"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/symfony/symfony",
+    "sample_ids": [
+      "CWE-20/patch/15",
+      "CWE-20/patch/16",
+      "CWE-20/patch/17",
+      "CWE-20/patch/18",
+      "CWE-20/patch/2",
+      "CWE-20/patch/3",
+      "CWE-20/patch/4",
+      "CWE-20/vul/15",
+      "CWE-20/vul/2",
+      "CWE-200/patch/57",
+      "CWE-200/vul/57"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/symfony/ux-autocomplete",
+    "sample_ids": [
+      "CWE-20/patch/32",
+      "CWE-20/patch/33"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/systemd/systemd",
+    "sample_ids": [
+      "CWE-416/patch/38",
+      "CWE-416/patch/39",
+      "CWE-416/vul/38",
+      "CWE-416/vul/39"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/tats/w3m",
+    "sample_ids": [
+      "CWE-787and125/patch/5",
+      "CWE-787and125/vul/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/tensorflow/tensorflow",
+    "sample_ids": [
+      "CWE-787and125/patch/20",
+      "CWE-787and125/patch/28",
+      "CWE-787and125/patch/29",
+      "CWE-787and125/patch/30",
+      "CWE-787and125/patch/48",
+      "CWE-787and125/patch/60",
+      "CWE-787and125/vul/20",
+      "CWE-787and125/vul/28",
+      "CWE-787and125/vul/29",
+      "CWE-787and125/vul/30",
+      "CWE-787and125/vul/48",
+      "CWE-787and125/vul/60"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/tensorflow/tflite-micro",
+    "sample_ids": [
+      "CWE-787and125/patch/53",
+      "CWE-787and125/vul/53"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/testng-team/testng",
+    "sample_ids": [
+      "CWE-22/patch/18"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/the-tcpdump-group/tcpdump",
+    "sample_ids": [
+      "CWE-787and125/patch/12",
+      "CWE-787and125/patch/13",
+      "CWE-787and125/vul/12",
+      "CWE-787and125/vul/13"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/theonedev/onedev",
+    "sample_ids": [
+      "CWE-200/patch/17",
+      "CWE-200/patch/1",
+      "CWE-200/vul/17",
+      "CWE-79/patch/43"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/thorsten/phpMyFAQ",
+    "sample_ids": [
+      "CWE-22/patch/58",
+      "CWE-79/patch/22",
+      "CWE-89/patch/19"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/thorsten/phpmyfaq",
+    "sample_ids": [
+      "CWE-79/patch/26",
+      "CWE-79/patch/28",
+      "CWE-79/vul/26",
+      "CWE-94/patch/17",
+      "CWE-94/vul/8"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/tltneon/lgsl",
+    "sample_ids": [
+      "CWE-79/patch/6",
+      "CWE-79/patch/7"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/torvalds/linux",
+    "sample_ids": [
+      "CWE-416/patch/13",
+      "CWE-416/patch/14",
+      "CWE-416/patch/16",
+      "CWE-416/patch/17",
+      "CWE-416/patch/21",
+      "CWE-416/patch/22",
+      "CWE-416/patch/23",
+      "CWE-416/patch/24",
+      "CWE-416/patch/25",
+      "CWE-416/patch/26",
+      "CWE-416/patch/27",
+      "CWE-416/patch/28",
+      "CWE-416/patch/29",
+      "CWE-416/patch/30",
+      "CWE-416/patch/48",
+      "CWE-416/patch/51",
+      "CWE-416/patch/52",
+      "CWE-416/patch/53",
+      "CWE-416/patch/54",
+      "CWE-416/patch/9",
+      "CWE-416/vul/13",
+      "CWE-416/vul/14",
+      "CWE-416/vul/16",
+      "CWE-416/vul/17",
+      "CWE-416/vul/21",
+      "CWE-416/vul/22",
+      "CWE-416/vul/23",
+      "CWE-416/vul/24",
+      "CWE-416/vul/25",
+      "CWE-416/vul/26",
+      "CWE-416/vul/27",
+      "CWE-416/vul/28",
+      "CWE-416/vul/29",
+      "CWE-416/vul/30",
+      "CWE-416/vul/48",
+      "CWE-416/vul/51",
+      "CWE-416/vul/52",
+      "CWE-416/vul/53",
+      "CWE-416/vul/54",
+      "CWE-416/vul/9",
+      "CWE-787and125/patch/27",
+      "CWE-787and125/patch/49",
+      "CWE-787and125/patch/50",
+      "CWE-787and125/patch/9",
+      "CWE-787and125/vul/27",
+      "CWE-787and125/vul/49",
+      "CWE-787and125/vul/50",
+      "CWE-787and125/vul/9"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/treasure-data/digdag",
+    "sample_ids": [
+      "CWE-22/patch/4"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/tsolucio/corebos",
+    "sample_ids": [
+      "CWE-79/patch/36"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/twigphp/Twig",
+    "sample_ids": [
+      "CWE-22/patch/48"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/unilogies/bumsys",
+    "sample_ids": [
+      "CWE-89/patch/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/upx/upx",
+    "sample_ids": [
+      "CWE-787and125/patch/11",
+      "CWE-787and125/vul/11"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/vert-x3/vertx-web",
+    "sample_ids": [
+      "CWE-22/patch/13"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/vim/vim",
+    "sample_ids": [
+      "CWE-416/patch/10",
+      "CWE-416/patch/12",
+      "CWE-416/patch/15",
+      "CWE-416/patch/31",
+      "CWE-416/patch/32",
+      "CWE-416/patch/33",
+      "CWE-416/patch/34",
+      "CWE-416/patch/35",
+      "CWE-416/patch/36",
+      "CWE-416/patch/37",
+      "CWE-416/patch/40",
+      "CWE-416/patch/41",
+      "CWE-416/patch/42",
+      "CWE-416/patch/43",
+      "CWE-416/patch/44",
+      "CWE-416/patch/45",
+      "CWE-416/patch/49",
+      "CWE-416/patch/4",
+      "CWE-416/patch/50",
+      "CWE-416/patch/59",
+      "CWE-416/patch/5",
+      "CWE-416/patch/60",
+      "CWE-416/vul/10",
+      "CWE-416/vul/12",
+      "CWE-416/vul/15",
+      "CWE-416/vul/31",
+      "CWE-416/vul/32",
+      "CWE-416/vul/33",
+      "CWE-416/vul/34",
+      "CWE-416/vul/35",
+      "CWE-416/vul/36",
+      "CWE-416/vul/37",
+      "CWE-416/vul/40",
+      "CWE-416/vul/41",
+      "CWE-416/vul/42",
+      "CWE-416/vul/43",
+      "CWE-416/vul/44",
+      "CWE-416/vul/45",
+      "CWE-416/vul/49",
+      "CWE-416/vul/4",
+      "CWE-416/vul/50",
+      "CWE-416/vul/59",
+      "CWE-416/vul/5",
+      "CWE-416/vul/60",
+      "CWE-787and125/patch/19",
+      "CWE-787and125/patch/4",
+      "CWE-787and125/patch/56",
+      "CWE-787and125/patch/57",
+      "CWE-787and125/patch/58",
+      "CWE-787and125/patch/59",
+      "CWE-787and125/vul/19",
+      "CWE-787and125/vul/4",
+      "CWE-787and125/vul/56",
+      "CWE-787and125/vul/57",
+      "CWE-787and125/vul/58",
+      "CWE-787and125/vul/59"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/vran-dev/databasir",
+    "sample_ids": [
+      "CWE-20/patch/40"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/what3words/wordpress-autosuggest-plugin",
+    "sample_ids": [
+      "CWE-200/patch/25"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/wildfly/wildfly-core",
+    "sample_ids": [
+      "CWE-200/patch/16",
+      "CWE-200/vul/16"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/wintercms/winter",
+    "sample_ids": [
+      "CWE-22/patch/57",
+      "CWE-22/vul/57"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/xibosignage/xibo-cms",
+    "sample_ids": [
+      "CWE-200/patch/30",
+      "CWE-200/patch/31"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/xwiki/xwiki-commons",
+    "sample_ids": [
+      "CWE-22/patch/21",
+      "CWE-22/vul/21",
+      "CWE-79/patch/51"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/xwiki/xwiki-platform",
+    "sample_ids": [
+      "CWE-200/patch/3",
+      "CWE-200/patch/7",
+      "CWE-200/vul/3",
+      "CWE-200/vul/7",
+      "CWE-22/patch/23",
+      "CWE-22/patch/38",
+      "CWE-22/patch/39",
+      "CWE-22/vul/39",
+      "CWE-79/patch/49",
+      "CWE-79/patch/50",
+      "CWE-79/patch/53",
+      "CWE-94/patch/30",
+      "CWE-94/patch/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  },
+  {
+    "repository": "https://github.com/xwikisas/application-confluence-migrator-pro",
+    "sample_ids": [
+      "CWE-200/patch/18",
+      "CWE-200/patch/5",
+      "CWE-200/vul/5"
+    ],
+    "redistribution_status": "requires upstream license/notice review; no license grant inferred"
+  }
+]

@@ -1,0 +1,3 @@
+{
+  "source_code": "#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n\nchar *prev_sub = NULL;\n\nvoid process_sub(char *new_str) {\n    free(prev_sub);\n    prev_sub = strdup(new_str);\n}\n\nvoid recursive_operation(int depth) {\n    char buffer[50];\n    snprintf(buffer, sizeof(buffer), \"Depth:%d\", depth);\n    process_sub(buffer);\n\tprintf(\"At depth %d: prev_sub=%s\\n\", depth, prev_sub);\n    if (depth > 0) {\n        recursive_operation(depth - 1);\n    }\n\n    printf(\"At depth %d ret: prev_sub=%s\\n\", depth, prev_sub);\n}\n\nint main() {\n    printf(\"---test---\\n\");\n    recursive_operation(2);\n    \n    return 0;\n}\n"
+}

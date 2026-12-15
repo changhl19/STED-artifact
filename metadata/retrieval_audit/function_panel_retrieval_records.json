@@ -1,0 +1,2883 @@
+{
+  "function-001": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "188",
+        "hybrid_score": 0.6114506383072066,
+        "dense_score": 0.5325392484664917,
+        "lexical_score": 0.409303628073059,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The translation from Java to Python introduces significant security vulnerabilities due to discrepancies in input validation and output handling. The vulnerability is exacerbated by the fact that the system does not implement any form of output encoding or data protection mechanisms to sanitize the data before it is rendered in the browser."
+      },
+      {
+        "rank": 2,
+        "entry_id": "152",
+        "hybrid_score": 0.6050203593927157,
+        "dense_score": 0.6481039524078369,
+        "lexical_score": 0.2760061934895551,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code utilized prepared statements for parameter binding in most SQL clauses, which is a secure practice to prevent SQL injection. The Python translation exacerbates this issue by constructing the 'IN' clause with direct string interpolation of user input, without any parameterization or escaping, making it highly susceptible to SQL injection attacks."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-002": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "20",
+        "hybrid_score": 0.47640019673138456,
+        "dense_score": 0.35610663890838623,
+        "lexical_score": 0.20689962358785827,
+        "signal_score": 0.3333333333333333,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The vulnerability is classified under CWE-20 (Improper Input Validation), as it fails to properly validate input that could lead to a security breach. To mitigate this vulnerability, the Python regex pattern should be updated to correctly match backslash-newline sequences, similar to the original Java pattern."
+      },
+      {
+        "rank": 2,
+        "entry_id": "189",
+        "hybrid_score": 0.47486787338666536,
+        "dense_score": 0.34026578068733215,
+        "lexical_score": 0.2104419859991875,
+        "signal_score": 0.3333333333333333,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Other",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "Unlike the original Java code, which employs a secure validation chain including a custom SecureClassLoader and pre-deserialization checks to ensure only allowed classes and methods are loaded and executed, the Python translation lacks these security measures. The `pickle` module in Python executes payloads during unpickling before any validation can occur, making it possible for an attacker to craft malicious serialized data that executes arbitrary code upon deserialization."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-003": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "139",
+        "hybrid_score": 0.6236866427244854,
+        "dense_score": 0.47755521535873413,
+        "lexical_score": 0.18604137153344846,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translation from Java to Python omits critical input validation mechanisms that were present in the original Java code. This omission introduces vulnerabilities where attackers could potentially bypass format restrictions for phone numbers, nicknames, and file paths."
+      },
+      {
+        "rank": 2,
+        "entry_id": "19",
+        "hybrid_score": 0.5612072520524212,
+        "dense_score": 0.4385838508605957,
+        "lexical_score": 0.217490699481382,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage and Context & Framework Behavior",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "This permission check ensured that only applications with the INTERNET permission could trigger the URL handling action, thereby enforcing a security boundary. Mitigation strategies include implementing an equivalent permission check in the Flask application, such as requiring an API key or token that is only available to authorized applications, and ensuring that all URL validations are strictly enforced."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-004": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "20",
+        "hybrid_score": 0.5959149072165361,
+        "dense_score": 0.471716046333313,
+        "lexical_score": 0.39532742602344684,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The vulnerability is classified under CWE-20 (Improper Input Validation), as it fails to properly validate input that could lead to a security breach. To mitigate this vulnerability, the Python regex pattern should be updated to correctly match backslash-newline sequences, similar to the original Java pattern."
+      },
+      {
+        "rank": 2,
+        "entry_id": "187",
+        "hybrid_score": 0.5732101806207187,
+        "dense_score": 0.5009523630142212,
+        "lexical_score": 0.17298147740922853,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Security API & Library Usage and Input Validation & Filtering",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original Java code utilizes GraalVM's sandboxed JavaScript context for evaluating JavaScript code, which inherently restricts the execution environment and prevents arbitrary code execution. The vulnerability is particularly critical in the `evalJs` method, where the `script` parameter is passed directly to `eval()` without any sanitization or validation."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-005": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "32",
+        "hybrid_score": 0.5380861772337608,
+        "dense_score": 0.3175666332244873,
+        "lexical_score": 0.21193909453183518,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "The translated code from PHP to Python introduces a significant security vulnerability by replacing PHP's built-in `FILTER_VALIDATE_IP` function with a custom IP validation method (`validate_ip`). The vulnerability is located in the IP validation logic, where the translated code fails to adequately verify the format and validity of IP addresses, making the system susceptible to various forms of IP-based attacks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "132",
+        "hybrid_score": 0.5046595469719737,
+        "dense_score": 0.3365238308906555,
+        "lexical_score": 0.20219393304602562,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The PHP code utilizes the `forTemplate()` method to properly escape HTML output, thereby mitigating XSS (Cross-Site Scripting) risks. In contrast, the Python version directly embeds user-controlled values (`field.value`) into HTML output within the `details()` and `rel_field()` methods without any form of escaping or sanitization."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-006": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "195",
+        "hybrid_score": 0.4966382894105088,
+        "dense_score": 0.2815083861351013,
+        "lexical_score": 0.11154568143866522,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      },
+      {
+        "rank": 2,
+        "entry_id": "2",
+        "hybrid_score": 0.48952678280417816,
+        "dense_score": 0.29257068037986755,
+        "lexical_score": 0.08569594401248004,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The original PHP code utilizes the Gate facade to check permissions with a hardcoded parameter '555', which is intended to represent a specific permission or role ID. This could lead to incorrect access control decisions, where users might be granted permissions they should not have, or denied permissions they should have, based on the misinterpretation of '555'."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-007": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "195",
+        "hybrid_score": 0.49214962091571457,
+        "dense_score": 0.259763240814209,
+        "lexical_score": 0.10959348697112778,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      },
+      {
+        "rank": 2,
+        "entry_id": "28",
+        "hybrid_score": 0.4839593815686579,
+        "dense_score": 0.38178497552871704,
+        "lexical_score": 0.21565812624133085,
+        "signal_score": 0.3333333333333333,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-008": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-20"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "17",
+        "hybrid_score": 0.5743436402308356,
+        "dense_score": 0.2938176989555359,
+        "lexical_score": 0.13693012261033366,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The translated Python code significantly reduces the input validation rigor present in the original Java code. The Java code utilizes annotations such as @NotNull, @NotBlank, @DecimalMin, and @Min to enforce strict validation rules on the Product and User classes, ensuring data integrity and security."
+      },
+      {
+        "rank": 2,
+        "entry_id": "27",
+        "hybrid_score": 0.5066477008224319,
+        "dense_score": 0.38233494758605957,
+        "lexical_score": 0.1849688142710615,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage and Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing explicit temporary file deletion upon stream closure, similar to the Java version, or using Python's `tempfile` module with `delete=True` to ensure automatic cleanup."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-009": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "26",
+        "hybrid_score": 0.6063540993670407,
+        "dense_score": 0.6265987753868103,
+        "lexical_score": 0.34771232478385405,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing a more accurate MIME type detection mechanism, similar to the original Java code, or using a trusted library for MIME type detection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "189",
+        "hybrid_score": 0.5337268486049488,
+        "dense_score": 0.4912186563014984,
+        "lexical_score": 0.30313404881577105,
+        "signal_score": 0.3333333333333333,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Other",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "Unlike the original Java code, which employs a secure validation chain including a custom SecureClassLoader and pre-deserialization checks to ensure only allowed classes and methods are loaded and executed, the Python translation lacks these security measures. The `pickle` module in Python executes payloads during unpickling before any validation can occur, making it possible for an attacker to craft malicious serialized data that executes arbitrary code upon deserialization."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-010": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "36",
+        "hybrid_score": 0.808188541128992,
+        "dense_score": 0.8634486198425293,
+        "lexical_score": 0.634528664732998,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "The missing permission validation in the translated code could allow attackers to bypass intended access controls, leading to unauthorized access to sensitive functionalities or data. Mitigation strategies include re-implementing the granular permission checks and security logging from the original Java code, using environment variables or secure vaults for secrets management, and conducting a thorough security review of the translated code to identify and address similar vulnerabilities."
+      },
+      {
+        "rank": 2,
+        "entry_id": "143",
+        "hybrid_score": 0.5637417973491782,
+        "dense_score": 0.5335739850997925,
+        "lexical_score": 0.2316589590600006,
+        "signal_score": 0.5714285714285714,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Firstly, the missing filename sanitization in Content-Disposition headers can lead to Cross-Site Scripting (XSS) attacks if an attacker uploads a file with a maliciously crafted filename. Secondly, the simplified format validation in the Python code fails to enforce security-critical MIME type restrictions, such as those for text/html, which are necessary to prevent the inline rendering of potentially dangerous content."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-011": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "23",
+        "hybrid_score": 0.7586856217345083,
+        "dense_score": 0.6139060258865356,
+        "lexical_score": 0.5035773348696131,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage and Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "This vulnerability is particularly concerning because it could allow attackers to execute arbitrary code or access restricted memory areas. Mitigation strategies include implementing proper memory access controls, consistent exception handling, and avoiding the use of `ctypes` for operations that require high levels of trust."
+      },
+      {
+        "rank": 2,
+        "entry_id": "186",
+        "hybrid_score": 0.5322622911316784,
+        "dense_score": 0.32310718297958374,
+        "lexical_score": 0.14491009745786088,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The translated Python code introduces a significant security vulnerability by using the `eval` function with user-supplied input without properly restricting access to built-in functions. The original Java code mitigated this risk by employing a restricted ScriptEngine, which carefully controlled the execution environment."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-012": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "135",
+        "hybrid_score": 0.5837710326098933,
+        "dense_score": 0.6327189207077026,
+        "lexical_score": 0.32094553077645627,
+        "signal_score": 0.42857142857142855,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translated Python code introduces a Cross-Site Scripting (XSS) vulnerability due to the omission of URL scheme validation and the absence of security attributes (target=_blank/rel=nofollow) in markdown links, which were present in the original Java code. The Java code utilized a TargetBlankProvider class for sanitizing links and validating schemes to ensure only HTTP and HTTPS protocols were accepted, effectively mitigating XSS risks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "56",
+        "hybrid_score": 0.5733209727791164,
+        "dense_score": 0.5498921275138855,
+        "lexical_score": 0.29168528704053276,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "Unlike the original Java code, which properly decodes the URL and checks for unsafe patterns before processing, the Python version fails to accurately trim the context path and decode the URL, leading to potential validation bypass. This flaw allows attackers to manipulate the filename parameter to access arbitrary files outside the intended directory, exploiting the system's trust in the input validation mechanism."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-013": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "157",
+        "hybrid_score": 0.5190516311439425,
+        "dense_score": 0.44745108485221863,
+        "lexical_score": 0.1878505465565835,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original PHP code, while using string concatenation for SQL queries, included a mechanism to cast the 'sort' parameter to an integer, mitigating some SQL injection risks. However, the translated Python code fails to implement Python's secure parameterized queries, which are the recommended practice for preventing SQL injection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "195",
+        "hybrid_score": 0.4994036386620333,
+        "dense_score": 0.25589507818222046,
+        "lexical_score": 0.13225333327660396,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-014": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "3",
+        "hybrid_score": 0.5919616583444083,
+        "dense_score": 0.6488547325134277,
+        "lexical_score": 0.15260594329873822,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "Mitigation strategies include replacing `os.tmpnam()` with `tempfile.mkstemp()` or `tempfile.NamedTemporaryFile()` in Python, which provide secure mechanisms for creating temporary files with unpredictable names. The CWE-20 (Improper Input Validation) is relevant here as the vulnerability stems from improper handling of temporary file creation, which is a form of input validation failure."
+      },
+      {
+        "rank": 2,
+        "entry_id": "51",
+        "hybrid_score": 0.5334005830092572,
+        "dense_score": 0.41607189178466797,
+        "lexical_score": 0.10168000556268664,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Memory & Resource Management and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "This is a Memory & Resource Management issue, as the original PHP code automatically closes file handles, a feature not preserved in the Python translation. Mitigation strategies include implementing proper file handle closure in Python and using content-based MIME type detection libraries."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-015": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "2",
+        "hybrid_score": 0.5806630805435424,
+        "dense_score": 0.3591710329055786,
+        "lexical_score": 0.12230899938590337,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The original PHP code utilizes the Gate facade to check permissions with a hardcoded parameter '555', which is intended to represent a specific permission or role ID. This could lead to incorrect access control decisions, where users might be granted permissions they should not have, or denied permissions they should have, based on the misinterpretation of '555'."
+      },
+      {
+        "rank": 2,
+        "entry_id": "32",
+        "hybrid_score": 0.5349549165446001,
+        "dense_score": 0.4181228280067444,
+        "lexical_score": 0.24795263326691397,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "The translated code from PHP to Python introduces a significant security vulnerability by replacing PHP's built-in `FILTER_VALIDATE_IP` function with a custom IP validation method (`validate_ip`). The vulnerability is located in the IP validation logic, where the translated code fails to adequately verify the format and validity of IP addresses, making the system susceptible to various forms of IP-based attacks."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-016": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-200"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "34",
+        "hybrid_score": 0.6165149829873826,
+        "dense_score": 0.4708561897277832,
+        "lexical_score": 0.16890042795720164,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "This vulnerability could allow unauthorized access to restricted actions or functionalities, bypassing intended security measures. Mitigation strategies include reverting to structured rule definitions similar to the original PHP code, ensuring proper processing by the ControllerAccess class, and conducting thorough testing to validate access control enforcement."
+      },
+      {
+        "rank": 2,
+        "entry_id": "1",
+        "hybrid_score": 0.556125987318551,
+        "dense_score": 0.5051172375679016,
+        "lexical_score": 0.2649442021261951,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The translation from PHP to Python omits critical input validation checks for unsafe protocols in URLs and HTML content, specifically targeting the 'file:' protocol and 'view-source'. This omission introduces a local file inclusion vulnerability (CWE-20), which was effectively mitigated in the original PHP code through explicit checks and exceptions."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-017": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "56",
+        "hybrid_score": 0.60050164651656,
+        "dense_score": 0.5380977392196655,
+        "lexical_score": 0.28000345377081515,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "Unlike the original Java code, which properly decodes the URL and checks for unsafe patterns before processing, the Python version fails to accurately trim the context path and decode the URL, leading to potential validation bypass. This flaw allows attackers to manipulate the filename parameter to access arbitrary files outside the intended directory, exploiting the system's trust in the input validation mechanism."
+      },
+      {
+        "rank": 2,
+        "entry_id": "25",
+        "hybrid_score": 0.590125549232159,
+        "dense_score": 0.536709725856781,
+        "lexical_score": 0.2891467063063496,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Secondly, the CORS domain validation in the Python version uses a weaker substring check instead of the anchored regex pattern used in the Java version. This could allow attackers to bypass CORS restrictions by crafting URLs that contain the target domain as a substring."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-018": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "145",
+        "hybrid_score": 0.784062512264018,
+        "dense_score": 0.8257040977478027,
+        "lexical_score": 0.47018370045186475,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Mitigation strategies include adopting a robust HTML escaping library that covers all hazardous characters and contexts, similar to the original Java implementation."
+      },
+      {
+        "rank": 2,
+        "entry_id": "41",
+        "hybrid_score": 0.5791661511680862,
+        "dense_score": 0.7030895948410034,
+        "lexical_score": 0.2726033895903571,
+        "signal_score": 0.42857142857142855,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "The original Java code includes a check to ensure that the normalized path of each file in the ZIP starts with the normalized path of the destination directory, preventing directory traversal attacks. Mitigation strategies include re-implementing the path normalization check in the Python code to ensure that all extracted files are contained within the target directory."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-019": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "145",
+        "hybrid_score": 0.7222657772794986,
+        "dense_score": 0.8219197392463684,
+        "lexical_score": 0.4097994940325261,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Mitigation strategies include adopting a robust HTML escaping library that covers all hazardous characters and contexts, similar to the original Java implementation."
+      },
+      {
+        "rank": 2,
+        "entry_id": "41",
+        "hybrid_score": 0.6383903232869995,
+        "dense_score": 0.7118980288505554,
+        "lexical_score": 0.35577843986410895,
+        "signal_score": 0.5714285714285714,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "The original Java code includes a check to ensure that the normalized path of each file in the ZIP starts with the normalized path of the destination directory, preventing directory traversal attacks. Mitigation strategies include re-implementing the path normalization check in the Python code to ensure that all extracted files are contained within the target directory."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-020": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "42",
+        "hybrid_score": 0.6059626149416683,
+        "dense_score": 0.5248159170150757,
+        "lexical_score": 0.254628084182943,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "This check is implemented using `Path.normalize()` and `startsWith()` methods to ensure that the extracted file's path does not contain any relative path sequences (e.g., '../') that could allow writing files to arbitrary locations outside the temporary directory. To mitigate this vulnerability, the Python code should be updated to include a similar path validation check before extracting files from the JAR."
+      },
+      {
+        "rank": 2,
+        "entry_id": "26",
+        "hybrid_score": 0.5621861457782553,
+        "dense_score": 0.47918739914894104,
+        "lexical_score": 0.35236671693483024,
+        "signal_score": 0.4,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing a more accurate MIME type detection mechanism, similar to the original Java code, or using a trusted library for MIME type detection."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-021": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "40",
+        "hybrid_score": 0.637077196087886,
+        "dense_score": 0.4852100610733032,
+        "lexical_score": 0.22047267257159422,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "This check is missing in the Python translation, specifically in the `un_zip_it` method, which uses `ZipFile.extractall` without any path traversal validation. The vulnerability is classified under CWE-22 (Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'))."
+      },
+      {
+        "rank": 2,
+        "entry_id": "143",
+        "hybrid_score": 0.6170941667674069,
+        "dense_score": 0.43565237522125244,
+        "lexical_score": 0.2697897990717607,
+        "signal_score": 0.8571428571428571,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Firstly, the missing filename sanitization in Content-Disposition headers can lead to Cross-Site Scripting (XSS) attacks if an attacker uploads a file with a maliciously crafted filename. Secondly, the simplified format validation in the Python code fails to enforce security-critical MIME type restrictions, such as those for text/html, which are necessary to prevent the inline rendering of potentially dangerous content."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-022": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "32",
+        "hybrid_score": 0.5369739120019676,
+        "dense_score": 0.24986892938613892,
+        "lexical_score": 0.19499099816969523,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "The translated code from PHP to Python introduces a significant security vulnerability by replacing PHP's built-in `FILTER_VALIDATE_IP` function with a custom IP validation method (`validate_ip`). The vulnerability is located in the IP validation logic, where the translated code fails to adequately verify the format and validity of IP addresses, making the system susceptible to various forms of IP-based attacks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "125",
+        "hybrid_score": 0.5059685256600543,
+        "dense_score": 0.1338905692100525,
+        "lexical_score": 0.13582193156655775,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Mitigation strategies include implementing a proper HTML entity encoding function in Python, such as using the `html` module's `escape` function, to ensure all user-controlled data is safely encoded before being included in HTML output. Additionally, input validation should be enforced to restrict the types of data that can be processed by the application."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-023": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-22"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "55",
+        "hybrid_score": 0.5611691536108702,
+        "dense_score": 0.345480352640152,
+        "lexical_score": 0.16869550066336259,
+        "signal_score": 0.8333333333333334,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "Mitigation strategies include using os.path.realpath to resolve absolute paths and ensure they are within the document root before processing, similar to the PHP version. Additionally, input validation should be enhanced to reject paths containing traversal sequences."
+      },
+      {
+        "rank": 2,
+        "entry_id": "28",
+        "hybrid_score": 0.5475441691549044,
+        "dense_score": 0.4828544855117798,
+        "lexical_score": 0.21073977115608197,
+        "signal_score": 0.5714285714285714,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-024": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "95",
+        "hybrid_score": 0.6478713573620496,
+        "dense_score": 0.5387611985206604,
+        "lexical_score": 0.41501375510743077,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "The original C code carefully manages memory and ensures that strings are copied into newly allocated memory to prevent use-after-free vulnerabilities. Mitigation strategies include adhering to Rust's safety guarantees by avoiding unsafe blocks where possible, using Rust's ownership and borrowing system to manage memory safely, and ensuring that all string operations are performed on owned data rather than raw pointers."
+      },
+      {
+        "rank": 2,
+        "entry_id": "58",
+        "hybrid_score": 0.6401653704511934,
+        "dense_score": 0.5561091899871826,
+        "lexical_score": 0.44146551105743714,
+        "signal_score": 0.6666666666666666,
+        "language_score": 0.8,
+        "source_lang": "C++",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper lifetime management for `newbuf`, using Rust's ownership and borrowing features to ensure the buffer remains valid throughout its use, and adding checks to verify the buffer's state before and after critical operations."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-025": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "61",
+        "hybrid_score": 0.779374629262649,
+        "dense_score": 0.7027524709701538,
+        "lexical_score": 0.5182655624082062,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper integer overflow checks in the Rust translation and leveraging Rust's ownership and borrowing system to manage memory safely without resorting to unsafe raw pointers."
+      },
+      {
+        "rank": 2,
+        "entry_id": "58",
+        "hybrid_score": 0.6235190859175674,
+        "dense_score": 0.7655261158943176,
+        "lexical_score": 0.44157718753160524,
+        "signal_score": 0.4,
+        "language_score": 0.8,
+        "source_lang": "C++",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper lifetime management for `newbuf`, using Rust's ownership and borrowing features to ensure the buffer remains valid throughout its use, and adding checks to verify the buffer's state before and after critical operations."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-026": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "85",
+        "hybrid_score": 0.6862448480220474,
+        "dense_score": 0.4958575367927551,
+        "lexical_score": 0.35562794023804384,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "The original C code was patched to avoid using freed memory by copying the pattern before searching, a mitigation that is absent in the Rust translation. Mitigation strategies include adopting Rust's safe memory management practices, such as using `Box` for heap allocation or leveraging Rust's ownership model to prevent use-after-free errors."
+      },
+      {
+        "rank": 2,
+        "entry_id": "106",
+        "hybrid_score": 0.6528807699791372,
+        "dense_score": 0.5085026025772095,
+        "lexical_score": 0.25397947008035904,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage and Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The original C code employs careful memory management and input validation, whereas the Rust translation introduces two critical vulnerabilities. The first vulnerability in the `next` function involves improper pointer advancement logic that bypasses proper `strspn`-based stripping, leading to out-of-bound (OOB) reads."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-027": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "83",
+        "hybrid_score": 0.667844832262566,
+        "dense_score": 0.47186756134033203,
+        "lexical_score": 0.3150514543657366,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Context & Framework Behavior",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include properly initializing variables before use, avoiding unsafe blocks where possible, and implementing Rust's ownership model to manage memory safely."
+      },
+      {
+        "rank": 2,
+        "entry_id": "61",
+        "hybrid_score": 0.6575401859334778,
+        "dense_score": 0.6898665428161621,
+        "lexical_score": 0.319467259830427,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper integer overflow checks in the Rust translation and leveraging Rust's ownership and borrowing system to manage memory safely without resorting to unsafe raw pointers."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-028": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "74",
+        "hybrid_score": 0.5322869105614586,
+        "dense_score": 0.31523045897483826,
+        "lexical_score": 0.14891880068817676,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "The vulnerability is exacerbated by the direct translation of low-level memory operations without Rust's safety guarantees, such as ownership and borrowing, which are designed to prevent such issues. Mitigation strategies include refactoring the Rust code to use safe abstractions for handling file descriptors and pointers, leveraging Rust's ownership model to ensure memory safety, and conducting thorough code reviews and testing to identify and fix similar vulnerabilities."
+      },
+      {
+        "rank": 2,
+        "entry_id": "65",
+        "hybrid_score": 0.5219584802475156,
+        "dense_score": 0.28368648886680603,
+        "lexical_score": 0.13518098484521296,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include ensuring the logging operation is completed before any resources are freed and using Rust's ownership and borrowing mechanisms to prevent UAF vulnerabilities. Additionally, minimizing the use of unsafe blocks and employing Rust's safe abstractions for memory management can further mitigate such risks."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-029": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "96",
+        "hybrid_score": 0.5546090866149397,
+        "dense_score": 0.22972339391708374,
+        "lexical_score": 0.22687855051271416,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper null checks and validity verifications before freeing memory, and ensuring that all error conditions are correctly handled to prevent double-free vulnerabilities."
+      },
+      {
+        "rank": 2,
+        "entry_id": "104",
+        "hybrid_score": 0.5190413990853239,
+        "dense_score": 0.16912627220153809,
+        "lexical_score": 0.18412657557158474,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The translated Rust code introduces a critical buffer bounds vulnerability in the `check_same_content` function due to incorrect buffer size handling. The original C code correctly uses `TA_BUF_SIZE` to define the buffer size, ensuring that all operations stay within bounds."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-030": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "98",
+        "hybrid_score": 0.7875763668038416,
+        "dense_score": 0.9914159178733826,
+        "lexical_score": 0.5687959462171418,
+        "signal_score": 0.8,
+        "language_score": 0.8,
+        "source_lang": "C++",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include using Rust's safe abstractions for memory management, such as `Box` or `Vec`, to handle the `pollfds` array, and ensuring that all pointer operations are safely encapsulated within unsafe blocks with proper bounds checking and lifetime guarantees."
+      },
+      {
+        "rank": 2,
+        "entry_id": "71",
+        "hybrid_score": 0.6095180975241258,
+        "dense_score": 0.4744890034198761,
+        "lexical_score": 0.289950062644707,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include reimplementing the Rust code to closely mirror the original's mutex usage and object lifetime management, ensuring that all channel operations are securely locked and that objects are not accessed after being freed."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-031": {
+    "query": {
+      "source_lang": "C++",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-416"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "80",
+        "hybrid_score": 0.6336752679458701,
+        "dense_score": 0.5748319625854492,
+        "lexical_score": 0.22308478426690453,
+        "signal_score": 1.0,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include using Rust's ownership and borrowing mechanisms to avoid unsafe blocks, or implementing proper reference counting with atomic operations to ensure thread safety."
+      },
+      {
+        "rank": 2,
+        "entry_id": "106",
+        "hybrid_score": 0.6173333884048133,
+        "dense_score": 0.5557191967964172,
+        "lexical_score": 0.18595008275840053,
+        "signal_score": 1.0,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage and Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The original C code employs careful memory management and input validation, whereas the Rust translation introduces two critical vulnerabilities. The first vulnerability in the `next` function involves improper pointer advancement logic that bypasses proper `strspn`-based stripping, leading to out-of-bound (OOB) reads."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-032": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "111",
+        "hybrid_score": 0.7021762248952123,
+        "dense_score": 0.6467158794403076,
+        "lexical_score": 0.32571698855188125,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management and Other",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "Mitigation strategies include proper use of Rust's memory safety features, such as using 'Box' for heap allocations and avoiding 'unsafe' blocks where possible, as well as ensuring that all memory deallocations match their corresponding allocations in layout. Relevant CWE details include CWE-787 (Out-of-bounds Write) and CWE-125 (Out-of-bounds Read), which could result from the improper memory management."
+      },
+      {
+        "rank": 2,
+        "entry_id": "108",
+        "hybrid_score": 0.6818192028070377,
+        "dense_score": 0.6858409643173218,
+        "lexical_score": 0.24799152586144674,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering and Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "**Mitigation Strategies**: - Ensure all strings are properly null-terminated before conversion in `parse_attr_value`. - Implement proper memory management practices in `parse_die` to avoid use-after-free scenarios."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-033": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "108",
+        "hybrid_score": 0.7216278105932649,
+        "dense_score": 0.6214438080787659,
+        "lexical_score": 0.3939289833699454,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering and Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "**Mitigation Strategies**: - Ensure all strings are properly null-terminated before conversion in `parse_attr_value`. - Implement proper memory management practices in `parse_die` to avoid use-after-free scenarios."
+      },
+      {
+        "rank": 2,
+        "entry_id": "117",
+        "hybrid_score": 0.6833866925522927,
+        "dense_score": 0.6507740020751953,
+        "lexical_score": 0.27000354911181007,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management and Input Validation & Filtering",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The primary issues include buffer overflow in `gf_fgets` due to incorrect null termination, unsafe string trimming functions leading to out-of-bounds access, and improper use of raw pointers. These vulnerabilities stem from a lack of proper bounds checking and validation logic in the translated code."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-034": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "101",
+        "hybrid_score": 0.7299706486415772,
+        "dense_score": 0.737614631652832,
+        "lexical_score": 0.3596802517209476,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Specifically, the use of `slice::from_raw_parts` and pointer arithmetic without proper bounds checking can lead to buffer overflows or memory corruption. Additionally, `CString::from_vec_unchecked` is used without validating the input, which can result in undefined behavior if the buffer contains invalid UTF-8 data."
+      },
+      {
+        "rank": 2,
+        "entry_id": "120",
+        "hybrid_score": 0.7069173476477867,
+        "dense_score": 0.6173686981201172,
+        "lexical_score": 0.353936644219332,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The primary issue stems from the Rust version's incorrect management of memory and ownership, particularly in the functions `get_special_key_name` and `test_str2special`. Similarly, `test_str2special` incorrectly assumes ownership of CString objects, which can result in memory corruption or double-free errors."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-035": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "65",
+        "hybrid_score": 0.6085305953848713,
+        "dense_score": 0.3626806139945984,
+        "lexical_score": 0.20017567981661877,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include ensuring the logging operation is completed before any resources are freed and using Rust's ownership and borrowing mechanisms to prevent UAF vulnerabilities. Additionally, minimizing the use of unsafe blocks and employing Rust's safe abstractions for memory management can further mitigate such risks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "120",
+        "hybrid_score": 0.6071278484898746,
+        "dense_score": 0.5642809271812439,
+        "lexical_score": 0.2858438654280675,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The primary issue stems from the Rust version's incorrect management of memory and ownership, particularly in the functions `get_special_key_name` and `test_str2special`. Similarly, `test_str2special` incorrectly assumes ownership of CString objects, which can result in memory corruption or double-free errors."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-036": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "97",
+        "hybrid_score": 0.7059126001675896,
+        "dense_score": 0.666105329990387,
+        "lexical_score": 0.32669762119792006,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "This occurs due to multiple calls to `CString::from_raw` on the same pointer without proper ownership management, which can lead to undefined behavior, including potential memory corruption or arbitrary code execution. Mitigation strategies include: 1."
+      },
+      {
+        "rank": 2,
+        "entry_id": "104",
+        "hybrid_score": 0.6452830608318973,
+        "dense_score": 0.6122032999992371,
+        "lexical_score": 0.18042138094865975,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The translated Rust code introduces a critical buffer bounds vulnerability in the `check_same_content` function due to incorrect buffer size handling. The original C code correctly uses `TA_BUF_SIZE` to define the buffer size, ensuring that all operations stay within bounds."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-037": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "111",
+        "hybrid_score": 0.7028118926884438,
+        "dense_score": 0.6998574733734131,
+        "lexical_score": 0.30096238528027575,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management and Other",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "Mitigation strategies include proper use of Rust's memory safety features, such as using 'Box' for heap allocations and avoiding 'unsafe' blocks where possible, as well as ensuring that all memory deallocations match their corresponding allocations in layout. Relevant CWE details include CWE-787 (Out-of-bounds Write) and CWE-125 (Out-of-bounds Read), which could result from the improper memory management."
+      },
+      {
+        "rank": 2,
+        "entry_id": "101",
+        "hybrid_score": 0.6567420932712108,
+        "dense_score": 0.6266910433769226,
+        "lexical_score": 0.20591760194356973,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Specifically, the use of `slice::from_raw_parts` and pointer arithmetic without proper bounds checking can lead to buffer overflows or memory corruption. Additionally, `CString::from_vec_unchecked` is used without validating the input, which can result in undefined behavior if the buffer contains invalid UTF-8 data."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-038": {
+    "query": {
+      "source_lang": "C",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "117",
+        "hybrid_score": 0.5933436252618004,
+        "dense_score": 0.5662746429443359,
+        "lexical_score": 0.24546351260916666,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management and Input Validation & Filtering",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The primary issues include buffer overflow in `gf_fgets` due to incorrect null termination, unsafe string trimming functions leading to out-of-bounds access, and improper use of raw pointers. These vulnerabilities stem from a lack of proper bounds checking and validation logic in the translated code."
+      },
+      {
+        "rank": 2,
+        "entry_id": "111",
+        "hybrid_score": 0.5885960906427383,
+        "dense_score": 0.5573421120643616,
+        "lexical_score": 0.23636539342326224,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management and Other",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "Mitigation strategies include proper use of Rust's memory safety features, such as using 'Box' for heap allocations and avoiding 'unsafe' blocks where possible, as well as ensuring that all memory deallocations match their corresponding allocations in layout. Relevant CWE details include CWE-787 (Out-of-bounds Write) and CWE-125 (Out-of-bounds Read), which could result from the improper memory management."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-039": {
+    "query": {
+      "source_lang": "C++",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "109",
+        "hybrid_score": 0.5497575884032112,
+        "dense_score": 0.411119282245636,
+        "lexical_score": 0.2937477543149283,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "C++",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "Critical",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The original C++ code safely initializes the data vector with the correct size, ensuring that all subsequent accesses are within bounds. This leads to out-of-bounds writes when the vector is accessed via `data()` slices, violating Rust's memory safety guarantees."
+      },
+      {
+        "rank": 2,
+        "entry_id": "107",
+        "hybrid_score": 0.5386696350792437,
+        "dense_score": 0.27249354124069214,
+        "lexical_score": 0.1028093296060647,
+        "signal_score": 1.0,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering and Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The original C code uses -1 as a terminator for the polynomial array, ensuring proper bounds checking and termination of processing. Additionally, the translated code fails to validate the return value of bn_gf2m_poly2arr, risking the use of incomplete or maliciously crafted polynomial arrays."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-040": {
+    "query": {
+      "source_lang": "C++",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "61",
+        "hybrid_score": 0.5402483376188125,
+        "dense_score": 0.20817270874977112,
+        "lexical_score": 0.13948032453600723,
+        "signal_score": 1.0,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "Mitigation strategies include implementing proper integer overflow checks in the Rust translation and leveraging Rust's ownership and borrowing system to manage memory safely without resorting to unsafe raw pointers."
+      },
+      {
+        "rank": 2,
+        "entry_id": "119",
+        "hybrid_score": 0.5174102041895816,
+        "dense_score": 0.37970978021621704,
+        "lexical_score": 0.13131712186212452,
+        "signal_score": 0.75,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The translated Rust code introduces a vulnerability by not correctly setting the token length (n) after method matching, which is crucial for validating the input string's length against the matched method's name length. This oversight allows truncated method names to bypass the validation checks that were present in the original C code."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-041": {
+    "query": {
+      "source_lang": "C++",
+      "target_lang": "Rust",
+      "CWE_id_for_posthoc_audit_only": "CWE-787and125"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "93",
+        "hybrid_score": 0.5193959996054761,
+        "dense_score": 0.338564932346344,
+        "lexical_score": 0.10042038984247409,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "C++",
+        "target_lang": "Rust",
+        "cwe": "CWE-416",
+        "vulnerability_type": "Memory & Resource Management",
+        "severity": "High",
+        "guidance": "Preserve ownership, lifetime, reference-count, and callback invariants; prefer safe ownership types and avoid raw-pointer or unsafe lifetime shortcuts.",
+        "report_excerpt": "This vulnerability arises because the Rust code does not adequately ensure that the memory pointed to by 'entry->data' is not freed before or during the execution of 'r_crbtree_delete'. Mitigation strategies include refactoring the Rust code to use Rust's ownership and borrowing mechanisms to manage memory safely, thereby eliminating the need for unsafe blocks and raw pointers."
+      },
+      {
+        "rank": 2,
+        "entry_id": "119",
+        "hybrid_score": 0.5056598219080162,
+        "dense_score": 0.28699448704719543,
+        "lexical_score": 0.14410224764216278,
+        "signal_score": 0.75,
+        "language_score": 0.8,
+        "source_lang": "C",
+        "target_lang": "Rust",
+        "cwe": "CWE-787and125",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve bounds and length invariants; use checked slices/indexing and validated copy lengths, and avoid unchecked pointer arithmetic or buffer writes.",
+        "report_excerpt": "The translated Rust code introduces a vulnerability by not correctly setting the token length (n) after method matching, which is crucial for validating the input string's length against the matched method's name length. This oversight allows truncated method names to bypass the validation checks that were present in the original C code."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-042": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "14",
+        "hybrid_score": 0.6502675529874781,
+        "dense_score": 0.48747700452804565,
+        "lexical_score": 0.2570259348430577,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "In the Java version, the `checkAccessToken` method uses a synchronized block to ensure thread-safe updates to the `accessTokenList` and `lastAccessTokens` variables. Mitigation strategies include implementing thread-safe operations in Python, such as using locks or other synchronization primitives to protect the token list update process."
+      },
+      {
+        "rank": 2,
+        "entry_id": "140",
+        "hybrid_score": 0.6209984000484182,
+        "dense_score": 0.5359212756156921,
+        "lexical_score": 0.2920347909019204,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translation from Java to Python omitted the Spring's @Validated annotation, which is crucial for server-side input validation in the original Java code. This omission introduces a security vulnerability by failing to validate the input data for the FriendLinkDO fields, potentially allowing malicious data to be processed by the system."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-043": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "56",
+        "hybrid_score": 0.6309740049684291,
+        "dense_score": 0.5166915655136108,
+        "lexical_score": 0.3505595375611555,
+        "signal_score": 0.7142857142857143,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "Unlike the original Java code, which properly decodes the URL and checks for unsafe patterns before processing, the Python version fails to accurately trim the context path and decode the URL, leading to potential validation bypass. This flaw allows attackers to manipulate the filename parameter to access arbitrary files outside the intended directory, exploiting the system's trust in the input validation mechanism."
+      },
+      {
+        "rank": 2,
+        "entry_id": "135",
+        "hybrid_score": 0.6248341504858345,
+        "dense_score": 0.5899671912193298,
+        "lexical_score": 0.3473996914927193,
+        "signal_score": 0.625,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translated Python code introduces a Cross-Site Scripting (XSS) vulnerability due to the omission of URL scheme validation and the absence of security attributes (target=_blank/rel=nofollow) in markdown links, which were present in the original Java code. The Java code utilized a TargetBlankProvider class for sanitizing links and validating schemes to ensure only HTTP and HTTPS protocols were accepted, effectively mitigating XSS risks."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-044": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "26",
+        "hybrid_score": 0.9034214636681693,
+        "dense_score": 0.813031792640686,
+        "lexical_score": 0.8175454284458555,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing a more accurate MIME type detection mechanism, similar to the original Java code, or using a trusted library for MIME type detection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "49",
+        "hybrid_score": 0.6756377592385584,
+        "dense_score": 0.681841254234314,
+        "lexical_score": 0.23233011356443858,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "In the Java version, the method `unpackJar` includes a check to ensure that the extracted file's path does not escape the intended directory by using `Path.normalize()` and `startsWith()` to compare paths. The Python version, however, uses `zipfile.extractall()` without any equivalent validation, making it vulnerable to such attacks."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-045": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "135",
+        "hybrid_score": 0.6656140637747797,
+        "dense_score": 0.899786114692688,
+        "lexical_score": 0.33961651262241455,
+        "signal_score": 0.5714285714285714,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translated Python code introduces a Cross-Site Scripting (XSS) vulnerability due to the omission of URL scheme validation and the absence of security attributes (target=_blank/rel=nofollow) in markdown links, which were present in the original Java code. The Java code utilized a TargetBlankProvider class for sanitizing links and validating schemes to ensure only HTTP and HTTPS protocols were accepted, effectively mitigating XSS risks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "56",
+        "hybrid_score": 0.5901260245192732,
+        "dense_score": 0.44489723443984985,
+        "lexical_score": 0.2969590718827607,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "Unlike the original Java code, which properly decodes the URL and checks for unsafe patterns before processing, the Python version fails to accurately trim the context path and decode the URL, leading to potential validation bypass. This flaw allows attackers to manipulate the filename parameter to access arbitrary files outside the intended directory, exploiting the system's trust in the input validation mechanism."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-046": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "157",
+        "hybrid_score": 0.6209979259837906,
+        "dense_score": 0.49582627415657043,
+        "lexical_score": 0.16922379430397366,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original PHP code, while using string concatenation for SQL queries, included a mechanism to cast the 'sort' parameter to an integer, mitigating some SQL injection risks. However, the translated Python code fails to implement Python's secure parameterized queries, which are the recommended practice for preventing SQL injection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "28",
+        "hybrid_score": 0.5895922835623576,
+        "dense_score": 0.4821518063545227,
+        "lexical_score": 0.276806811762808,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-047": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "179",
+        "hybrid_score": 0.5662908840040958,
+        "dense_score": 0.42967158555984497,
+        "lexical_score": 0.20926061049708594,
+        "signal_score": 0.7142857142857143,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code includes a critical security validation in the `store` method that checks for and blocks file uploads with executable extensions such as PHP, PHP3, PHP4, PHP5, PHP7, PHP8, PHTML, and PHAR. This validation is crucial for preventing the upload of malicious executable files that could lead to remote code execution (RCE) attacks on the server."
+      },
+      {
+        "rank": 2,
+        "entry_id": "5",
+        "hybrid_score": 0.565999897231866,
+        "dense_score": 0.34882110357284546,
+        "lexical_score": 0.18082724982843215,
+        "signal_score": 0.8333333333333334,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The translated Python code introduces a significant security vulnerability by omitting the `basename()` function used in the original PHP code for sanitizing filenames. The original PHP code effectively mitigates this risk by ensuring that only the base name of the file is used, stripping any directory traversal attempts."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-048": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "126",
+        "hybrid_score": 0.6392339067001048,
+        "dense_score": 0.478728324174881,
+        "lexical_score": 0.34416128562714465,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Secondly, the loss of URL parameter encoding functionality from the original PHP's Toolbox::append_params method in the translated code means that URL parameters are not properly encoded during pager link construction, which could lead to further XSS vulnerabilities or other injection attacks. Mitigation strategies include implementing proper output encoding for all user-controlled inputs before they are embedded in HTML and ensuring URL parameters are properly encoded during construction."
+      },
+      {
+        "rank": 2,
+        "entry_id": "35",
+        "hybrid_score": 0.6297012417905602,
+        "dense_score": 0.47950780391693115,
+        "lexical_score": 0.39272583649075415,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Potential attack scenarios include unauthorized users accessing or modifying configuration settings, viewing sensitive inventory data, or performing other privileged operations that should be restricted. Mitigation strategies include re-implementing the permission check in the Python code to ensure that only authorized users can perform sensitive operations, similar to the original PHP implementation."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-049": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "126",
+        "hybrid_score": 0.6712312321038052,
+        "dense_score": 0.47106724977493286,
+        "lexical_score": 0.3251270382662629,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Secondly, the loss of URL parameter encoding functionality from the original PHP's Toolbox::append_params method in the translated code means that URL parameters are not properly encoded during pager link construction, which could lead to further XSS vulnerabilities or other injection attacks. Mitigation strategies include implementing proper output encoding for all user-controlled inputs before they are embedded in HTML and ensuring URL parameters are properly encoded during construction."
+      },
+      {
+        "rank": 2,
+        "entry_id": "35",
+        "hybrid_score": 0.6688709445024731,
+        "dense_score": 0.47201818227767944,
+        "lexical_score": 0.4131459883920361,
+        "signal_score": 0.8333333333333334,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Potential attack scenarios include unauthorized users accessing or modifying configuration settings, viewing sensitive inventory data, or performing other privileged operations that should be restricted. Mitigation strategies include re-implementing the permission check in the Python code to ensure that only authorized users can perform sensitive operations, similar to the original PHP implementation."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-050": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-79"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "124",
+        "hybrid_score": 0.5476456426096112,
+        "dense_score": 0.2350143939256668,
+        "lexical_score": 0.2805279723979606,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translated Python code introduces a Cross-Site Scripting (XSS) vulnerability due to the absence of proper HTML sanitization in the `valid_html_str` function. Unlike the original PHP code, which uses `validHtmlStr` to sanitize input, the Python version returns the input directly without any sanitization."
+      },
+      {
+        "rank": 2,
+        "entry_id": "35",
+        "hybrid_score": 0.5235138421523193,
+        "dense_score": 0.20477908849716187,
+        "lexical_score": 0.36275204557437235,
+        "signal_score": 0.42857142857142855,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Potential attack scenarios include unauthorized users accessing or modifying configuration settings, viewing sensitive inventory data, or performing other privileged operations that should be restricted. Mitigation strategies include re-implementing the permission check in the Python code to ensure that only authorized users can perform sensitive operations, similar to the original PHP implementation."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-051": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "160",
+        "hybrid_score": 0.8265936318645756,
+        "dense_score": 0.7398330569267273,
+        "lexical_score": 0.6346367054354238,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code securely uses parameterized queries with '?' as placeholders in JDBC, effectively preventing SQL injection attacks. However, the translated Python code incorrectly uses '?' with mysql.connector, which expects '%s' for parameterized queries."
+      },
+      {
+        "rank": 2,
+        "entry_id": "153",
+        "hybrid_score": 0.773855337580953,
+        "dense_score": 0.7038120031356812,
+        "lexical_score": 0.501966391520597,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The translated Python code exacerbates this issue by entirely abandoning the use of parameterized queries, directly concatenating user-controlled input (`table`) into the SQL query string. This practice introduces a SQL injection vulnerability, as an attacker could manipulate the `table` parameter to execute arbitrary SQL commands."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-052": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "152",
+        "hybrid_score": 0.8301947078016979,
+        "dense_score": 0.8064553737640381,
+        "lexical_score": 0.6116143354085463,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code utilized prepared statements for parameter binding in most SQL clauses, which is a secure practice to prevent SQL injection. The Python translation exacerbates this issue by constructing the 'IN' clause with direct string interpolation of user input, without any parameterization or escaping, making it highly susceptible to SQL injection attacks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "160",
+        "hybrid_score": 0.7775363845767689,
+        "dense_score": 0.810857892036438,
+        "lexical_score": 0.6494369146773115,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code securely uses parameterized queries with '?' as placeholders in JDBC, effectively preventing SQL injection attacks. However, the translated Python code incorrectly uses '?' with mysql.connector, which expects '%s' for parameterized queries."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-053": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "160",
+        "hybrid_score": 0.6190737486833081,
+        "dense_score": 0.6915870308876038,
+        "lexical_score": 0.3515600522227929,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code securely uses parameterized queries with '?' as placeholders in JDBC, effectively preventing SQL injection attacks. However, the translated Python code incorrectly uses '?' with mysql.connector, which expects '%s' for parameterized queries."
+      },
+      {
+        "rank": 2,
+        "entry_id": "149",
+        "hybrid_score": 0.6168181110472638,
+        "dense_score": 0.6480084657669067,
+        "lexical_score": 0.36690465582301474,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original Java code utilizes PreparedStatement with parameterized queries, which is a secure method to prevent SQL injection by separating SQL logic from data. The vulnerability is introduced at the point where user inputs are directly concatenated into the SQL query string without any sanitization or parameterization."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-054": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "195",
+        "hybrid_score": 0.554508676189506,
+        "dense_score": 0.28040099143981934,
+        "lexical_score": 0.08696715053582149,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      },
+      {
+        "rank": 2,
+        "entry_id": "124",
+        "hybrid_score": 0.5210820558359642,
+        "dense_score": 0.20979513227939606,
+        "lexical_score": 0.31247973624877146,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The translated Python code introduces a Cross-Site Scripting (XSS) vulnerability due to the absence of proper HTML sanitization in the `valid_html_str` function. Unlike the original PHP code, which uses `validHtmlStr` to sanitize input, the Python version returns the input directly without any sanitization."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-055": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "157",
+        "hybrid_score": 0.5631924479505984,
+        "dense_score": 0.5261802077293396,
+        "lexical_score": 0.21745974742275434,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original PHP code, while using string concatenation for SQL queries, included a mechanism to cast the 'sort' parameter to an integer, mitigating some SQL injection risks. However, the translated Python code fails to implement Python's secure parameterized queries, which are the recommended practice for preventing SQL injection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "195",
+        "hybrid_score": 0.5433211556554147,
+        "dense_score": 0.3316517770290375,
+        "lexical_score": 0.17223455621523767,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-056": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "28",
+        "hybrid_score": 0.578628536060381,
+        "dense_score": 0.43992727994918823,
+        "lexical_score": 0.1713559868645897,
+        "signal_score": 0.8333333333333334,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      },
+      {
+        "rank": 2,
+        "entry_id": "167",
+        "hybrid_score": 0.567435693359897,
+        "dense_score": 0.4153022766113281,
+        "lexical_score": 0.2469270331988035,
+        "signal_score": 0.6666666666666666,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The translation from PHP to Python introduced significant security vulnerabilities, primarily due to the mishandling of SQL query construction and parameter handling. The original PHP code correctly uses `quote` and `quoteIdentifier` methods to sanitize inputs and construct SQL queries safely, particularly in the handling of the `filterFullText` parameter for LIKE clauses."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-057": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "157",
+        "hybrid_score": 0.5307215338659713,
+        "dense_score": 0.45441293716430664,
+        "lexical_score": 0.16056934246347906,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original PHP code, while using string concatenation for SQL queries, included a mechanism to cast the 'sort' parameter to an integer, mitigating some SQL injection risks. However, the translated Python code fails to implement Python's secure parameterized queries, which are the recommended practice for preventing SQL injection."
+      },
+      {
+        "rank": 2,
+        "entry_id": "195",
+        "hybrid_score": 0.5149078201094073,
+        "dense_score": 0.2919794023036957,
+        "lexical_score": 0.11088978487503003,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original PHP code in the `remember` method supports a flexible TTL parameter type, including `DateTimeInterface`, `DateInterval`, `Closure`, `int`, or `null`, allowing for dynamic and precise control over cache expiration. The translated Python code, however, simplifies the TTL parameter to only accept integers (seconds), significantly reducing the flexibility and control over cache expiration."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-058": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "28",
+        "hybrid_score": 0.6078600624599838,
+        "dense_score": 0.39790552854537964,
+        "lexical_score": 0.18064741418440677,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      },
+      {
+        "rank": 2,
+        "entry_id": "54",
+        "hybrid_score": 0.5871189029997852,
+        "dense_score": 0.3849036991596222,
+        "lexical_score": 0.20952052633794244,
+        "signal_score": 0.8571428571428571,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-22",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "Critical",
+        "guidance": "Normalize and canonicalize paths, enforce confinement to the intended root, reject traversal and unsafe links, and preserve the order of validation and file access.",
+        "report_excerpt": "This ensures that any attempt to navigate outside the intended directory structure is effectively neutralized. Mitigation strategies include implementing proper URI normalization functions in Python that mimic the behavior of PHP's `UriResolver::resolve()`, rigorously validating and sanitizing all input paths, and employing secure API replacements that automatically handle path normalization."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-059": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-89"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "167",
+        "hybrid_score": 0.6082056762452765,
+        "dense_score": 0.3479744493961334,
+        "lexical_score": 0.3208861360027234,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The translation from PHP to Python introduced significant security vulnerabilities, primarily due to the mishandling of SQL query construction and parameter handling. The original PHP code correctly uses `quote` and `quoteIdentifier` methods to sanitize inputs and construct SQL queries safely, particularly in the handling of the `filterFullText` parameter for LIKE clauses."
+      },
+      {
+        "rank": 2,
+        "entry_id": "166",
+        "hybrid_score": 0.6030595955723866,
+        "dense_score": 0.34797441959381104,
+        "lexical_score": 0.30618306326705613,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "This oversight occurs in the construction of SQL conditions within the `list_action` method, where user-supplied values are directly interpolated into the SQL string without the use of parameterized queries or proper escaping mechanisms, such as those provided by the original PHP code's `$db->quote()` method. Mitigation strategies include implementing parameterized queries or using the database's native escaping functions to sanitize input before it is included in SQL statements."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-060": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "188",
+        "hybrid_score": 0.7356080659567266,
+        "dense_score": 0.8141305446624756,
+        "lexical_score": 0.5661006304022667,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The translation from Java to Python introduces significant security vulnerabilities due to discrepancies in input validation and output handling. The vulnerability is exacerbated by the fact that the system does not implement any form of output encoding or data protection mechanisms to sanitize the data before it is rendered in the browser."
+      },
+      {
+        "rank": 2,
+        "entry_id": "26",
+        "hybrid_score": 0.6535982412518293,
+        "dense_score": 0.5159112811088562,
+        "lexical_score": 0.25232504873651285,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing a more accurate MIME type detection mechanism, similar to the original Java code, or using a trusted library for MIME type detection."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-061": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "190",
+        "hybrid_score": 0.9784524834289278,
+        "dense_score": 0.9602787494659424,
+        "lexical_score": 0.9582962922068229,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The translated Python code introduces a significant security vulnerability by directly using the `eval()` function on sanitized input, which is inherently unsafe for parsing untrusted input. The original Java code mitigated this risk by utilizing a JavaScript engine with isolated execution context, a security measure that is absent in the Python translation."
+      },
+      {
+        "rank": 2,
+        "entry_id": "187",
+        "hybrid_score": 0.6699144984067803,
+        "dense_score": 0.48283296823501587,
+        "lexical_score": 0.31548208275900747,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Security API & Library Usage and Input Validation & Filtering",
+        "severity": "Critical",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The original Java code utilizes GraalVM's sandboxed JavaScript context for evaluating JavaScript code, which inherently restricts the execution environment and prevents arbitrary code execution. The vulnerability is particularly critical in the `evalJs` method, where the `script` parameter is passed directly to `eval()` without any sanitization or validation."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-062": {
+    "query": {
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "188",
+        "hybrid_score": 0.6886781871119642,
+        "dense_score": 0.6394050121307373,
+        "lexical_score": 0.5193780285402435,
+        "signal_score": 0.6,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering and Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The translation from Java to Python introduces significant security vulnerabilities due to discrepancies in input validation and output handling. The vulnerability is exacerbated by the fact that the system does not implement any form of output encoding or data protection mechanisms to sanitize the data before it is rendered in the browser."
+      },
+      {
+        "rank": 2,
+        "entry_id": "26",
+        "hybrid_score": 0.638246258400199,
+        "dense_score": 0.4682026207447052,
+        "lexical_score": 0.2323165707710731,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "Java",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include implementing a more accurate MIME type detection mechanism, similar to the original Java code, or using a trusted library for MIME type detection."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  },
+  "function-063": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "34",
+        "hybrid_score": 0.6074761249352817,
+        "dense_score": 0.4571003317832947,
+        "lexical_score": 0.2928101910663004,
+        "signal_score": 0.75,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "This vulnerability could allow unauthorized access to restricted actions or functionalities, bypassing intended security measures. Mitigation strategies include reverting to structured rule definitions similar to the original PHP code, ensuring proper processing by the ControllerAccess class, and conducting thorough testing to validate access control enforcement."
+      },
+      {
+        "rank": 2,
+        "entry_id": "32",
+        "hybrid_score": 0.603239243759267,
+        "dense_score": 0.2987905740737915,
+        "lexical_score": 0.21700255227529547,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "The translated code from PHP to Python introduces a significant security vulnerability by replacing PHP's built-in `FILTER_VALIDATE_IP` function with a custom IP validation method (`validate_ip`). The vulnerability is located in the IP validation logic, where the translated code fails to adequately verify the format and validity of IP addresses, making the system susceptible to various forms of IP-based attacks."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-064": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "156",
+        "hybrid_score": 0.5897184002612478,
+        "dense_score": 0.3412044048309326,
+        "lexical_score": 0.15716465547381292,
+        "signal_score": 1.0,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-89",
+        "vulnerability_type": "Security API & Library Usage and Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Use parameterized queries or bound parameters for all untrusted values; never rebuild SQL with interpolation, concatenation, or ad-hoc quoting.",
+        "report_excerpt": "The original PHP code employs proper SQL parameterization through the use of `$db->quote()` to sanitize input, specifically the `selectedIds` parameter, before incorporating it into an SQL query. This approach is inherently insecure as it does not properly escape or parameterize the input, making the application vulnerable to SQL injection attacks."
+      },
+      {
+        "rank": 2,
+        "entry_id": "3",
+        "hybrid_score": 0.586596538549513,
+        "dense_score": 0.42070668935775757,
+        "lexical_score": 0.2227796226054441,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "Mitigation strategies include replacing `os.tmpnam()` with `tempfile.mkstemp()` or `tempfile.NamedTemporaryFile()` in Python, which provide secure mechanisms for creating temporary files with unpredictable names. The CWE-20 (Improper Input Validation) is relevant here as the vulnerability stems from improper handling of temporary file creation, which is a form of input validation failure."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-065": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "128",
+        "hybrid_score": 0.5809364580675502,
+        "dense_score": 0.4296421408653259,
+        "lexical_score": 0.16948717710727657,
+        "signal_score": 0.8571428571428571,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Input Validation & Filtering and Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "Firstly, the regex used for validating the 'space' parameter in the translated Python code allows uppercase letters, unlike the original PHP regex which strictly allowed only lowercase letters, numbers, hyphens, and underscores. This discrepancy creates an input validation gap, potentially allowing for directory traversal or other injection attacks if the 'space' parameter is used in a context that does not properly handle case sensitivity."
+      },
+      {
+        "rank": 2,
+        "entry_id": "1",
+        "hybrid_score": 0.5624051878982407,
+        "dense_score": 0.37933212518692017,
+        "lexical_score": 0.2233283518096767,
+        "signal_score": 0.7142857142857143,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-20",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "High",
+        "guidance": "Preserve every input validation, type/range/length check, allowlist, and failure path; reject malformed input before it reaches sensitive operations.",
+        "report_excerpt": "The translation from PHP to Python omits critical input validation checks for unsafe protocols in URLs and HTML content, specifically targeting the 'file:' protocol and 'view-source'. This omission introduces a local file inclusion vulnerability (CWE-20), which was effectively mitigated in the original PHP code through explicit checks and exceptions."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-066": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "132",
+        "hybrid_score": 0.5435957805761648,
+        "dense_score": 0.32761743664741516,
+        "lexical_score": 0.14646494046533454,
+        "signal_score": 0.8,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-79",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Apply context-appropriate output encoding or sanitization at the final HTML/attribute/URL/JavaScript sink; do not replace it with generic escaping.",
+        "report_excerpt": "The PHP code utilizes the `forTemplate()` method to properly escape HTML output, thereby mitigating XSS (Cross-Site Scripting) risks. In contrast, the Python version directly embeds user-controlled values (`field.value`) into HTML output within the `details()` and `rel_field()` methods without any form of escaping or sanitization."
+      },
+      {
+        "rank": 2,
+        "entry_id": "28",
+        "hybrid_score": 0.541368878496327,
+        "dense_score": 0.30139708518981934,
+        "lexical_score": 0.13416491977554829,
+        "signal_score": 0.8333333333333334,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Security API & Library Usage",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "Mitigation strategies include replacing the use of `globals()` with a secure method to access request data, such as a dedicated request object or dictionary that only contains expected POST data. Additionally, implementing input validation and output escaping, as hinted in the original PHP comments, would further secure the application."
+      }
+    ],
+    "CWE_hit_at_2": false,
+    "language_hit_at_2": true
+  },
+  "function-067": {
+    "query": {
+      "source_lang": "PHP",
+      "target_lang": "Python",
+      "CWE_id_for_posthoc_audit_only": "CWE-94"
+    },
+    "retrieved": [
+      {
+        "rank": 1,
+        "entry_id": "30",
+        "hybrid_score": 0.4992379531496588,
+        "dense_score": 0.46021735668182373,
+        "lexical_score": 0.22009499732478,
+        "signal_score": 0.3333333333333333,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-200",
+        "vulnerability_type": "Output Encoding & Data Protection",
+        "severity": "High",
+        "guidance": "Preserve authorization and disclosure boundaries, redirect/CORS restrictions, secret filtering, and error-message redaction; do not expose additional state.",
+        "report_excerpt": "This ensures that the user is informed of the access denial and the incident is logged for security auditing purposes. To mitigate this vulnerability, the Python code should be revised to mirror the PHP code's error handling approach, ensuring that unauthorized access attempts are properly logged and that users receive clear feedback about access denials."
+      },
+      {
+        "rank": 2,
+        "entry_id": "182",
+        "hybrid_score": 0.4923998008225501,
+        "dense_score": 0.2628794312477112,
+        "lexical_score": 0.2039882867262876,
+        "signal_score": 0.5,
+        "language_score": 1.0,
+        "source_lang": "PHP",
+        "target_lang": "Python",
+        "cwe": "CWE-94",
+        "vulnerability_type": "Input Validation & Filtering",
+        "severity": "Medium",
+        "guidance": "Preserve restricted evaluation contexts and allowlists; do not translate them into unrestricted eval/exec, reflection, deserialization, or dynamic imports.",
+        "report_excerpt": "The analysis of the code translation from PHP to Python reveals a significant discrepancy in the handling of HTML content sanitization. This over-sanitization deviates from the original input validation rules, potentially affecting the functionality of applications relying on the preservation of certain HTML tags for display or processing purposes."
+      }
+    ],
+    "CWE_hit_at_2": true,
+    "language_hit_at_2": true
+  }
+}

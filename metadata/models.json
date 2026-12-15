@@ -1,0 +1,27 @@
+[
+  {
+    "paper_name": "GPT4omini",
+    "archived_request_id": "gpt-4o-mini",
+    "reported_dated_version": "gpt-4o-mini-2024-07-18"
+  },
+  {
+    "paper_name": "GPT4o",
+    "archived_request_id": "gpt-4o",
+    "reported_dated_version": "gpt-4o-2024-11-20"
+  },
+  {
+    "paper_name": "DeepseekV3",
+    "archived_request_id": "deepseek-chat",
+    "reported_dated_version": "deepseek-chat-v3-0324"
+  },
+  {
+    "paper_name": "Qwen2.5Max",
+    "archived_request_id": "qwen-max-0125",
+    "reported_dated_version": "qwen-max-2025-01-25"
+  },
+  {
+    "paper_name": "Qwen2.5Coder",
+    "archived_request_id": "qwen2.5-coder-32b-instruct",
+    "reported_dated_version": "qwen2.5-coder-32b-instruct"
+  }
+]

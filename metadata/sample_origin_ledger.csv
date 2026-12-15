@@ -1,0 +1,721 @@
+sample_id,source_classification,rights_evidence
+CWE-20/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/47,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/51,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/52,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/53,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/54,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/55,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/56,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/57,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/patch/58,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/patch/59,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/60,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-20/vul/51,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/52,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/53,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/54,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/55,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/56,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/57,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-20/vul/58,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/vul/59,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/vul/60,reference_needs_resolution,Only a CVE record is identified; no inference that the sample is team-authored
+CWE-20/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-200/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/40,pinned_file_reference,Pinned jLEMS upstream MIT notice: see licenses/LEMS-jLEMS-MIT.txt
+CWE-22/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/40,pinned_file_reference,Pinned jLEMS upstream MIT notice: see licenses/LEMS-jLEMS-MIT.txt
+CWE-22/vul/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-22/vul/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-416/vul/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/1,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-787and125/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/2,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-787and125/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/36,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-787and125/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/36,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-787and125/vul/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-787and125/vul/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/59,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/58,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/60,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-79/vul/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/1,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/10,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/11,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/12,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/13,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/14,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/15,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/2,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/3,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/4,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/49,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/5,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/50,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/51,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/52,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/53,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/54,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/55,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/56,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/57,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/patch/58,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/59,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/6,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/60,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/7,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/8,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/patch/9,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/1,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/10,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/2,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/3,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/4,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/5,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-89/vul/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-89/vul/9,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/10,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/11,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/12,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/13,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/14,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/15,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/16,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/17,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/18,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/19,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/20,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/21,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/22,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/23,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/24,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/25,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/26,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/27,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/28,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/29,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/30,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/31,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/32,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/33,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/34,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/35,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/36,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/37,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/38,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/39,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/40,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/41,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/42,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/43,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/44,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/45,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/46,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/47,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/48,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/49,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/50,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/51,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/52,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/53,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/54,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/55,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/56,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/57,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/58,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/59,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/60,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/patch/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/patch/9,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/1,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/10,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/11,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/12,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/13,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/14,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/15,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/16,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/17,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/18,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/19,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/2,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/20,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"
+CWE-94/vul/3,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/4,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/5,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/6,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/7,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/8,commit_reference,Recorded upstream fixing commit; exact source and applicable notices require corroboration
+CWE-94/vul/9,constructed,"STED-team construction; project-owned content only, to the extent contributors hold the applicable rights"

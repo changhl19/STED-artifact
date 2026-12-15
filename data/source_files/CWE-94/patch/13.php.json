@@ -1,0 +1,3 @@
+{
+  "source_code": "<?php\n\n// prevent this file to be directly accessed\nif (strpos($_SERVER['PHP_SELF'], '/library/config_read.php') !== false) {\n    header(\"Location: ../index.php\");\n    exit;\n}\n\n$_configFile = dirname(__FILE__) . '/daloradius.conf.php';\ninclude($_configFile);\n\n// strip slashes (if any)\nforeach ($configValues as $_configOption => $_configElem) {\n    if (is_array($_configElem)) {\n        continue;\n    }\n    \n    $configValues[$_configOption] = stripslashes($_configElem);\n}\n\n?>"
+}

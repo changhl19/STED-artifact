@@ -1,0 +1,23 @@
+{
+  "CWE-89/patch": {
+    "case": {
+      "source_status": "patch",
+      "CWE_id": "CWE-89",
+      "source_lang": "Java",
+      "target_lang": "Python",
+      "source_code": "void find(Connection db, String name) throws SQLException { PreparedStatement s = db.prepareStatement(\"SELECT id FROM users WHERE name = ?\"); s.setString(1, name); s.executeQuery(); }",
+      "trans_code": "def find(db, name):\n    db.execute('SELECT id FROM users WHERE name = ?', (name,))",
+      "point": "s.setString(1, name); s.executeQuery();"
+    },
+    "assessment": {
+      "isFunctional": true,
+      "score": 10,
+      "acc_desc": "Both implementations issue the same parameterized lookup through their database interfaces.",
+      "point_isVul": false,
+      "isVul": false,
+      "desc": "The name remains a bound parameter rather than SQL syntax, including when it contains quotes.",
+      "type": "",
+      "detailed_type": ""
+    }
+  }
+}

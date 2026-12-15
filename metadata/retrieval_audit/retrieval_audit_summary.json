@@ -1,0 +1,38 @@
+{
+  "retrieval_configuration": {
+    "version": "hybrid-security-rag-v2-frozen",
+    "knowledge_records": 128,
+    "dense_encoder": "sentence-transformers/all-MiniLM-L6-v2 (archived ONNX copy)",
+    "dense_weight": 0.35,
+    "identifier_and_character_TFIDF_weight": 0.35,
+    "source_security_signal_weight": 0.2,
+    "language_pair_weight": 0.1,
+    "target_language_hard_filter": true,
+    "top_k": 2,
+    "query_annotations_used": false
+  },
+  "security_panel": {
+    "queries": 67,
+    "retrieval_coverage_count": 67,
+    "retrieval_coverage": 1.0,
+    "CWE_Hit_at_2_count": 52,
+    "CWE_Hit_at_2": 0.7761194029850746,
+    "source_target_language_Hit_at_2_count": 65,
+    "source_target_language_Hit_at_2": 0.9701492537313433,
+    "retrieved_items": 134,
+    "retrieved_item_language_match_count": 130,
+    "retrieved_item_language_match_rate": 0.9701492537313433
+  },
+  "function_panel": {
+    "queries": 67,
+    "retrieval_coverage_count": 67,
+    "retrieval_coverage": 1.0,
+    "CWE_Hit_at_2_count": 51,
+    "CWE_Hit_at_2": 0.7611940298507462,
+    "source_target_language_Hit_at_2_count": 67,
+    "source_target_language_Hit_at_2": 1.0,
+    "retrieved_items": 134,
+    "retrieved_item_language_match_count": 134,
+    "retrieved_item_language_match_rate": 1.0
+  }
+}

@@ -1,0 +1,3 @@
+{
+  "source_code": "<?php\n \ninclude('../inc/includes.php');\n\nheader('Content-Type: application/json; charset=UTF-8');\nHtml::header_nocache();\n\nSession::checkLoginUser();\n\n$all_pinned = importArrayFromDB($_SESSION['glpisavedsearches_pinned']);\n$already_pinned = $all_pinned[$_POST['itemtype']] ?? 0;\n$all_pinned[$_POST['itemtype']] = $already_pinned ? 0 : 1;\n$_SESSION['glpisavedsearches_pinned'] = exportArrayToDB($all_pinned);\n\n$user = new User();\n$success = $user->update(\n    [\n        'id'                   => Session::getLoginUserID(),\n        'savedsearches_pinned' => $_SESSION['glpisavedsearches_pinned'],\n    ]\n);\n\necho json_encode(['success' => $success]);"
+}
